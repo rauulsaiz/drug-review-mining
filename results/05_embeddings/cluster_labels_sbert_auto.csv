@@ -1,0 +1,101 @@
+condition,cluster,n_reviews,sbert_keywords
+depression,0,384,50 mg | days | anxiety | ive | felt
+depression,1,230,pristiq | better | pristiq weeks | ive | felt
+depression,2,234,wellbutrin | years | xl | weight | ive
+depression,3,334,weight gain | year | lexapro | lost | good
+depression,4,151,saved life | zoloft | year | im | suicidal
+depression,5,188,dry mouth | started | little | anxiety | really
+depression,6,417,didnt work | life | doctor | lexapro | started
+depression,7,344,slept | started | ive | dose | felt
+depression,8,874,better | cymbalta | ive | really | doctor
+depression,9,210,mood swings | improved | im | really | time
+depression,10,122,works great | time | drug | works depression | wonders
+depression,11,435,20 years | zoloft | doctor | suffered | im
+depression,12,88,withdrawal | doctor | turkey | years | horrible
+depression,13,100,help depression | didnt | years | doctor | feel
+depression,14,235,panic attacks | lexapro | im | weeks | doctor
+depression,15,264,wellbutrin | years | feel | ive | worked
+depression,16,207,suicidal thoughts | time | going | doctor | severe
+depression,17,569,feeling | time | dont | ive | started
+depression,18,264,severe | drug | say | anxiety | little
+depression,19,551,sexual effects | viibryd | weeks | doctor | really
+depression,20,184,effexor xr | years | did | felt | withdrawal
+depression,21,160,changed life | doctor | time | ive | felt
+depression,22,214,sex drive | time | weight | prozac | ive
+depression,23,127,helps sleep | ive | time | dont | really
+depression,24,136,anti depressants | ive | months | different anti | doctor
+depression,25,87,high blood | pristiq | heart | normal | anxiety
+birth control,0,1270,pill | acne | time | havent | birth
+birth control,1,1461,sex drive | time | weight | acne | bad
+birth control,2,1291,iud | minutes | cramping | did | procedure
+birth control,3,1235,period | bad | pack | got | normal
+birth control,4,564,depo shot | weight | time | didnt | got
+birth control,5,1042,depression | time | dont | got | really
+birth control,6,759,iud | cramping | years | removed | birth
+birth control,7,1164,mood swings | weight | time | acne | birth control
+birth control,8,330,tri cyclen | weight | insurance | mood | ortho
+birth control,9,683,implanon inserted | year | removed | weight | im
+birth control,10,683,gained pounds | time | 20 | acne | got
+birth control,11,512,weight | acne | time | birth control | got
+birth control,12,714,pill | gain acne | sex drive | time | great
+birth control,13,382,patch | ortho | started | xulane | really
+birth control,14,1904,pill | acne | time | great | cramps
+birth control,15,783,mirena inserted | children | cramping | removed | light
+birth control,16,938,weight gain | year | havent | mood | acne
+birth control,17,304,weight | periods | acne | didnt | control
+birth control,18,530,birth control | time | great | recommend | bleeding
+birth control,19,915,started taking | acne | sprintec | like | stopped
+birth control,20,394,lo loestrin | years | switched | weight | fe
+birth control,21,792,stop bleeding | ive | straight | month | implant
+birth control,22,870,nexplanon inserted | weight | removed | got | year
+pain,0,65,voltaren gel | knee | doctor | rash | right
+pain,1,124,really helps | years | tramadol | people | ive
+pain,2,1142,took | stomach | tramadol | severe | doctor
+pain,3,162,surgery | mg | days | ive | given
+pain,4,182,kidney stone | given dilaudid | severe | er | minutes
+pain,5,378,chronic | able | surgeries | oxycontin | im
+pain,6,56,teeth removed | having wisdom | wisdom tooth | pulled | hours
+pain,7,131,opana er | twice | 12 hours | ir | doctor
+pain,8,132,bad effect | years | tramadol | dry | doctor
+pain,9,195,worked wonders | tooth | time | tylenol | severe
+pain,10,113,good | tramadol | time | makes | medicine
+pain,11,171,nerve damage | years | doctor | left | neck
+pain,12,110,best medicine | years | thing | percocet | far
+pain,13,152,migraine | severe | works | dont | believe
+pain,14,360,effects | nucynta | tramadol | doctor | years
+pain,15,133,norco | better | 10 325 | im | doctor
+pain,16,220,nights sleep | started | able | doctor | amitriptyline
+pain,17,178,300 | twice day | gabapentin | bad | started
+pain,18,65,lidoderm patches | waste | stick | insurance | mylan
+pain,19,291,didnt help | tramadol | work | did | surgery
+pain,20,237,doesnt | tramadol | years | doctor | makes
+pain,21,103,degenerative disc | taking | years | neck | bulging
+pain,22,62,prescribed lortab | severe | lortab years | doctor | lortabs
+pain,23,126,works great | severe | percocet | taking | leg
+pain,24,160,patch | started | butrans | doctor | 48
+pain,25,139,felt like | minutes | doctor | got | severe
+acne,0,238,prescribed | cystic acne | severe | havent | im
+acne,1,203,years old | dermatologist | tried | ive | clear
+acne,2,100,prescribed | cystic acne | years | im | completely
+acne,3,483,clear | months | medication | went | face
+acne,4,96,duac | cleared | gel | redness | years
+acne,5,203,birth control | cystic | started | got | control
+acne,6,233,epiduo | prescribed | dry | did | really
+acne,7,212,dry | im | week | pimples | product
+acne,8,110,high school | acne high | did | accutane | really
+acne,9,158,taking pill | horrible | periods | control | got
+acne,10,103,weight gain | periods | taking yaz | control | lost
+acne,11,82,self esteem | time | horrible | dermatologist | cystic
+acne,12,121,works great | got | cystic acne | combination | months
+acne,13,286,moisturizer | started | burning | cetaphil | night
+acne,14,366,got worse | cheeks | im | cystic | time
+acne,15,42,tri sprintec | periods | weight | switched | taking tri
+acne,16,80,mood swings | birth control | weight | im | control
+acne,17,182,tretinoin cream | started | dry | 025 | dont
+acne,18,195,accutane | severe | cystic | worked | dermatologist
+acne,19,112,aczone | twice | chin | clear | cystic acne
+acne,20,235,accutane | lips dry | joint | years | severe
+acne,21,350,doxycycline | taking | got | dont | week
+acne,22,47,tri cyclen | birth control | mood swings | weight | got
+acne,23,126,didnt work | years | pimples | does | got
+acne,24,186,seeing results | years | dermatologist | ive | saw

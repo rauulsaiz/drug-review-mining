@@ -1,0 +1,101 @@
+condition_name,kmeans_cluster,n_reviews,mean_rating,share_high,top_drug,top_drug_share,label_final
+Acne,0,238,6.811,0.626,minocycline,0.239,prescribed / cystic acne / severe
+Acne,1,203,8.305,0.852,doxycycline,0.133,years old / dermatologist / tried
+Acne,2,100,8.5,0.87,doxycycline,0.22,prescribed / cystic acne / years
+Acne,3,483,8.087,0.799,doxycycline,0.116,clear / months / medication
+Acne,4,96,8.104,0.823,benzoyl peroxide / clindamycin,0.875,duac / cleared / gel
+Acne,5,203,6.665,0.601,ethinyl estradiol / norgestimate,0.251,birth control / cystic / started
+Acne,6,233,7.545,0.755,adapalene / benzoyl peroxide,0.944,epiduo / prescribed / dry
+Acne,7,212,7.816,0.769,adapalene / benzoyl peroxide,0.25,dry / im / week
+Acne,8,110,8.045,0.773,isotretinoin,0.391,high school / acne high / did
+Acne,9,158,4.513,0.354,ethinyl estradiol / norethindrone,0.348,taking pill / horrible / periods
+Acne,10,103,7.408,0.718,drospirenone / ethinyl estradiol,0.379,weight gain / periods / taking yaz
+Acne,11,82,7.488,0.732,isotretinoin,0.366,self esteem / time / horrible
+Acne,12,121,8.669,0.909,benzoyl peroxide / clindamycin,0.149,works great / got / cystic acne
+Acne,13,286,7.633,0.766,adapalene / benzoyl peroxide,0.213,moisturizer / started / burning
+Acne,14,366,6.352,0.563,doxycycline,0.224,got worse / cheeks / im
+Acne,15,42,6.524,0.548,ethinyl estradiol / norgestimate,0.929,tri sprintec / periods / weight
+Acne,16,80,5.8,0.5,drospirenone / ethinyl estradiol,0.325,mood swings / birth control / weight
+Acne,17,182,7.67,0.775,tretinoin,0.522,tretinoin cream / started / dry
+Acne,18,195,8.354,0.831,isotretinoin,0.769,accutane / severe / cystic
+Acne,19,112,7.589,0.759,dapsone,0.795,aczone / twice / chin
+Acne,20,235,8.621,0.885,isotretinoin,0.983,accutane / lips dry / joint
+Acne,21,350,6.243,0.566,doxycycline,0.329,doxycycline / taking / got
+Acne,22,47,6.277,0.553,ethinyl estradiol / norgestimate,0.66,tri cyclen / birth control / mood swings
+Acne,23,126,6.127,0.571,doxycycline,0.175,didnt work / years / pimples
+Acne,24,186,7.828,0.774,doxycycline,0.183,seeing results / years / dermatologist
+Birth Control,0,1269,6.545,0.588,ethinyl estradiol / norethindrone,0.209,pill / acne / time
+Birth Control,1,1460,5.377,0.414,etonogestrel,0.203,sex drive / time / weight
+Birth Control,2,1291,7.982,0.795,levonorgestrel (G02BA),0.837,iud / minutes / cramping
+Birth Control,3,1235,5.858,0.491,ethinyl estradiol / norethindrone,0.27,period / bad / pack
+Birth Control,4,564,6.206,0.541,medroxyprogesterone,0.695,depo shot / weight / time
+Birth Control,5,1042,3.619,0.188,ethinyl estradiol / norethindrone,0.185,depression / time / dont
+Birth Control,6,759,6.54,0.592,copper,0.559,iud / cramping / years
+Birth Control,7,1164,5.042,0.364,ethinyl estradiol / norethindrone,0.213,mood swings / weight / time
+Birth Control,8,330,5.942,0.497,ethinyl estradiol / norgestimate,0.606,tri cyclen / weight / insurance
+Birth Control,9,683,6.553,0.572,etonogestrel,0.987,implanon inserted / year / removed
+Birth Control,10,682,4.635,0.298,etonogestrel,0.321,gained pounds / time / 20
+Birth Control,11,512,7.037,0.678,etonogestrel,0.291,weight / acne / time
+Birth Control,12,714,8.377,0.852,etonogestrel,0.235,pill / gain acne / sex drive
+Birth Control,13,382,7.034,0.688,ethinyl estradiol / norelgestromin,0.929,patch / ortho / started
+Birth Control,14,1903,5.938,0.52,ethinyl estradiol / norethindrone,0.183,pill / acne / time
+Birth Control,15,783,7.257,0.681,levonorgestrel (G02BA),0.951,mirena inserted / children / cramping
+Birth Control,16,938,6.45,0.57,etonogestrel,0.247,weight gain / year / havent
+Birth Control,17,303,6.997,0.63,etonogestrel,0.241,weight / periods / acne
+Birth Control,18,530,7.974,0.766,etonogestrel,0.209,birth control / time / great
+Birth Control,19,915,4.93,0.373,ethinyl estradiol / norethindrone,0.286,started taking / acne / sprintec
+Birth Control,20,394,6.619,0.607,ethinyl estradiol / norethindrone,0.865,lo loestrin / years / switched
+Birth Control,21,792,3.946,0.223,etonogestrel,0.587,stop bleeding / ive / straight
+Birth Control,22,870,6.236,0.546,etonogestrel,0.985,nexplanon inserted / weight / removed
+Depression,0,384,7.091,0.698,vilazodone,0.125,50 mg / days / anxiety
+Depression,1,230,7.513,0.743,desvenlafaxine,0.935,pristiq / better / pristiq weeks
+Depression,2,234,7.688,0.765,bupropion,0.838,wellbutrin / years / xl
+Depression,3,334,7.198,0.689,aripiprazole,0.111,weight gain / year / lexapro
+Depression,4,151,9.623,0.993,fluoxetine,0.146,saved life / zoloft / year
+Depression,5,188,7.511,0.75,bupropion,0.138,dry mouth / started / little
+Depression,6,417,5.935,0.53,bupropion,0.115,didnt work / life / doctor
+Depression,7,344,6.206,0.558,mirtazapine,0.18,slept / started / ive
+Depression,8,874,6.427,0.587,duloxetine,0.088,better / cymbalta / ive
+Depression,9,210,7.252,0.719,sertraline,0.114,mood swings / improved / im
+Depression,10,122,8.525,0.852,venlafaxine,0.107,works great / time / drug
+Depression,11,435,8.087,0.816,sertraline,0.133,20 years / zoloft / doctor
+Depression,12,88,5.386,0.443,venlafaxine,0.216,withdrawal / doctor / turkey
+Depression,13,100,5.52,0.5,bupropion,0.14,help depression / didnt / years
+Depression,14,235,7.196,0.711,escitalopram,0.106,panic attacks / lexapro / im
+Depression,15,264,8.64,0.898,bupropion,0.129,wellbutrin / years / feel
+Depression,16,207,5.903,0.536,sertraline,0.15,suicidal thoughts / time / going
+Depression,17,569,7.248,0.71,sertraline,0.137,feeling / time / dont
+Depression,18,264,6.458,0.583,bupropion,0.091,severe / drug / say
+Depression,19,551,6.889,0.67,sertraline,0.118,sexual effects / viibryd / weeks
+Depression,20,184,7.332,0.75,venlafaxine,0.766,effexor xr / years / did
+Depression,21,160,9.5,0.975,sertraline,0.138,changed life / doctor / time
+Depression,22,214,7.159,0.715,sertraline,0.15,sex drive / time / weight
+Depression,23,127,8.26,0.843,fluoxetine,0.087,helps sleep / ive / time
+Depression,24,136,8.118,0.838,bupropion,0.096,anti depressants / ive / months
+Depression,25,87,5.437,0.402,bupropion,0.138,high blood / pristiq / heart
+Pain,0,65,8.062,0.815,diclofenac (M02AA),0.846,voltaren gel / knee / doctor
+Pain,1,124,8.5,0.887,acetaminophen / hydrocodone,0.137,really helps / years / tramadol
+Pain,2,1142,7.148,0.7,tramadol,0.13,took / stomach / tramadol
+Pain,3,162,8.716,0.914,tramadol,0.123,surgery / mg / days
+Pain,4,182,8.412,0.835,hydromorphone,0.582,kidney stone / given dilaudid / severe
+Pain,5,378,9.048,0.939,oxycodone,0.225,chronic / able / surgeries
+Pain,6,56,7.018,0.643,acetaminophen / hydrocodone,0.25,teeth removed / having wisdom / wisdom tooth
+Pain,7,131,7.855,0.809,oxymorphone,0.855,opana er / twice / 12 hours
+Pain,8,132,7.674,0.795,tramadol,0.136,bad effect / years / tramadol
+Pain,9,195,8.21,0.841,acetaminophen / hydrocodone,0.113,worked wonders / tooth / time
+Pain,10,113,8.363,0.867,tramadol,0.133,good / tramadol / time
+Pain,11,171,8.094,0.83,gabapentin,0.181,nerve damage / years / doctor
+Pain,12,110,9.309,0.973,oxycodone,0.164,best medicine / years / thing
+Pain,13,152,6.961,0.678,tramadol,0.138,migraine / severe / works
+Pain,14,360,7.272,0.728,tramadol,0.158,effects / nucynta / tramadol
+Pain,15,133,8.128,0.82,acetaminophen / hydrocodone,0.353,norco / better / 10 325
+Pain,16,220,7.641,0.777,amitriptyline,0.182,nights sleep / started / able
+Pain,17,178,7.758,0.792,gabapentin,0.219,300 / twice day / gabapentin
+Pain,18,65,4.123,0.385,lidocaine,0.8,lidoderm patches / waste / stick
+Pain,19,291,5.828,0.55,tramadol,0.155,didnt help / tramadol / work
+Pain,20,237,6.038,0.561,tramadol,0.19,doesnt / tramadol / years
+Pain,21,103,8.369,0.874,oxycodone,0.165,degenerative disc / taking / years
+Pain,22,62,8.274,0.871,acetaminophen / hydrocodone,0.532,prescribed lortab / severe / lortab years
+Pain,23,126,8.722,0.897,acetaminophen / hydrocodone,0.143,works great / severe / percocet
+Pain,24,160,7.781,0.831,fentanyl,0.444,patch / started / butrans
+Pain,25,139,6.597,0.597,ketorolac,0.122,felt like / minutes / doctor

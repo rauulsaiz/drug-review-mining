@@ -1,0 +1,5307 @@
+{
+  "n_reviews_all": 128663,
+  "n_reviews_in_scope": 36365,
+  "scope_by_condition": {
+    "Birth Control": {
+      "n_reviews": 19520,
+      "n_drugs": 19,
+      "mean_rating": 6.08
+    },
+    "Depression": {
+      "n_reviews": 7109,
+      "n_drugs": 52,
+      "mean_rating": 7.13
+    },
+    "Pain": {
+      "n_reviews": 5187,
+      "n_drugs": 72,
+      "mean_rating": 7.58
+    },
+    "Acne": {
+      "n_reviews": 4549,
+      "n_drugs": 34,
+      "mean_rating": 7.36
+    }
+  },
+  "tfidf": {
+    "Birth Control": {
+      "n_reviews": 19520,
+      "vocabulary": 20000,
+      "stop_words": 316
+    },
+    "Depression": {
+      "n_reviews": 7109,
+      "vocabulary": 12201,
+      "stop_words": 315
+    },
+    "Pain": {
+      "n_reviews": 5187,
+      "vocabulary": 6240,
+      "stop_words": 315
+    },
+    "Acne": {
+      "n_reviews": 4549,
+      "vocabulary": 8579,
+      "stop_words": 315
+    }
+  },
+  "svd": {
+    "Birth Control": {
+      "n_components": 300,
+      "explained_variance": 0.2225
+    },
+    "Depression": {
+      "n_components": 300,
+      "explained_variance": 0.2851
+    },
+    "Pain": {
+      "n_components": 300,
+      "explained_variance": 0.3807
+    },
+    "Acne": {
+      "n_components": 300,
+      "explained_variance": 0.3329
+    }
+  },
+  "kmeans_sweep": {
+    "Birth Control": {
+      "k_best": 23,
+      "db_best": 5.6934,
+      "sweep": {
+        "2": {
+          "db": 6.3132,
+          "inertia": 17422.53
+        },
+        "3": {
+          "db": 7.2966,
+          "inertia": 17254.93
+        },
+        "4": {
+          "db": 7.2241,
+          "inertia": 17119.35
+        },
+        "5": {
+          "db": 7.5306,
+          "inertia": 17012.64
+        },
+        "6": {
+          "db": 7.2844,
+          "inertia": 16910.16
+        },
+        "7": {
+          "db": 6.6189,
+          "inertia": 16818.51
+        },
+        "8": {
+          "db": 6.483,
+          "inertia": 16731.78
+        },
+        "9": {
+          "db": 6.2469,
+          "inertia": 16665.64
+        },
+        "10": {
+          "db": 6.0451,
+          "inertia": 16615.39
+        },
+        "11": {
+          "db": 6.3087,
+          "inertia": 16547.29
+        },
+        "12": {
+          "db": 6.2396,
+          "inertia": 16498.42
+        },
+        "13": {
+          "db": 5.9458,
+          "inertia": 16441.25
+        },
+        "14": {
+          "db": 6.0537,
+          "inertia": 16405.63
+        },
+        "15": {
+          "db": 5.7477,
+          "inertia": 16338.49
+        },
+        "16": {
+          "db": 5.8511,
+          "inertia": 16299.8
+        },
+        "17": {
+          "db": 5.9611,
+          "inertia": 16268.08
+        },
+        "18": {
+          "db": 5.7928,
+          "inertia": 16215.45
+        },
+        "19": {
+          "db": 5.8731,
+          "inertia": 16170.83
+        },
+        "20": {
+          "db": 5.8053,
+          "inertia": 16138.87
+        },
+        "21": {
+          "db": 5.6189,
+          "inertia": 16095.04
+        },
+        "22": {
+          "db": 5.5773,
+          "inertia": 16047.64
+        },
+        "23": {
+          "db": 5.6934,
+          "inertia": 16023.73
+        },
+        "24": {
+          "db": 5.6094,
+          "inertia": 15993.21
+        },
+        "25": {
+          "db": 5.5968,
+          "inertia": 15967.1
+        },
+        "26": {
+          "db": 5.5503,
+          "inertia": 15917.78
+        }
+      }
+    },
+    "Depression": {
+      "k_best": 26,
+      "db_best": 5.5601,
+      "sweep": {
+        "2": {
+          "db": 8.8595,
+          "inertia": 6498.17
+        },
+        "3": {
+          "db": 7.937,
+          "inertia": 6455.89
+        },
+        "4": {
+          "db": 7.8568,
+          "inertia": 6417.41
+        },
+        "5": {
+          "db": 8.4109,
+          "inertia": 6385.41
+        },
+        "6": {
+          "db": 8.0183,
+          "inertia": 6354.96
+        },
+        "7": {
+          "db": 7.772,
+          "inertia": 6331.94
+        },
+        "8": {
+          "db": 7.3251,
+          "inertia": 6301.97
+        },
+        "9": {
+          "db": 7.0915,
+          "inertia": 6272.55
+        },
+        "10": {
+          "db": 7.0499,
+          "inertia": 6252.07
+        },
+        "11": {
+          "db": 6.8021,
+          "inertia": 6228.85
+        },
+        "12": {
+          "db": 6.5346,
+          "inertia": 6202.85
+        },
+        "13": {
+          "db": 6.5922,
+          "inertia": 6186.49
+        },
+        "14": {
+          "db": 6.435,
+          "inertia": 6166.93
+        },
+        "15": {
+          "db": 6.463,
+          "inertia": 6152.76
+        },
+        "16": {
+          "db": 6.2559,
+          "inertia": 6129.23
+        },
+        "17": {
+          "db": 6.1516,
+          "inertia": 6113.46
+        },
+        "18": {
+          "db": 6.1237,
+          "inertia": 6098.44
+        },
+        "19": {
+          "db": 6.0368,
+          "inertia": 6087.58
+        },
+        "20": {
+          "db": 6.0623,
+          "inertia": 6069.38
+        },
+        "21": {
+          "db": 5.7444,
+          "inertia": 6051.36
+        },
+        "22": {
+          "db": 5.8276,
+          "inertia": 6040.29
+        },
+        "23": {
+          "db": 5.7855,
+          "inertia": 6022.84
+        },
+        "24": {
+          "db": 5.8167,
+          "inertia": 6012.61
+        },
+        "25": {
+          "db": 5.803,
+          "inertia": 6002.19
+        },
+        "26": {
+          "db": 5.5601,
+          "inertia": 5982.24
+        }
+      }
+    },
+    "Pain": {
+      "k_best": 26,
+      "db_best": 5.0448,
+      "sweep": {
+        "2": {
+          "db": 6.6611,
+          "inertia": 4848.79
+        },
+        "3": {
+          "db": 8.9209,
+          "inertia": 4811.22
+        },
+        "4": {
+          "db": 8.3616,
+          "inertia": 4777.94
+        },
+        "5": {
+          "db": 7.6286,
+          "inertia": 4745.87
+        },
+        "6": {
+          "db": 7.401,
+          "inertia": 4718.17
+        },
+        "7": {
+          "db": 6.971,
+          "inertia": 4693.36
+        },
+        "8": {
+          "db": 6.8893,
+          "inertia": 4674.77
+        },
+        "9": {
+          "db": 6.3096,
+          "inertia": 4650.34
+        },
+        "10": {
+          "db": 6.0603,
+          "inertia": 4629.09
+        },
+        "11": {
+          "db": 6.4442,
+          "inertia": 4611.36
+        },
+        "12": {
+          "db": 5.9854,
+          "inertia": 4592.4
+        },
+        "13": {
+          "db": 6.2519,
+          "inertia": 4581.91
+        },
+        "14": {
+          "db": 6.044,
+          "inertia": 4562.54
+        },
+        "15": {
+          "db": 5.9683,
+          "inertia": 4544.06
+        },
+        "16": {
+          "db": 5.7648,
+          "inertia": 4531.8
+        },
+        "17": {
+          "db": 5.794,
+          "inertia": 4516.09
+        },
+        "18": {
+          "db": 5.5202,
+          "inertia": 4498.78
+        },
+        "19": {
+          "db": 5.4494,
+          "inertia": 4482.75
+        },
+        "20": {
+          "db": 5.6687,
+          "inertia": 4470.06
+        },
+        "21": {
+          "db": 5.5527,
+          "inertia": 4458.91
+        },
+        "22": {
+          "db": 5.2512,
+          "inertia": 4440.88
+        },
+        "23": {
+          "db": 5.4481,
+          "inertia": 4435.34
+        },
+        "24": {
+          "db": 5.3566,
+          "inertia": 4420.36
+        },
+        "25": {
+          "db": 5.1742,
+          "inertia": 4402.04
+        },
+        "26": {
+          "db": 5.0448,
+          "inertia": 4393.81
+        }
+      }
+    },
+    "Acne": {
+      "k_best": 25,
+      "db_best": 5.6463,
+      "sweep": {
+        "2": {
+          "db": 9.1186,
+          "inertia": 4140.03
+        },
+        "3": {
+          "db": 8.4229,
+          "inertia": 4103.28
+        },
+        "4": {
+          "db": 8.1959,
+          "inertia": 4072.1
+        },
+        "5": {
+          "db": 7.7721,
+          "inertia": 4052.19
+        },
+        "6": {
+          "db": 8.1139,
+          "inertia": 4036.34
+        },
+        "7": {
+          "db": 7.5653,
+          "inertia": 4017.04
+        },
+        "8": {
+          "db": 7.3323,
+          "inertia": 4001.98
+        },
+        "9": {
+          "db": 7.3423,
+          "inertia": 3988.34
+        },
+        "10": {
+          "db": 7.1242,
+          "inertia": 3972.14
+        },
+        "11": {
+          "db": 6.907,
+          "inertia": 3958.61
+        },
+        "12": {
+          "db": 6.6948,
+          "inertia": 3946.76
+        },
+        "13": {
+          "db": 6.5789,
+          "inertia": 3935.36
+        },
+        "14": {
+          "db": 6.4774,
+          "inertia": 3926.54
+        },
+        "15": {
+          "db": 6.5254,
+          "inertia": 3914.2
+        },
+        "16": {
+          "db": 6.4043,
+          "inertia": 3906.72
+        },
+        "17": {
+          "db": 6.2069,
+          "inertia": 3891.23
+        },
+        "18": {
+          "db": 6.2275,
+          "inertia": 3879.3
+        },
+        "19": {
+          "db": 6.0716,
+          "inertia": 3870.89
+        },
+        "20": {
+          "db": 6.0035,
+          "inertia": 3866.39
+        },
+        "21": {
+          "db": 5.89,
+          "inertia": 3856.42
+        },
+        "22": {
+          "db": 6.0313,
+          "inertia": 3844.07
+        },
+        "23": {
+          "db": 5.8962,
+          "inertia": 3837.84
+        },
+        "24": {
+          "db": 5.6879,
+          "inertia": 3828.36
+        },
+        "25": {
+          "db": 5.6463,
+          "inertia": 3820.56
+        },
+        "26": {
+          "db": 5.6767,
+          "inertia": 3810.13
+        }
+      }
+    }
+  },
+  "comparison": [
+    {
+      "condition": "Birth Control",
+      "algorithm": "k-means",
+      "n_clusters": 23,
+      "noise_pct": 0.0,
+      "db_index": 5.6934
+    },
+    {
+      "condition": "Birth Control",
+      "algorithm": "DBSCAN",
+      "n_clusters": 2,
+      "noise_pct": 0.999,
+      "db_index": 0.7755
+    },
+    {
+      "condition": "Depression",
+      "algorithm": "k-means",
+      "n_clusters": 26,
+      "noise_pct": 0.0,
+      "db_index": 5.5601
+    },
+    {
+      "condition": "Depression",
+      "algorithm": "DBSCAN",
+      "n_clusters": 3,
+      "noise_pct": 0.314,
+      "db_index": 2.0008
+    },
+    {
+      "condition": "Pain",
+      "algorithm": "k-means",
+      "n_clusters": 26,
+      "noise_pct": 0.0,
+      "db_index": 5.0448
+    },
+    {
+      "condition": "Pain",
+      "algorithm": "DBSCAN",
+      "n_clusters": 4,
+      "noise_pct": 0.266,
+      "db_index": 2.1574
+    },
+    {
+      "condition": "Acne",
+      "algorithm": "k-means",
+      "n_clusters": 25,
+      "noise_pct": 0.0,
+      "db_index": 5.6463
+    },
+    {
+      "condition": "Acne",
+      "algorithm": "DBSCAN",
+      "n_clusters": 9,
+      "noise_pct": 0.973,
+      "db_index": 1.6765
+    }
+  ],
+  "rating_vs_cluster": {
+    "Birth Control": {
+      "H": 2544.83,
+      "p": 0.0,
+      "significant": true
+    },
+    "Depression": {
+      "H": 684.72,
+      "p": 2.1850608733701436e-128,
+      "significant": true
+    },
+    "Pain": {
+      "H": 476.74,
+      "p": 5.022259940972411e-85,
+      "significant": true
+    },
+    "Acne": {
+      "H": 459.48,
+      "p": 4.160967704477911e-82,
+      "significant": true
+    }
+  },
+  "k_best": {
+    "Birth Control": 23,
+    "Depression": 26,
+    "Pain": 26,
+    "Acne": 25
+  },
+  "dbscan_best_params": {
+    "Birth Control": {
+      "eps": 0.7,
+      "min_samples": 5
+    },
+    "Depression": {
+      "eps": 1.0,
+      "min_samples": 5
+    },
+    "Pain": {
+      "eps": 1.0,
+      "min_samples": 10
+    },
+    "Acne": {
+      "eps": 1.0,
+      "min_samples": 10
+    }
+  },
+  "profiles": {
+    "Birth Control": {
+      "0": {
+        "size": 1270,
+        "mean_rating": 6.55,
+        "std_rating": 3.23,
+        "top_terms": [
+          [
+            "side effects",
+            0.072
+          ],
+          [
+            "effects",
+            0.0717
+          ],
+          [
+            "side",
+            0.0692
+          ],
+          [
+            "not",
+            0.0353
+          ],
+          [
+            "pill",
+            0.0275
+          ],
+          [
+            "but",
+            0.0271
+          ],
+          [
+            "months",
+            0.0187
+          ],
+          [
+            "period",
+            0.0178
+          ],
+          [
+            "month",
+            0.0171
+          ],
+          [
+            "no",
+            0.0168
+          ]
+        ]
+      },
+      "1": {
+        "size": 1461,
+        "mean_rating": 5.38,
+        "std_rating": 3.04,
+        "top_terms": [
+          [
+            "sex drive",
+            0.0766
+          ],
+          [
+            "drive",
+            0.0756
+          ],
+          [
+            "sex",
+            0.0752
+          ],
+          [
+            "not",
+            0.034
+          ],
+          [
+            "no",
+            0.029
+          ],
+          [
+            "no sex",
+            0.0278
+          ],
+          [
+            "no sex drive",
+            0.0277
+          ],
+          [
+            "but",
+            0.0276
+          ],
+          [
+            "pill",
+            0.0244
+          ],
+          [
+            "months",
+            0.0216
+          ]
+        ]
+      },
+      "2": {
+        "size": 1291,
+        "mean_rating": 7.98,
+        "std_rating": 2.4,
+        "top_terms": [
+          [
+            "insertion",
+            0.0547
+          ],
+          [
+            "pain",
+            0.053
+          ],
+          [
+            "skyla",
+            0.0501
+          ],
+          [
+            "but",
+            0.0363
+          ],
+          [
+            "not",
+            0.0362
+          ],
+          [
+            "cramps",
+            0.0359
+          ],
+          [
+            "cramping",
+            0.0351
+          ],
+          [
+            "inserted",
+            0.032
+          ],
+          [
+            "felt",
+            0.0301
+          ],
+          [
+            "painful",
+            0.0295
+          ]
+        ]
+      },
+      "3": {
+        "size": 1235,
+        "mean_rating": 5.86,
+        "std_rating": 3.12,
+        "top_terms": [
+          [
+            "period",
+            0.0542
+          ],
+          [
+            "days",
+            0.0454
+          ],
+          [
+            "month",
+            0.0387
+          ],
+          [
+            "not",
+            0.0322
+          ],
+          [
+            "but",
+            0.0313
+          ],
+          [
+            "cramps",
+            0.0293
+          ],
+          [
+            "week",
+            0.0271
+          ],
+          [
+            "pill",
+            0.0264
+          ],
+          [
+            "periods",
+            0.0259
+          ],
+          [
+            "heavy",
+            0.0258
+          ]
+        ]
+      },
+      "4": {
+        "size": 564,
+        "mean_rating": 6.21,
+        "std_rating": 3.4,
+        "top_terms": [
+          [
+            "shot",
+            0.1297
+          ],
+          [
+            "depo",
+            0.0946
+          ],
+          [
+            "depo shot",
+            0.0536
+          ],
+          [
+            "not",
+            0.0389
+          ],
+          [
+            "but",
+            0.0278
+          ],
+          [
+            "period",
+            0.0262
+          ],
+          [
+            "years",
+            0.0256
+          ],
+          [
+            "got",
+            0.0247
+          ],
+          [
+            "weight",
+            0.0238
+          ],
+          [
+            "depo provera",
+            0.0233
+          ]
+        ]
+      },
+      "5": {
+        "size": 1042,
+        "mean_rating": 3.62,
+        "std_rating": 2.89,
+        "top_terms": [
+          [
+            "feel",
+            0.0561
+          ],
+          [
+            "not",
+            0.0411
+          ],
+          [
+            "like",
+            0.041
+          ],
+          [
+            "feel like",
+            0.0315
+          ],
+          [
+            "anxiety",
+            0.0283
+          ],
+          [
+            "but",
+            0.027
+          ],
+          [
+            "pill",
+            0.0268
+          ],
+          [
+            "just",
+            0.0224
+          ],
+          [
+            "depressed",
+            0.0218
+          ],
+          [
+            "depression",
+            0.0216
+          ]
+        ]
+      },
+      "6": {
+        "size": 759,
+        "mean_rating": 6.54,
+        "std_rating": 3.39,
+        "top_terms": [
+          [
+            "iud",
+            0.0858
+          ],
+          [
+            "paragard",
+            0.0446
+          ],
+          [
+            "not",
+            0.0361
+          ],
+          [
+            "insertion",
+            0.034
+          ],
+          [
+            "pain",
+            0.0307
+          ],
+          [
+            "but",
+            0.0298
+          ],
+          [
+            "inserted",
+            0.0261
+          ],
+          [
+            "painful",
+            0.0254
+          ],
+          [
+            "days",
+            0.0253
+          ],
+          [
+            "cramps",
+            0.0252
+          ]
+        ]
+      },
+      "7": {
+        "size": 1164,
+        "mean_rating": 5.04,
+        "std_rating": 3.21,
+        "top_terms": [
+          [
+            "mood swings",
+            0.0743
+          ],
+          [
+            "swings",
+            0.0742
+          ],
+          [
+            "mood",
+            0.0716
+          ],
+          [
+            "not",
+            0.0315
+          ],
+          [
+            "but",
+            0.025
+          ],
+          [
+            "pill",
+            0.0244
+          ],
+          [
+            "months",
+            0.0226
+          ],
+          [
+            "acne",
+            0.0209
+          ],
+          [
+            "no",
+            0.0201
+          ],
+          [
+            "period",
+            0.0193
+          ]
+        ]
+      },
+      "8": {
+        "size": 330,
+        "mean_rating": 5.94,
+        "std_rating": 3.27,
+        "top_terms": [
+          [
+            "tri",
+            0.1187
+          ],
+          [
+            "cyclen",
+            0.1143
+          ],
+          [
+            "tri cyclen",
+            0.111
+          ],
+          [
+            "ortho",
+            0.1102
+          ],
+          [
+            "ortho tri",
+            0.1086
+          ],
+          [
+            "ortho tri cyclen",
+            0.1017
+          ],
+          [
+            "lo",
+            0.0723
+          ],
+          [
+            "cyclen lo",
+            0.0695
+          ],
+          [
+            "tri cyclen lo",
+            0.069
+          ],
+          [
+            "not",
+            0.0297
+          ]
+        ]
+      },
+      "9": {
+        "size": 683,
+        "mean_rating": 6.55,
+        "std_rating": 3.09,
+        "top_terms": [
+          [
+            "implanon",
+            0.1231
+          ],
+          [
+            "not",
+            0.0377
+          ],
+          [
+            "period",
+            0.0321
+          ],
+          [
+            "got implanon",
+            0.0315
+          ],
+          [
+            "but",
+            0.0308
+          ],
+          [
+            "got",
+            0.029
+          ],
+          [
+            "months",
+            0.0278
+          ],
+          [
+            "implanon inserted",
+            0.0246
+          ],
+          [
+            "inserted",
+            0.0226
+          ],
+          [
+            "weight",
+            0.0224
+          ]
+        ]
+      },
+      "10": {
+        "size": 683,
+        "mean_rating": 4.63,
+        "std_rating": 2.93,
+        "top_terms": [
+          [
+            "pounds",
+            0.0855
+          ],
+          [
+            "gained",
+            0.0698
+          ],
+          [
+            "not",
+            0.0321
+          ],
+          [
+            "months",
+            0.0302
+          ],
+          [
+            "10 pounds",
+            0.0295
+          ],
+          [
+            "weight",
+            0.0277
+          ],
+          [
+            "20 pounds",
+            0.0263
+          ],
+          [
+            "but",
+            0.026
+          ],
+          [
+            "10",
+            0.0253
+          ],
+          [
+            "20",
+            0.0248
+          ]
+        ]
+      },
+      "11": {
+        "size": 512,
+        "mean_rating": 7.04,
+        "std_rating": 2.99,
+        "top_terms": [
+          [
+            "gained weight",
+            0.0929
+          ],
+          [
+            "gained",
+            0.0742
+          ],
+          [
+            "not gained",
+            0.0658
+          ],
+          [
+            "not gained weight",
+            0.0627
+          ],
+          [
+            "weight",
+            0.0602
+          ],
+          [
+            "not",
+            0.0474
+          ],
+          [
+            "but",
+            0.0348
+          ],
+          [
+            "pill",
+            0.0258
+          ],
+          [
+            "period",
+            0.0245
+          ],
+          [
+            "months",
+            0.0243
+          ]
+        ]
+      },
+      "12": {
+        "size": 714,
+        "mean_rating": 8.38,
+        "std_rating": 2.1,
+        "top_terms": [
+          [
+            "no weight gain",
+            0.0926
+          ],
+          [
+            "no weight",
+            0.0918
+          ],
+          [
+            "no",
+            0.0785
+          ],
+          [
+            "weight gain",
+            0.0684
+          ],
+          [
+            "gain",
+            0.0637
+          ],
+          [
+            "weight",
+            0.0548
+          ],
+          [
+            "gain no",
+            0.0405
+          ],
+          [
+            "weight gain no",
+            0.0402
+          ],
+          [
+            "but",
+            0.028
+          ],
+          [
+            "not",
+            0.028
+          ]
+        ]
+      },
+      "13": {
+        "size": 382,
+        "mean_rating": 7.03,
+        "std_rating": 3.0,
+        "top_terms": [
+          [
+            "patch",
+            0.1821
+          ],
+          [
+            "not",
+            0.0343
+          ],
+          [
+            "evra",
+            0.0325
+          ],
+          [
+            "xulane",
+            0.0281
+          ],
+          [
+            "ortho evra",
+            0.0279
+          ],
+          [
+            "but",
+            0.0276
+          ],
+          [
+            "week",
+            0.0267
+          ],
+          [
+            "using",
+            0.0234
+          ],
+          [
+            "ortho",
+            0.0229
+          ],
+          [
+            "love",
+            0.0209
+          ]
+        ]
+      },
+      "14": {
+        "size": 1904,
+        "mean_rating": 5.94,
+        "std_rating": 3.52,
+        "top_terms": [
+          [
+            "not",
+            0.0302
+          ],
+          [
+            "pill",
+            0.0255
+          ],
+          [
+            "but",
+            0.0241
+          ],
+          [
+            "acne",
+            0.0215
+          ],
+          [
+            "months",
+            0.0202
+          ],
+          [
+            "no",
+            0.02
+          ],
+          [
+            "years",
+            0.019
+          ],
+          [
+            "periods",
+            0.0178
+          ],
+          [
+            "never",
+            0.0164
+          ],
+          [
+            "love",
+            0.016
+          ]
+        ]
+      },
+      "15": {
+        "size": 783,
+        "mean_rating": 7.26,
+        "std_rating": 3.04,
+        "top_terms": [
+          [
+            "mirena",
+            0.1251
+          ],
+          [
+            "not",
+            0.0356
+          ],
+          [
+            "insertion",
+            0.0347
+          ],
+          [
+            "but",
+            0.0281
+          ],
+          [
+            "inserted",
+            0.0278
+          ],
+          [
+            "cramping",
+            0.0271
+          ],
+          [
+            "painful",
+            0.0268
+          ],
+          [
+            "no",
+            0.0264
+          ],
+          [
+            "mirena inserted",
+            0.0264
+          ],
+          [
+            "years",
+            0.0261
+          ]
+        ]
+      },
+      "16": {
+        "size": 938,
+        "mean_rating": 6.45,
+        "std_rating": 3.16,
+        "top_terms": [
+          [
+            "weight gain",
+            0.0726
+          ],
+          [
+            "gain",
+            0.0713
+          ],
+          [
+            "weight",
+            0.0653
+          ],
+          [
+            "not",
+            0.0353
+          ],
+          [
+            "but",
+            0.0292
+          ],
+          [
+            "pill",
+            0.0271
+          ],
+          [
+            "acne",
+            0.0243
+          ],
+          [
+            "no",
+            0.0215
+          ],
+          [
+            "periods",
+            0.0208
+          ],
+          [
+            "months",
+            0.0206
+          ]
+        ]
+      },
+      "17": {
+        "size": 304,
+        "mean_rating": 7.0,
+        "std_rating": 2.98,
+        "top_terms": [
+          [
+            "gain weight",
+            0.1044
+          ],
+          [
+            "not gain",
+            0.093
+          ],
+          [
+            "not gain weight",
+            0.091
+          ],
+          [
+            "did not gain",
+            0.0816
+          ],
+          [
+            "gain",
+            0.066
+          ],
+          [
+            "did",
+            0.0623
+          ],
+          [
+            "did not",
+            0.061
+          ],
+          [
+            "weight",
+            0.058
+          ],
+          [
+            "not",
+            0.0499
+          ],
+          [
+            "but",
+            0.0292
+          ]
+        ]
+      },
+      "18": {
+        "size": 530,
+        "mean_rating": 7.97,
+        "std_rating": 2.87,
+        "top_terms": [
+          [
+            "no side",
+            0.1144
+          ],
+          [
+            "no side effects",
+            0.1139
+          ],
+          [
+            "side effects",
+            0.0747
+          ],
+          [
+            "effects",
+            0.0738
+          ],
+          [
+            "side",
+            0.0703
+          ],
+          [
+            "no",
+            0.0695
+          ],
+          [
+            "not",
+            0.028
+          ],
+          [
+            "pill",
+            0.0251
+          ],
+          [
+            "period",
+            0.0247
+          ],
+          [
+            "but",
+            0.0239
+          ]
+        ]
+      },
+      "19": {
+        "size": 915,
+        "mean_rating": 4.93,
+        "std_rating": 3.25,
+        "top_terms": [
+          [
+            "taking",
+            0.083
+          ],
+          [
+            "started",
+            0.0554
+          ],
+          [
+            "started taking",
+            0.0535
+          ],
+          [
+            "pill",
+            0.0493
+          ],
+          [
+            "taking pill",
+            0.0414
+          ],
+          [
+            "not",
+            0.0312
+          ],
+          [
+            "but",
+            0.025
+          ],
+          [
+            "months",
+            0.0211
+          ],
+          [
+            "period",
+            0.0201
+          ],
+          [
+            "month",
+            0.0195
+          ]
+        ]
+      },
+      "20": {
+        "size": 394,
+        "mean_rating": 6.62,
+        "std_rating": 3.2,
+        "top_terms": [
+          [
+            "loestrin",
+            0.1142
+          ],
+          [
+            "fe",
+            0.0889
+          ],
+          [
+            "lo loestrin",
+            0.079
+          ],
+          [
+            "lo",
+            0.0716
+          ],
+          [
+            "loestrin fe",
+            0.064
+          ],
+          [
+            "lo loestrin fe",
+            0.0588
+          ],
+          [
+            "24",
+            0.0431
+          ],
+          [
+            "loestrin 24",
+            0.0418
+          ],
+          [
+            "24 fe",
+            0.0393
+          ],
+          [
+            "loestrin 24 fe",
+            0.0321
+          ]
+        ]
+      },
+      "21": {
+        "size": 792,
+        "mean_rating": 3.95,
+        "std_rating": 2.94,
+        "top_terms": [
+          [
+            "bleeding",
+            0.093
+          ],
+          [
+            "stop",
+            0.0424
+          ],
+          [
+            "not",
+            0.0364
+          ],
+          [
+            "months",
+            0.0356
+          ],
+          [
+            "weeks",
+            0.0286
+          ],
+          [
+            "period",
+            0.0258
+          ],
+          [
+            "but",
+            0.024
+          ],
+          [
+            "got",
+            0.0234
+          ],
+          [
+            "month",
+            0.0222
+          ],
+          [
+            "implant",
+            0.0218
+          ]
+        ]
+      },
+      "22": {
+        "size": 870,
+        "mean_rating": 6.24,
+        "std_rating": 3.24,
+        "top_terms": [
+          [
+            "nexplanon",
+            0.1005
+          ],
+          [
+            "not",
+            0.0395
+          ],
+          [
+            "got",
+            0.0366
+          ],
+          [
+            "got nexplanon",
+            0.0363
+          ],
+          [
+            "period",
+            0.0338
+          ],
+          [
+            "but",
+            0.0313
+          ],
+          [
+            "implant",
+            0.0262
+          ],
+          [
+            "months",
+            0.0261
+          ],
+          [
+            "getting",
+            0.0219
+          ],
+          [
+            "weeks",
+            0.0206
+          ]
+        ]
+      }
+    },
+    "Depression": {
+      "0": {
+        "size": 384,
+        "mean_rating": 7.09,
+        "std_rating": 2.92,
+        "top_terms": [
+          [
+            "mg",
+            0.1107
+          ],
+          [
+            "10",
+            0.04
+          ],
+          [
+            "10 mg",
+            0.0396
+          ],
+          [
+            "20 mg",
+            0.0347
+          ],
+          [
+            "20",
+            0.0327
+          ],
+          [
+            "50 mg",
+            0.03
+          ],
+          [
+            "50",
+            0.0287
+          ],
+          [
+            "but",
+            0.028
+          ],
+          [
+            "not",
+            0.0269
+          ],
+          [
+            "day",
+            0.0256
+          ]
+        ]
+      },
+      "1": {
+        "size": 230,
+        "mean_rating": 7.51,
+        "std_rating": 2.76,
+        "top_terms": [
+          [
+            "pristiq",
+            0.1468
+          ],
+          [
+            "taking pristiq",
+            0.0366
+          ],
+          [
+            "not",
+            0.0307
+          ],
+          [
+            "but",
+            0.0292
+          ],
+          [
+            "taking",
+            0.0283
+          ],
+          [
+            "feel",
+            0.0269
+          ],
+          [
+            "side",
+            0.0231
+          ],
+          [
+            "better",
+            0.0218
+          ],
+          [
+            "effects",
+            0.0217
+          ],
+          [
+            "years",
+            0.0211
+          ]
+        ]
+      },
+      "2": {
+        "size": 234,
+        "mean_rating": 7.69,
+        "std_rating": 2.54,
+        "top_terms": [
+          [
+            "wellbutrin",
+            0.1113
+          ],
+          [
+            "xl",
+            0.0543
+          ],
+          [
+            "wellbutrin xl",
+            0.0417
+          ],
+          [
+            "not",
+            0.0342
+          ],
+          [
+            "but",
+            0.0283
+          ],
+          [
+            "taking",
+            0.0259
+          ],
+          [
+            "150",
+            0.024
+          ],
+          [
+            "started",
+            0.0236
+          ],
+          [
+            "taking wellbutrin",
+            0.0232
+          ],
+          [
+            "day",
+            0.0231
+          ]
+        ]
+      },
+      "3": {
+        "size": 334,
+        "mean_rating": 7.2,
+        "std_rating": 2.65,
+        "top_terms": [
+          [
+            "weight",
+            0.1103
+          ],
+          [
+            "gain",
+            0.0941
+          ],
+          [
+            "weight gain",
+            0.0849
+          ],
+          [
+            "but",
+            0.0347
+          ],
+          [
+            "not",
+            0.0341
+          ],
+          [
+            "gained",
+            0.0331
+          ],
+          [
+            "lbs",
+            0.0241
+          ],
+          [
+            "months",
+            0.0225
+          ],
+          [
+            "side",
+            0.0213
+          ],
+          [
+            "taking",
+            0.0208
+          ]
+        ]
+      },
+      "4": {
+        "size": 151,
+        "mean_rating": 9.62,
+        "std_rating": 0.75,
+        "top_terms": [
+          [
+            "saved",
+            0.1435
+          ],
+          [
+            "saved life",
+            0.1395
+          ],
+          [
+            "life",
+            0.0907
+          ],
+          [
+            "years",
+            0.029
+          ],
+          [
+            "not",
+            0.0257
+          ],
+          [
+            "but",
+            0.0233
+          ],
+          [
+            "literally",
+            0.0204
+          ],
+          [
+            "side",
+            0.0204
+          ],
+          [
+            "literally saved life",
+            0.0198
+          ],
+          [
+            "literally saved",
+            0.0198
+          ]
+        ]
+      },
+      "5": {
+        "size": 188,
+        "mean_rating": 7.51,
+        "std_rating": 2.53,
+        "top_terms": [
+          [
+            "dry",
+            0.1244
+          ],
+          [
+            "mouth",
+            0.1215
+          ],
+          [
+            "dry mouth",
+            0.1215
+          ],
+          [
+            "side",
+            0.0399
+          ],
+          [
+            "side effects",
+            0.0351
+          ],
+          [
+            "effects",
+            0.0345
+          ],
+          [
+            "but",
+            0.0321
+          ],
+          [
+            "not",
+            0.0303
+          ],
+          [
+            "feel",
+            0.022
+          ],
+          [
+            "taking",
+            0.0201
+          ]
+        ]
+      },
+      "6": {
+        "size": 417,
+        "mean_rating": 5.94,
+        "std_rating": 3.54,
+        "top_terms": [
+          [
+            "did not",
+            0.088
+          ],
+          [
+            "did",
+            0.0858
+          ],
+          [
+            "not",
+            0.0665
+          ],
+          [
+            "but",
+            0.0329
+          ],
+          [
+            "work",
+            0.0306
+          ],
+          [
+            "not work",
+            0.0292
+          ],
+          [
+            "did not work",
+            0.0273
+          ],
+          [
+            "taking",
+            0.0216
+          ],
+          [
+            "anxiety",
+            0.0209
+          ],
+          [
+            "feel",
+            0.0205
+          ]
+        ]
+      },
+      "7": {
+        "size": 344,
+        "mean_rating": 6.21,
+        "std_rating": 3.3,
+        "top_terms": [
+          [
+            "sleep",
+            0.081
+          ],
+          [
+            "night",
+            0.068
+          ],
+          [
+            "not",
+            0.038
+          ],
+          [
+            "hours",
+            0.0336
+          ],
+          [
+            "but",
+            0.0302
+          ],
+          [
+            "day",
+            0.0295
+          ],
+          [
+            "wake",
+            0.0249
+          ],
+          [
+            "morning",
+            0.0216
+          ],
+          [
+            "taking",
+            0.0212
+          ],
+          [
+            "took",
+            0.021
+          ]
+        ]
+      },
+      "8": {
+        "size": 874,
+        "mean_rating": 6.43,
+        "std_rating": 3.48,
+        "top_terms": [
+          [
+            "but",
+            0.0248
+          ],
+          [
+            "not",
+            0.0231
+          ],
+          [
+            "good",
+            0.0194
+          ],
+          [
+            "helped",
+            0.0184
+          ],
+          [
+            "taking",
+            0.0181
+          ],
+          [
+            "medicine",
+            0.0181
+          ],
+          [
+            "anxiety",
+            0.017
+          ],
+          [
+            "very",
+            0.0166
+          ],
+          [
+            "better",
+            0.0145
+          ],
+          [
+            "weeks",
+            0.0135
+          ]
+        ]
+      },
+      "9": {
+        "size": 210,
+        "mean_rating": 7.25,
+        "std_rating": 2.82,
+        "top_terms": [
+          [
+            "mood",
+            0.1089
+          ],
+          [
+            "swings",
+            0.0595
+          ],
+          [
+            "mood swings",
+            0.0588
+          ],
+          [
+            "but",
+            0.0308
+          ],
+          [
+            "not",
+            0.0291
+          ],
+          [
+            "feel",
+            0.0213
+          ],
+          [
+            "anxiety",
+            0.0208
+          ],
+          [
+            "months",
+            0.0186
+          ],
+          [
+            "day",
+            0.0177
+          ],
+          [
+            "very",
+            0.0174
+          ]
+        ]
+      },
+      "10": {
+        "size": 122,
+        "mean_rating": 8.52,
+        "std_rating": 2.18,
+        "top_terms": [
+          [
+            "works",
+            0.1876
+          ],
+          [
+            "great",
+            0.1039
+          ],
+          [
+            "works great",
+            0.088
+          ],
+          [
+            "very",
+            0.0285
+          ],
+          [
+            "works very",
+            0.0272
+          ],
+          [
+            "but",
+            0.024
+          ],
+          [
+            "works great but",
+            0.0236
+          ],
+          [
+            "medicine",
+            0.022
+          ],
+          [
+            "works wonders",
+            0.021
+          ],
+          [
+            "great but",
+            0.0194
+          ]
+        ]
+      },
+      "11": {
+        "size": 435,
+        "mean_rating": 8.09,
+        "std_rating": 2.6,
+        "top_terms": [
+          [
+            "years",
+            0.077
+          ],
+          [
+            "ago",
+            0.0369
+          ],
+          [
+            "years ago",
+            0.0296
+          ],
+          [
+            "but",
+            0.0258
+          ],
+          [
+            "life",
+            0.0258
+          ],
+          [
+            "anxiety",
+            0.0253
+          ],
+          [
+            "not",
+            0.0242
+          ],
+          [
+            "time",
+            0.0228
+          ],
+          [
+            "taking",
+            0.0203
+          ],
+          [
+            "started",
+            0.0185
+          ]
+        ]
+      },
+      "12": {
+        "size": 88,
+        "mean_rating": 5.39,
+        "std_rating": 3.36,
+        "top_terms": [
+          [
+            "cold",
+            0.1269
+          ],
+          [
+            "turkey",
+            0.1238
+          ],
+          [
+            "cold turkey",
+            0.1238
+          ],
+          [
+            "not",
+            0.0405
+          ],
+          [
+            "quit",
+            0.0383
+          ],
+          [
+            "quit cold",
+            0.0375
+          ],
+          [
+            "quit cold turkey",
+            0.0375
+          ],
+          [
+            "but",
+            0.0323
+          ],
+          [
+            "like",
+            0.0265
+          ],
+          [
+            "withdrawal",
+            0.0255
+          ]
+        ]
+      },
+      "13": {
+        "size": 100,
+        "mean_rating": 5.52,
+        "std_rating": 3.51,
+        "top_terms": [
+          [
+            "not help",
+            0.1553
+          ],
+          [
+            "did not help",
+            0.1419
+          ],
+          [
+            "help",
+            0.1171
+          ],
+          [
+            "did not",
+            0.0891
+          ],
+          [
+            "did",
+            0.0856
+          ],
+          [
+            "not",
+            0.0656
+          ],
+          [
+            "but",
+            0.0293
+          ],
+          [
+            "anxiety",
+            0.0259
+          ],
+          [
+            "not help anxiety",
+            0.0245
+          ],
+          [
+            "help anxiety",
+            0.021
+          ]
+        ]
+      },
+      "14": {
+        "size": 235,
+        "mean_rating": 7.2,
+        "std_rating": 3.19,
+        "top_terms": [
+          [
+            "panic",
+            0.1149
+          ],
+          [
+            "attacks",
+            0.1105
+          ],
+          [
+            "panic attacks",
+            0.1098
+          ],
+          [
+            "anxiety",
+            0.0417
+          ],
+          [
+            "not",
+            0.0353
+          ],
+          [
+            "but",
+            0.0319
+          ],
+          [
+            "anxiety panic attacks",
+            0.0259
+          ],
+          [
+            "anxiety panic",
+            0.0258
+          ],
+          [
+            "having",
+            0.0249
+          ],
+          [
+            "started",
+            0.0234
+          ]
+        ]
+      },
+      "15": {
+        "size": 264,
+        "mean_rating": 8.64,
+        "std_rating": 2.15,
+        "top_terms": [
+          [
+            "no side",
+            0.1172
+          ],
+          [
+            "no side effects",
+            0.1163
+          ],
+          [
+            "no",
+            0.0825
+          ],
+          [
+            "side effects",
+            0.0729
+          ],
+          [
+            "effects",
+            0.0707
+          ],
+          [
+            "side",
+            0.0695
+          ],
+          [
+            "not",
+            0.0263
+          ],
+          [
+            "years",
+            0.0249
+          ],
+          [
+            "but",
+            0.0241
+          ],
+          [
+            "feel",
+            0.023
+          ]
+        ]
+      },
+      "16": {
+        "size": 207,
+        "mean_rating": 5.9,
+        "std_rating": 3.63,
+        "top_terms": [
+          [
+            "thoughts",
+            0.1001
+          ],
+          [
+            "suicidal",
+            0.0945
+          ],
+          [
+            "suicidal thoughts",
+            0.0818
+          ],
+          [
+            "not",
+            0.0322
+          ],
+          [
+            "but",
+            0.0257
+          ],
+          [
+            "anxiety",
+            0.0249
+          ],
+          [
+            "weeks",
+            0.0243
+          ],
+          [
+            "taking",
+            0.0223
+          ],
+          [
+            "started",
+            0.0213
+          ],
+          [
+            "feel",
+            0.0212
+          ]
+        ]
+      },
+      "17": {
+        "size": 569,
+        "mean_rating": 7.25,
+        "std_rating": 3.05,
+        "top_terms": [
+          [
+            "like",
+            0.0643
+          ],
+          [
+            "feel",
+            0.0622
+          ],
+          [
+            "feel like",
+            0.0459
+          ],
+          [
+            "not",
+            0.0386
+          ],
+          [
+            "but",
+            0.0339
+          ],
+          [
+            "felt",
+            0.0327
+          ],
+          [
+            "just",
+            0.0262
+          ],
+          [
+            "taking",
+            0.0251
+          ],
+          [
+            "day",
+            0.0238
+          ],
+          [
+            "better",
+            0.0235
+          ]
+        ]
+      },
+      "18": {
+        "size": 264,
+        "mean_rating": 6.46,
+        "std_rating": 3.28,
+        "top_terms": [
+          [
+            "ca not",
+            0.1078
+          ],
+          [
+            "ca",
+            0.1076
+          ],
+          [
+            "not",
+            0.064
+          ],
+          [
+            "but",
+            0.0307
+          ],
+          [
+            "feel",
+            0.0284
+          ],
+          [
+            "like",
+            0.0242
+          ],
+          [
+            "day",
+            0.0228
+          ],
+          [
+            "sleep",
+            0.0225
+          ],
+          [
+            "ca not sleep",
+            0.0223
+          ],
+          [
+            "taking",
+            0.0221
+          ]
+        ]
+      },
+      "19": {
+        "size": 551,
+        "mean_rating": 6.89,
+        "std_rating": 2.97,
+        "top_terms": [
+          [
+            "side effects",
+            0.0721
+          ],
+          [
+            "effects",
+            0.0711
+          ],
+          [
+            "side",
+            0.0691
+          ],
+          [
+            "not",
+            0.0306
+          ],
+          [
+            "but",
+            0.0285
+          ],
+          [
+            "sexual",
+            0.0223
+          ],
+          [
+            "taking",
+            0.0222
+          ],
+          [
+            "anxiety",
+            0.0219
+          ],
+          [
+            "nausea",
+            0.0216
+          ],
+          [
+            "weeks",
+            0.0208
+          ]
+        ]
+      },
+      "20": {
+        "size": 184,
+        "mean_rating": 7.33,
+        "std_rating": 2.91,
+        "top_terms": [
+          [
+            "effexor",
+            0.1364
+          ],
+          [
+            "effexor xr",
+            0.0701
+          ],
+          [
+            "xr",
+            0.0691
+          ],
+          [
+            "taking effexor",
+            0.0312
+          ],
+          [
+            "withdrawal",
+            0.0296
+          ],
+          [
+            "years",
+            0.028
+          ],
+          [
+            "dose",
+            0.0277
+          ],
+          [
+            "not",
+            0.0272
+          ],
+          [
+            "taking",
+            0.0269
+          ],
+          [
+            "life",
+            0.021
+          ]
+        ]
+      },
+      "21": {
+        "size": 160,
+        "mean_rating": 9.5,
+        "std_rating": 1.04,
+        "top_terms": [
+          [
+            "changed",
+            0.1169
+          ],
+          [
+            "changed life",
+            0.1149
+          ],
+          [
+            "life",
+            0.0939
+          ],
+          [
+            "not",
+            0.0295
+          ],
+          [
+            "but",
+            0.0275
+          ],
+          [
+            "life better",
+            0.0261
+          ],
+          [
+            "better",
+            0.0261
+          ],
+          [
+            "changed life better",
+            0.0243
+          ],
+          [
+            "years",
+            0.0228
+          ],
+          [
+            "day",
+            0.0215
+          ]
+        ]
+      },
+      "22": {
+        "size": 214,
+        "mean_rating": 7.16,
+        "std_rating": 2.86,
+        "top_terms": [
+          [
+            "sex",
+            0.1163
+          ],
+          [
+            "sex drive",
+            0.1128
+          ],
+          [
+            "drive",
+            0.1102
+          ],
+          [
+            "not",
+            0.0347
+          ],
+          [
+            "but",
+            0.0304
+          ],
+          [
+            "side",
+            0.0259
+          ],
+          [
+            "no",
+            0.0252
+          ],
+          [
+            "taking",
+            0.0251
+          ],
+          [
+            "effects",
+            0.0241
+          ],
+          [
+            "feel",
+            0.0225
+          ]
+        ]
+      },
+      "23": {
+        "size": 127,
+        "mean_rating": 8.26,
+        "std_rating": 2.11,
+        "top_terms": [
+          [
+            "helps",
+            0.1727
+          ],
+          [
+            "not",
+            0.0335
+          ],
+          [
+            "really",
+            0.0316
+          ],
+          [
+            "really helps",
+            0.0297
+          ],
+          [
+            "but",
+            0.0279
+          ],
+          [
+            "sleep",
+            0.0269
+          ],
+          [
+            "anxiety",
+            0.0235
+          ],
+          [
+            "helps but",
+            0.0215
+          ],
+          [
+            "help",
+            0.021
+          ],
+          [
+            "helps lot",
+            0.0191
+          ]
+        ]
+      },
+      "24": {
+        "size": 136,
+        "mean_rating": 8.12,
+        "std_rating": 2.57,
+        "top_terms": [
+          [
+            "anti depressants",
+            0.1225
+          ],
+          [
+            "depressants",
+            0.1221
+          ],
+          [
+            "anti",
+            0.1107
+          ],
+          [
+            "years",
+            0.0341
+          ],
+          [
+            "not",
+            0.0314
+          ],
+          [
+            "tried",
+            0.031
+          ],
+          [
+            "side",
+            0.0274
+          ],
+          [
+            "effects",
+            0.0262
+          ],
+          [
+            "but",
+            0.0245
+          ],
+          [
+            "side effects",
+            0.0243
+          ]
+        ]
+      },
+      "25": {
+        "size": 87,
+        "mean_rating": 5.44,
+        "std_rating": 3.09,
+        "top_terms": [
+          [
+            "blood",
+            0.1501
+          ],
+          [
+            "blood pressure",
+            0.1498
+          ],
+          [
+            "pressure",
+            0.1447
+          ],
+          [
+            "high",
+            0.038
+          ],
+          [
+            "high blood pressure",
+            0.0371
+          ],
+          [
+            "high blood",
+            0.0368
+          ],
+          [
+            "but",
+            0.0362
+          ],
+          [
+            "not",
+            0.0305
+          ],
+          [
+            "side",
+            0.0256
+          ],
+          [
+            "heart",
+            0.0231
+          ]
+        ]
+      }
+    },
+    "Pain": {
+      "0": {
+        "size": 65,
+        "mean_rating": 8.06,
+        "std_rating": 2.9,
+        "top_terms": [
+          [
+            "gel",
+            0.1842
+          ],
+          [
+            "voltaren",
+            0.1374
+          ],
+          [
+            "voltaren gel",
+            0.1036
+          ],
+          [
+            "use",
+            0.047
+          ],
+          [
+            "not",
+            0.0387
+          ],
+          [
+            "used",
+            0.0303
+          ],
+          [
+            "using",
+            0.0303
+          ],
+          [
+            "knee",
+            0.0291
+          ],
+          [
+            "relief",
+            0.027
+          ],
+          [
+            "just",
+            0.0252
+          ]
+        ]
+      },
+      "1": {
+        "size": 124,
+        "mean_rating": 8.5,
+        "std_rating": 1.88,
+        "top_terms": [
+          [
+            "helps",
+            0.2234
+          ],
+          [
+            "but",
+            0.0362
+          ],
+          [
+            "helps lot",
+            0.0361
+          ],
+          [
+            "lot",
+            0.0359
+          ],
+          [
+            "really helps",
+            0.0342
+          ],
+          [
+            "really",
+            0.0304
+          ],
+          [
+            "medicine helps",
+            0.0267
+          ],
+          [
+            "not",
+            0.0236
+          ],
+          [
+            "works",
+            0.0229
+          ],
+          [
+            "medicine",
+            0.0225
+          ]
+        ]
+      },
+      "2": {
+        "size": 1142,
+        "mean_rating": 7.15,
+        "std_rating": 3.25,
+        "top_terms": [
+          [
+            "not",
+            0.0267
+          ],
+          [
+            "but",
+            0.0243
+          ],
+          [
+            "very",
+            0.0228
+          ],
+          [
+            "works",
+            0.0214
+          ],
+          [
+            "relief",
+            0.0208
+          ],
+          [
+            "medicine",
+            0.0195
+          ],
+          [
+            "taking",
+            0.0192
+          ],
+          [
+            "no",
+            0.0176
+          ],
+          [
+            "day",
+            0.0168
+          ],
+          [
+            "effective",
+            0.0154
+          ]
+        ]
+      },
+      "3": {
+        "size": 162,
+        "mean_rating": 8.72,
+        "std_rating": 2.07,
+        "top_terms": [
+          [
+            "no side effects",
+            0.1478
+          ],
+          [
+            "no side",
+            0.1462
+          ],
+          [
+            "no",
+            0.1116
+          ],
+          [
+            "side effects",
+            0.1021
+          ],
+          [
+            "effects",
+            0.0999
+          ],
+          [
+            "side",
+            0.0952
+          ],
+          [
+            "not",
+            0.032
+          ],
+          [
+            "day",
+            0.0233
+          ],
+          [
+            "medicine",
+            0.0229
+          ],
+          [
+            "taking",
+            0.0227
+          ]
+        ]
+      },
+      "4": {
+        "size": 182,
+        "mean_rating": 8.41,
+        "std_rating": 2.58,
+        "top_terms": [
+          [
+            "dilaudid",
+            0.1115
+          ],
+          [
+            "iv",
+            0.0717
+          ],
+          [
+            "kidney",
+            0.0653
+          ],
+          [
+            "given",
+            0.0454
+          ],
+          [
+            "morphine",
+            0.0422
+          ],
+          [
+            "stone",
+            0.0417
+          ],
+          [
+            "stones",
+            0.039
+          ],
+          [
+            "hospital",
+            0.0373
+          ],
+          [
+            "kidney stones",
+            0.036
+          ],
+          [
+            "kidney stone",
+            0.0353
+          ]
+        ]
+      },
+      "5": {
+        "size": 378,
+        "mean_rating": 9.05,
+        "std_rating": 1.68,
+        "top_terms": [
+          [
+            "life",
+            0.0924
+          ],
+          [
+            "years",
+            0.0498
+          ],
+          [
+            "methadone",
+            0.0368
+          ],
+          [
+            "not",
+            0.0299
+          ],
+          [
+            "oxycontin",
+            0.0259
+          ],
+          [
+            "but",
+            0.0258
+          ],
+          [
+            "day",
+            0.0254
+          ],
+          [
+            "chronic",
+            0.0251
+          ],
+          [
+            "quality life",
+            0.0239
+          ],
+          [
+            "quality",
+            0.0238
+          ]
+        ]
+      },
+      "6": {
+        "size": 56,
+        "mean_rating": 7.02,
+        "std_rating": 3.26,
+        "top_terms": [
+          [
+            "wisdom",
+            0.1783
+          ],
+          [
+            "teeth",
+            0.176
+          ],
+          [
+            "wisdom teeth",
+            0.1667
+          ],
+          [
+            "got wisdom",
+            0.0603
+          ],
+          [
+            "removed",
+            0.0572
+          ],
+          [
+            "got",
+            0.0554
+          ],
+          [
+            "wisdom teeth removed",
+            0.0523
+          ],
+          [
+            "teeth removed",
+            0.0523
+          ],
+          [
+            "got wisdom teeth",
+            0.0507
+          ],
+          [
+            "not",
+            0.046
+          ]
+        ]
+      },
+      "7": {
+        "size": 131,
+        "mean_rating": 7.85,
+        "std_rating": 2.74,
+        "top_terms": [
+          [
+            "opana",
+            0.1683
+          ],
+          [
+            "er",
+            0.0822
+          ],
+          [
+            "opana er",
+            0.0768
+          ],
+          [
+            "day",
+            0.0421
+          ],
+          [
+            "not",
+            0.0403
+          ],
+          [
+            "ir",
+            0.032
+          ],
+          [
+            "mg",
+            0.0287
+          ],
+          [
+            "daily",
+            0.028
+          ],
+          [
+            "but",
+            0.0265
+          ],
+          [
+            "oxycontin",
+            0.026
+          ]
+        ]
+      },
+      "8": {
+        "size": 132,
+        "mean_rating": 7.67,
+        "std_rating": 2.65,
+        "top_terms": [
+          [
+            "effect",
+            0.1482
+          ],
+          [
+            "side effect",
+            0.1288
+          ],
+          [
+            "side",
+            0.0803
+          ],
+          [
+            "but",
+            0.0341
+          ],
+          [
+            "not",
+            0.031
+          ],
+          [
+            "taking",
+            0.0232
+          ],
+          [
+            "mouth",
+            0.0222
+          ],
+          [
+            "no",
+            0.0218
+          ],
+          [
+            "years",
+            0.0203
+          ],
+          [
+            "no effect",
+            0.0196
+          ]
+        ]
+      },
+      "9": {
+        "size": 195,
+        "mean_rating": 8.21,
+        "std_rating": 2.32,
+        "top_terms": [
+          [
+            "worked",
+            0.1149
+          ],
+          [
+            "helped",
+            0.0993
+          ],
+          [
+            "worked great",
+            0.0409
+          ],
+          [
+            "great",
+            0.0378
+          ],
+          [
+            "medicine",
+            0.0318
+          ],
+          [
+            "really",
+            0.0306
+          ],
+          [
+            "really helped",
+            0.0256
+          ],
+          [
+            "very",
+            0.0234
+          ],
+          [
+            "medicine worked",
+            0.0229
+          ],
+          [
+            "worked very",
+            0.0212
+          ]
+        ]
+      },
+      "10": {
+        "size": 113,
+        "mean_rating": 8.36,
+        "std_rating": 2.01,
+        "top_terms": [
+          [
+            "good",
+            0.2871
+          ],
+          [
+            "very good",
+            0.1349
+          ],
+          [
+            "very",
+            0.0832
+          ],
+          [
+            "not good",
+            0.0398
+          ],
+          [
+            "pretty good",
+            0.0344
+          ],
+          [
+            "good medicine",
+            0.0322
+          ],
+          [
+            "good but",
+            0.0303
+          ],
+          [
+            "but",
+            0.0286
+          ],
+          [
+            "good relief",
+            0.0283
+          ],
+          [
+            "medicine",
+            0.0277
+          ]
+        ]
+      },
+      "11": {
+        "size": 171,
+        "mean_rating": 8.09,
+        "std_rating": 2.45,
+        "top_terms": [
+          [
+            "nerve",
+            0.1358
+          ],
+          [
+            "damage",
+            0.062
+          ],
+          [
+            "nerve damage",
+            0.0613
+          ],
+          [
+            "left",
+            0.0395
+          ],
+          [
+            "right",
+            0.0311
+          ],
+          [
+            "not",
+            0.0294
+          ],
+          [
+            "neck",
+            0.029
+          ],
+          [
+            "years",
+            0.0272
+          ],
+          [
+            "but",
+            0.0267
+          ],
+          [
+            "shoulder",
+            0.0264
+          ]
+        ]
+      },
+      "12": {
+        "size": 110,
+        "mean_rating": 9.31,
+        "std_rating": 1.19,
+        "top_terms": [
+          [
+            "best",
+            0.2643
+          ],
+          [
+            "best medicine",
+            0.0456
+          ],
+          [
+            "far",
+            0.0442
+          ],
+          [
+            "reliever",
+            0.0352
+          ],
+          [
+            "best reliever",
+            0.0323
+          ],
+          [
+            "far best",
+            0.0313
+          ],
+          [
+            "best thing",
+            0.0311
+          ],
+          [
+            "medicine",
+            0.0308
+          ],
+          [
+            "tried",
+            0.0267
+          ],
+          [
+            "works best",
+            0.0249
+          ]
+        ]
+      },
+      "13": {
+        "size": 152,
+        "mean_rating": 6.96,
+        "std_rating": 3.27,
+        "top_terms": [
+          [
+            "ca not",
+            0.1332
+          ],
+          [
+            "ca",
+            0.1329
+          ],
+          [
+            "not",
+            0.081
+          ],
+          [
+            "but",
+            0.0351
+          ],
+          [
+            "years",
+            0.0236
+          ],
+          [
+            "just",
+            0.0231
+          ],
+          [
+            "taking",
+            0.0215
+          ],
+          [
+            "medicine",
+            0.0207
+          ],
+          [
+            "sleep",
+            0.0206
+          ],
+          [
+            "work",
+            0.0205
+          ]
+        ]
+      },
+      "14": {
+        "size": 360,
+        "mean_rating": 7.27,
+        "std_rating": 2.87,
+        "top_terms": [
+          [
+            "side effects",
+            0.1064
+          ],
+          [
+            "effects",
+            0.1061
+          ],
+          [
+            "side",
+            0.0988
+          ],
+          [
+            "but",
+            0.0362
+          ],
+          [
+            "not",
+            0.0358
+          ],
+          [
+            "taking",
+            0.0251
+          ],
+          [
+            "very",
+            0.0246
+          ],
+          [
+            "relief",
+            0.0229
+          ],
+          [
+            "nausea",
+            0.0186
+          ],
+          [
+            "no",
+            0.0182
+          ]
+        ]
+      },
+      "15": {
+        "size": 133,
+        "mean_rating": 8.13,
+        "std_rating": 2.51,
+        "top_terms": [
+          [
+            "325",
+            0.1156
+          ],
+          [
+            "10 325",
+            0.111
+          ],
+          [
+            "10",
+            0.105
+          ],
+          [
+            "norco",
+            0.0794
+          ],
+          [
+            "norco 10",
+            0.0621
+          ],
+          [
+            "norco 10 325",
+            0.0551
+          ],
+          [
+            "percocet",
+            0.0405
+          ],
+          [
+            "percocet 10",
+            0.0354
+          ],
+          [
+            "day",
+            0.0343
+          ],
+          [
+            "not",
+            0.0336
+          ]
+        ]
+      },
+      "16": {
+        "size": 220,
+        "mean_rating": 7.64,
+        "std_rating": 2.66,
+        "top_terms": [
+          [
+            "sleep",
+            0.1075
+          ],
+          [
+            "night",
+            0.0978
+          ],
+          [
+            "not",
+            0.0403
+          ],
+          [
+            "but",
+            0.0333
+          ],
+          [
+            "sleep night",
+            0.0327
+          ],
+          [
+            "taking",
+            0.0264
+          ],
+          [
+            "day",
+            0.0221
+          ],
+          [
+            "took",
+            0.022
+          ],
+          [
+            "morning",
+            0.0214
+          ],
+          [
+            "hours",
+            0.0214
+          ]
+        ]
+      },
+      "17": {
+        "size": 178,
+        "mean_rating": 7.76,
+        "std_rating": 2.64,
+        "top_terms": [
+          [
+            "times day",
+            0.1205
+          ],
+          [
+            "times",
+            0.1144
+          ],
+          [
+            "day",
+            0.096
+          ],
+          [
+            "mg",
+            0.0449
+          ],
+          [
+            "taking",
+            0.0359
+          ],
+          [
+            "not",
+            0.033
+          ],
+          [
+            "mg times",
+            0.0299
+          ],
+          [
+            "years",
+            0.0288
+          ],
+          [
+            "mg times day",
+            0.0274
+          ],
+          [
+            "but",
+            0.0256
+          ]
+        ]
+      },
+      "18": {
+        "size": 65,
+        "mean_rating": 4.12,
+        "std_rating": 3.67,
+        "top_terms": [
+          [
+            "patches",
+            0.1651
+          ],
+          [
+            "mylan",
+            0.0993
+          ],
+          [
+            "lidocaine",
+            0.0929
+          ],
+          [
+            "stick",
+            0.0837
+          ],
+          [
+            "brand",
+            0.0699
+          ],
+          [
+            "not stick",
+            0.0695
+          ],
+          [
+            "waste",
+            0.0681
+          ],
+          [
+            "not",
+            0.0654
+          ],
+          [
+            "money",
+            0.0627
+          ],
+          [
+            "lidocaine patches",
+            0.0609
+          ]
+        ]
+      },
+      "19": {
+        "size": 291,
+        "mean_rating": 5.83,
+        "std_rating": 3.66,
+        "top_terms": [
+          [
+            "did",
+            0.1298
+          ],
+          [
+            "did not",
+            0.1192
+          ],
+          [
+            "not",
+            0.0776
+          ],
+          [
+            "did not help",
+            0.0408
+          ],
+          [
+            "not help",
+            0.0368
+          ],
+          [
+            "but",
+            0.0364
+          ],
+          [
+            "help",
+            0.0355
+          ],
+          [
+            "did not work",
+            0.0249
+          ],
+          [
+            "work",
+            0.0236
+          ],
+          [
+            "but did",
+            0.0232
+          ]
+        ]
+      },
+      "20": {
+        "size": 237,
+        "mean_rating": 6.04,
+        "std_rating": 3.45,
+        "top_terms": [
+          [
+            "does",
+            0.1504
+          ],
+          [
+            "does not",
+            0.13
+          ],
+          [
+            "not",
+            0.0764
+          ],
+          [
+            "does not work",
+            0.0512
+          ],
+          [
+            "not work",
+            0.0451
+          ],
+          [
+            "work",
+            0.0443
+          ],
+          [
+            "help",
+            0.0355
+          ],
+          [
+            "but",
+            0.0317
+          ],
+          [
+            "does not help",
+            0.03
+          ],
+          [
+            "but does",
+            0.0268
+          ]
+        ]
+      },
+      "21": {
+        "size": 103,
+        "mean_rating": 8.37,
+        "std_rating": 2.16,
+        "top_terms": [
+          [
+            "degenerative disc",
+            0.1364
+          ],
+          [
+            "degenerative",
+            0.1334
+          ],
+          [
+            "disc disease",
+            0.1324
+          ],
+          [
+            "degenerative disc disease",
+            0.131
+          ],
+          [
+            "disc",
+            0.1247
+          ],
+          [
+            "disease",
+            0.1228
+          ],
+          [
+            "years",
+            0.0315
+          ],
+          [
+            "not",
+            0.0288
+          ],
+          [
+            "life",
+            0.0271
+          ],
+          [
+            "day",
+            0.0269
+          ]
+        ]
+      },
+      "22": {
+        "size": 62,
+        "mean_rating": 8.27,
+        "std_rating": 2.14,
+        "top_terms": [
+          [
+            "lortab",
+            0.2357
+          ],
+          [
+            "taking lortab",
+            0.0472
+          ],
+          [
+            "lortab 10",
+            0.0426
+          ],
+          [
+            "500",
+            0.0413
+          ],
+          [
+            "taking",
+            0.0347
+          ],
+          [
+            "severe",
+            0.0327
+          ],
+          [
+            "10",
+            0.0326
+          ],
+          [
+            "not",
+            0.0323
+          ],
+          [
+            "10 500",
+            0.0311
+          ],
+          [
+            "but",
+            0.0286
+          ]
+        ]
+      },
+      "23": {
+        "size": 126,
+        "mean_rating": 8.72,
+        "std_rating": 1.81,
+        "top_terms": [
+          [
+            "great",
+            0.2684
+          ],
+          [
+            "works",
+            0.1772
+          ],
+          [
+            "works great",
+            0.1708
+          ],
+          [
+            "great relief",
+            0.0191
+          ],
+          [
+            "medicine",
+            0.0181
+          ],
+          [
+            "great medicine",
+            0.0173
+          ],
+          [
+            "taking",
+            0.016
+          ],
+          [
+            "not",
+            0.0157
+          ],
+          [
+            "relief",
+            0.0152
+          ],
+          [
+            "but",
+            0.0149
+          ]
+        ]
+      },
+      "24": {
+        "size": 160,
+        "mean_rating": 7.78,
+        "std_rating": 2.46,
+        "top_terms": [
+          [
+            "patch",
+            0.1816
+          ],
+          [
+            "patches",
+            0.0442
+          ],
+          [
+            "fentanyl",
+            0.0433
+          ],
+          [
+            "hours",
+            0.0392
+          ],
+          [
+            "not",
+            0.0364
+          ],
+          [
+            "use",
+            0.0304
+          ],
+          [
+            "48",
+            0.03
+          ],
+          [
+            "days",
+            0.0292
+          ],
+          [
+            "48 hours",
+            0.0275
+          ],
+          [
+            "day",
+            0.027
+          ]
+        ]
+      },
+      "25": {
+        "size": 139,
+        "mean_rating": 6.6,
+        "std_rating": 3.5,
+        "top_terms": [
+          [
+            "felt",
+            0.1424
+          ],
+          [
+            "felt like",
+            0.057
+          ],
+          [
+            "like",
+            0.0542
+          ],
+          [
+            "not",
+            0.0333
+          ],
+          [
+            "took",
+            0.0319
+          ],
+          [
+            "but",
+            0.029
+          ],
+          [
+            "felt better",
+            0.0284
+          ],
+          [
+            "day",
+            0.0281
+          ],
+          [
+            "better",
+            0.0267
+          ],
+          [
+            "week",
+            0.023
+          ]
+        ]
+      }
+    },
+    "Acne": {
+      "0": {
+        "size": 238,
+        "mean_rating": 6.81,
+        "std_rating": 3.08,
+        "top_terms": [
+          [
+            "effects",
+            0.0893
+          ],
+          [
+            "side effects",
+            0.0889
+          ],
+          [
+            "side",
+            0.0868
+          ],
+          [
+            "but",
+            0.0397
+          ],
+          [
+            "not",
+            0.0388
+          ],
+          [
+            "taking",
+            0.0253
+          ],
+          [
+            "bad",
+            0.023
+          ],
+          [
+            "skin",
+            0.0222
+          ],
+          [
+            "medicine",
+            0.0208
+          ],
+          [
+            "months",
+            0.019
+          ]
+        ]
+      },
+      "1": {
+        "size": 203,
+        "mean_rating": 8.31,
+        "std_rating": 2.43,
+        "top_terms": [
+          [
+            "old",
+            0.0867
+          ],
+          [
+            "years old",
+            0.0861
+          ],
+          [
+            "years",
+            0.0772
+          ],
+          [
+            "but",
+            0.0325
+          ],
+          [
+            "not",
+            0.0308
+          ],
+          [
+            "face",
+            0.0293
+          ],
+          [
+            "skin",
+            0.0288
+          ],
+          [
+            "tried",
+            0.0282
+          ],
+          [
+            "20 years",
+            0.0258
+          ],
+          [
+            "ago",
+            0.025
+          ]
+        ]
+      },
+      "2": {
+        "size": 100,
+        "mean_rating": 8.5,
+        "std_rating": 2.07,
+        "top_terms": [
+          [
+            "no side effects",
+            0.1324
+          ],
+          [
+            "no side",
+            0.1324
+          ],
+          [
+            "side effects",
+            0.0875
+          ],
+          [
+            "effects",
+            0.087
+          ],
+          [
+            "no",
+            0.0845
+          ],
+          [
+            "side",
+            0.082
+          ],
+          [
+            "not",
+            0.0322
+          ],
+          [
+            "years",
+            0.0283
+          ],
+          [
+            "but",
+            0.028
+          ],
+          [
+            "skin",
+            0.0265
+          ]
+        ]
+      },
+      "3": {
+        "size": 483,
+        "mean_rating": 8.09,
+        "std_rating": 2.76,
+        "top_terms": [
+          [
+            "skin",
+            0.0449
+          ],
+          [
+            "but",
+            0.0276
+          ],
+          [
+            "not",
+            0.0273
+          ],
+          [
+            "face",
+            0.0247
+          ],
+          [
+            "clear",
+            0.0241
+          ],
+          [
+            "worked",
+            0.0238
+          ],
+          [
+            "cleared",
+            0.0236
+          ],
+          [
+            "months",
+            0.0221
+          ],
+          [
+            "using",
+            0.0214
+          ],
+          [
+            "very",
+            0.0193
+          ]
+        ]
+      },
+      "4": {
+        "size": 96,
+        "mean_rating": 8.1,
+        "std_rating": 2.31,
+        "top_terms": [
+          [
+            "duac",
+            0.171
+          ],
+          [
+            "skin",
+            0.0535
+          ],
+          [
+            "spots",
+            0.052
+          ],
+          [
+            "using duac",
+            0.0511
+          ],
+          [
+            "using",
+            0.0499
+          ],
+          [
+            "not",
+            0.0367
+          ],
+          [
+            "but",
+            0.0359
+          ],
+          [
+            "dry",
+            0.0301
+          ],
+          [
+            "days",
+            0.0279
+          ],
+          [
+            "use",
+            0.0273
+          ]
+        ]
+      },
+      "5": {
+        "size": 203,
+        "mean_rating": 6.67,
+        "std_rating": 3.25,
+        "top_terms": [
+          [
+            "birth",
+            0.116
+          ],
+          [
+            "birth control",
+            0.1142
+          ],
+          [
+            "control",
+            0.1117
+          ],
+          [
+            "but",
+            0.0351
+          ],
+          [
+            "not",
+            0.0321
+          ],
+          [
+            "skin",
+            0.0283
+          ],
+          [
+            "months",
+            0.0266
+          ],
+          [
+            "started",
+            0.0259
+          ],
+          [
+            "taking",
+            0.0258
+          ],
+          [
+            "never",
+            0.0248
+          ]
+        ]
+      },
+      "6": {
+        "size": 233,
+        "mean_rating": 7.55,
+        "std_rating": 2.77,
+        "top_terms": [
+          [
+            "epiduo",
+            0.1359
+          ],
+          [
+            "using epiduo",
+            0.0616
+          ],
+          [
+            "using",
+            0.0518
+          ],
+          [
+            "skin",
+            0.0488
+          ],
+          [
+            "not",
+            0.0362
+          ],
+          [
+            "but",
+            0.0348
+          ],
+          [
+            "face",
+            0.0344
+          ],
+          [
+            "use",
+            0.0277
+          ],
+          [
+            "dry",
+            0.0269
+          ],
+          [
+            "days",
+            0.0266
+          ]
+        ]
+      },
+      "7": {
+        "size": 212,
+        "mean_rating": 7.82,
+        "std_rating": 2.88,
+        "top_terms": [
+          [
+            "product",
+            0.1323
+          ],
+          [
+            "using",
+            0.055
+          ],
+          [
+            "using product",
+            0.0527
+          ],
+          [
+            "skin",
+            0.0406
+          ],
+          [
+            "face",
+            0.0317
+          ],
+          [
+            "not",
+            0.0305
+          ],
+          [
+            "but",
+            0.0282
+          ],
+          [
+            "used",
+            0.0279
+          ],
+          [
+            "use",
+            0.0241
+          ],
+          [
+            "week",
+            0.024
+          ]
+        ]
+      },
+      "8": {
+        "size": 110,
+        "mean_rating": 8.05,
+        "std_rating": 2.55,
+        "top_terms": [
+          [
+            "school",
+            0.1135
+          ],
+          [
+            "high school",
+            0.1077
+          ],
+          [
+            "high",
+            0.1066
+          ],
+          [
+            "year",
+            0.038
+          ],
+          [
+            "year high",
+            0.0364
+          ],
+          [
+            "year high school",
+            0.0364
+          ],
+          [
+            "skin",
+            0.0361
+          ],
+          [
+            "face",
+            0.0339
+          ],
+          [
+            "but",
+            0.0336
+          ],
+          [
+            "not",
+            0.0305
+          ]
+        ]
+      },
+      "9": {
+        "size": 158,
+        "mean_rating": 4.51,
+        "std_rating": 3.47,
+        "top_terms": [
+          [
+            "pill",
+            0.1359
+          ],
+          [
+            "period",
+            0.0417
+          ],
+          [
+            "not",
+            0.0407
+          ],
+          [
+            "but",
+            0.0353
+          ],
+          [
+            "taking",
+            0.0352
+          ],
+          [
+            "yasmin",
+            0.033
+          ],
+          [
+            "months",
+            0.0324
+          ],
+          [
+            "taking pill",
+            0.0296
+          ],
+          [
+            "month",
+            0.028
+          ],
+          [
+            "started",
+            0.0265
+          ]
+        ]
+      },
+      "10": {
+        "size": 103,
+        "mean_rating": 7.41,
+        "std_rating": 2.56,
+        "top_terms": [
+          [
+            "weight",
+            0.1235
+          ],
+          [
+            "gain",
+            0.0935
+          ],
+          [
+            "weight gain",
+            0.0735
+          ],
+          [
+            "yaz",
+            0.0483
+          ],
+          [
+            "not",
+            0.0406
+          ],
+          [
+            "no",
+            0.0389
+          ],
+          [
+            "but",
+            0.0388
+          ],
+          [
+            "taking",
+            0.0365
+          ],
+          [
+            "pill",
+            0.0335
+          ],
+          [
+            "gained",
+            0.0332
+          ]
+        ]
+      },
+      "11": {
+        "size": 82,
+        "mean_rating": 7.49,
+        "std_rating": 3.56,
+        "top_terms": [
+          [
+            "self esteem",
+            0.1231
+          ],
+          [
+            "esteem",
+            0.1226
+          ],
+          [
+            "self",
+            0.1106
+          ],
+          [
+            "not",
+            0.0435
+          ],
+          [
+            "skin",
+            0.0352
+          ],
+          [
+            "but",
+            0.0328
+          ],
+          [
+            "accutane",
+            0.0314
+          ],
+          [
+            "months",
+            0.0307
+          ],
+          [
+            "face",
+            0.0306
+          ],
+          [
+            "low",
+            0.0302
+          ]
+        ]
+      },
+      "12": {
+        "size": 121,
+        "mean_rating": 8.67,
+        "std_rating": 1.71,
+        "top_terms": [
+          [
+            "works",
+            0.1607
+          ],
+          [
+            "works great",
+            0.0448
+          ],
+          [
+            "great",
+            0.0361
+          ],
+          [
+            "really works",
+            0.033
+          ],
+          [
+            "really",
+            0.0327
+          ],
+          [
+            "works wonders",
+            0.0298
+          ],
+          [
+            "but",
+            0.0285
+          ],
+          [
+            "skin",
+            0.027
+          ],
+          [
+            "wonders",
+            0.0238
+          ],
+          [
+            "use",
+            0.0234
+          ]
+        ]
+      },
+      "13": {
+        "size": 286,
+        "mean_rating": 7.63,
+        "std_rating": 2.86,
+        "top_terms": [
+          [
+            "face",
+            0.0549
+          ],
+          [
+            "use",
+            0.0536
+          ],
+          [
+            "night",
+            0.0443
+          ],
+          [
+            "skin",
+            0.0436
+          ],
+          [
+            "apply",
+            0.0386
+          ],
+          [
+            "moisturizer",
+            0.0375
+          ],
+          [
+            "using",
+            0.0373
+          ],
+          [
+            "wash",
+            0.0341
+          ],
+          [
+            "not",
+            0.0337
+          ],
+          [
+            "dry",
+            0.0328
+          ]
+        ]
+      },
+      "14": {
+        "size": 366,
+        "mean_rating": 6.35,
+        "std_rating": 3.23,
+        "top_terms": [
+          [
+            "worse",
+            0.0573
+          ],
+          [
+            "better",
+            0.0438
+          ],
+          [
+            "but",
+            0.038
+          ],
+          [
+            "skin",
+            0.0365
+          ],
+          [
+            "not",
+            0.0348
+          ],
+          [
+            "weeks",
+            0.033
+          ],
+          [
+            "got",
+            0.0329
+          ],
+          [
+            "gets",
+            0.0301
+          ],
+          [
+            "started",
+            0.0291
+          ],
+          [
+            "pimples",
+            0.029
+          ]
+        ]
+      },
+      "15": {
+        "size": 42,
+        "mean_rating": 6.52,
+        "std_rating": 2.83,
+        "top_terms": [
+          [
+            "sprintec",
+            0.1593
+          ],
+          [
+            "tri",
+            0.1482
+          ],
+          [
+            "tri sprintec",
+            0.1433
+          ],
+          [
+            "taking tri",
+            0.0542
+          ],
+          [
+            "taking tri sprintec",
+            0.0484
+          ],
+          [
+            "period",
+            0.04
+          ],
+          [
+            "taking",
+            0.0385
+          ],
+          [
+            "periods",
+            0.0378
+          ],
+          [
+            "but",
+            0.0347
+          ],
+          [
+            "not",
+            0.0344
+          ]
+        ]
+      },
+      "16": {
+        "size": 80,
+        "mean_rating": 5.8,
+        "std_rating": 3.3,
+        "top_terms": [
+          [
+            "swings",
+            0.1356
+          ],
+          [
+            "mood swings",
+            0.1356
+          ],
+          [
+            "mood",
+            0.1329
+          ],
+          [
+            "pill",
+            0.054
+          ],
+          [
+            "control",
+            0.04
+          ],
+          [
+            "not",
+            0.0364
+          ],
+          [
+            "birth",
+            0.0364
+          ],
+          [
+            "but",
+            0.0348
+          ],
+          [
+            "months",
+            0.0342
+          ],
+          [
+            "depression",
+            0.034
+          ]
+        ]
+      },
+      "17": {
+        "size": 182,
+        "mean_rating": 7.67,
+        "std_rating": 2.72,
+        "top_terms": [
+          [
+            "cream",
+            0.1116
+          ],
+          [
+            "tretinoin",
+            0.0492
+          ],
+          [
+            "using",
+            0.0455
+          ],
+          [
+            "skin",
+            0.0436
+          ],
+          [
+            "face",
+            0.0398
+          ],
+          [
+            "but",
+            0.0354
+          ],
+          [
+            "not",
+            0.0346
+          ],
+          [
+            "using cream",
+            0.0328
+          ],
+          [
+            "use",
+            0.0288
+          ],
+          [
+            "tretinoin cream",
+            0.025
+          ]
+        ]
+      },
+      "18": {
+        "size": 195,
+        "mean_rating": 8.35,
+        "std_rating": 2.55,
+        "top_terms": [
+          [
+            "accutane",
+            0.1214
+          ],
+          [
+            "months",
+            0.0332
+          ],
+          [
+            "years",
+            0.0329
+          ],
+          [
+            "but",
+            0.0329
+          ],
+          [
+            "month",
+            0.0318
+          ],
+          [
+            "not",
+            0.0309
+          ],
+          [
+            "tried",
+            0.0285
+          ],
+          [
+            "took",
+            0.0272
+          ],
+          [
+            "skin",
+            0.0261
+          ],
+          [
+            "no",
+            0.024
+          ]
+        ]
+      },
+      "19": {
+        "size": 112,
+        "mean_rating": 7.59,
+        "std_rating": 3.12,
+        "top_terms": [
+          [
+            "aczone",
+            0.156
+          ],
+          [
+            "dermatologist",
+            0.039
+          ],
+          [
+            "not",
+            0.0319
+          ],
+          [
+            "skin",
+            0.0305
+          ],
+          [
+            "face",
+            0.0299
+          ],
+          [
+            "cystic",
+            0.0285
+          ],
+          [
+            "use",
+            0.0267
+          ],
+          [
+            "day",
+            0.026
+          ],
+          [
+            "using aczone",
+            0.0258
+          ],
+          [
+            "dermatologist aczone",
+            0.0256
+          ]
+        ]
+      },
+      "20": {
+        "size": 235,
+        "mean_rating": 8.62,
+        "std_rating": 2.11,
+        "top_terms": [
+          [
+            "lips",
+            0.0869
+          ],
+          [
+            "dry",
+            0.0775
+          ],
+          [
+            "dry lips",
+            0.056
+          ],
+          [
+            "side",
+            0.0549
+          ],
+          [
+            "effects",
+            0.0487
+          ],
+          [
+            "side effects",
+            0.0481
+          ],
+          [
+            "accutane",
+            0.045
+          ],
+          [
+            "skin",
+            0.0445
+          ],
+          [
+            "but",
+            0.038
+          ],
+          [
+            "dry skin",
+            0.0368
+          ]
+        ]
+      },
+      "21": {
+        "size": 350,
+        "mean_rating": 6.24,
+        "std_rating": 3.21,
+        "top_terms": [
+          [
+            "taking",
+            0.0632
+          ],
+          [
+            "not",
+            0.0404
+          ],
+          [
+            "started",
+            0.0351
+          ],
+          [
+            "but",
+            0.0317
+          ],
+          [
+            "day",
+            0.0292
+          ],
+          [
+            "months",
+            0.0271
+          ],
+          [
+            "started taking",
+            0.0241
+          ],
+          [
+            "doxycycline",
+            0.0214
+          ],
+          [
+            "did",
+            0.0203
+          ],
+          [
+            "really",
+            0.0203
+          ]
+        ]
+      },
+      "22": {
+        "size": 47,
+        "mean_rating": 6.28,
+        "std_rating": 3.19,
+        "top_terms": [
+          [
+            "cyclen",
+            0.1332
+          ],
+          [
+            "ortho",
+            0.1331
+          ],
+          [
+            "tri cyclen",
+            0.1288
+          ],
+          [
+            "tri",
+            0.1244
+          ],
+          [
+            "ortho tri",
+            0.1218
+          ],
+          [
+            "ortho tri cyclen",
+            0.1137
+          ],
+          [
+            "pill",
+            0.0548
+          ],
+          [
+            "not",
+            0.0424
+          ],
+          [
+            "control",
+            0.0387
+          ],
+          [
+            "but",
+            0.0362
+          ]
+        ]
+      },
+      "23": {
+        "size": 126,
+        "mean_rating": 6.13,
+        "std_rating": 3.6,
+        "top_terms": [
+          [
+            "not work",
+            0.1159
+          ],
+          [
+            "work",
+            0.0972
+          ],
+          [
+            "did not work",
+            0.0885
+          ],
+          [
+            "did not",
+            0.0872
+          ],
+          [
+            "did",
+            0.081
+          ],
+          [
+            "not",
+            0.0755
+          ],
+          [
+            "but",
+            0.0308
+          ],
+          [
+            "does not work",
+            0.0302
+          ],
+          [
+            "does",
+            0.0293
+          ],
+          [
+            "skin",
+            0.029
+          ]
+        ]
+      },
+      "24": {
+        "size": 186,
+        "mean_rating": 7.83,
+        "std_rating": 2.67,
+        "top_terms": [
+          [
+            "results",
+            0.0938
+          ],
+          [
+            "not",
+            0.0334
+          ],
+          [
+            "seeing",
+            0.033
+          ],
+          [
+            "but",
+            0.0319
+          ],
+          [
+            "months",
+            0.0314
+          ],
+          [
+            "skin",
+            0.0303
+          ],
+          [
+            "using",
+            0.0295
+          ],
+          [
+            "started",
+            0.0294
+          ],
+          [
+            "month",
+            0.0268
+          ],
+          [
+            "happy",
+            0.0266
+          ]
+        ]
+      }
+    }
+  },
+  "runtime_minutes": 59.5
+}

@@ -1,0 +1,101 @@
+condition,cluster,size,mean_rating,std_rating,top_5_terms,top_10_terms
+Birth Control,0,1270,6.55,3.23,side effects | effects | side | not | pill,side effects | effects | side | not | pill | but | months | period | month | no
+Birth Control,1,1461,5.38,3.04,sex drive | drive | sex | not | no,sex drive | drive | sex | not | no | no sex | no sex drive | but | pill | months
+Birth Control,2,1291,7.98,2.4,insertion | pain | skyla | but | not,insertion | pain | skyla | but | not | cramps | cramping | inserted | felt | painful
+Birth Control,3,1235,5.86,3.12,period | days | month | not | but,period | days | month | not | but | cramps | week | pill | periods | heavy
+Birth Control,4,564,6.21,3.4,shot | depo | depo shot | not | but,shot | depo | depo shot | not | but | period | years | got | weight | depo provera
+Birth Control,5,1042,3.62,2.89,feel | not | like | feel like | anxiety,feel | not | like | feel like | anxiety | but | pill | just | depressed | depression
+Birth Control,6,759,6.54,3.39,iud | paragard | not | insertion | pain,iud | paragard | not | insertion | pain | but | inserted | painful | days | cramps
+Birth Control,7,1164,5.04,3.21,mood swings | swings | mood | not | but,mood swings | swings | mood | not | but | pill | months | acne | no | period
+Birth Control,8,330,5.94,3.27,tri | cyclen | tri cyclen | ortho | ortho tri,tri | cyclen | tri cyclen | ortho | ortho tri | ortho tri cyclen | lo | cyclen lo | tri cyclen lo | not
+Birth Control,9,683,6.55,3.09,implanon | not | period | got implanon | but,implanon | not | period | got implanon | but | got | months | implanon inserted | inserted | weight
+Birth Control,10,683,4.63,2.93,pounds | gained | not | months | 10 pounds,pounds | gained | not | months | 10 pounds | weight | 20 pounds | but | 10 | 20
+Birth Control,11,512,7.04,2.99,gained weight | gained | not gained | not gained weight | weight,gained weight | gained | not gained | not gained weight | weight | not | but | pill | period | months
+Birth Control,12,714,8.38,2.1,no weight gain | no weight | no | weight gain | gain,no weight gain | no weight | no | weight gain | gain | weight | gain no | weight gain no | but | not
+Birth Control,13,382,7.03,3.0,patch | not | evra | xulane | ortho evra,patch | not | evra | xulane | ortho evra | but | week | using | ortho | love
+Birth Control,14,1904,5.94,3.52,not | pill | but | acne | months,not | pill | but | acne | months | no | years | periods | never | love
+Birth Control,15,783,7.26,3.04,mirena | not | insertion | but | inserted,mirena | not | insertion | but | inserted | cramping | painful | no | mirena inserted | years
+Birth Control,16,938,6.45,3.16,weight gain | gain | weight | not | but,weight gain | gain | weight | not | but | pill | acne | no | periods | months
+Birth Control,17,304,7.0,2.98,gain weight | not gain | not gain weight | did not gain | gain,gain weight | not gain | not gain weight | did not gain | gain | did | did not | weight | not | but
+Birth Control,18,530,7.97,2.87,no side | no side effects | side effects | effects | side,no side | no side effects | side effects | effects | side | no | not | pill | period | but
+Birth Control,19,915,4.93,3.25,taking | started | started taking | pill | taking pill,taking | started | started taking | pill | taking pill | not | but | months | period | month
+Birth Control,20,394,6.62,3.2,loestrin | fe | lo loestrin | lo | loestrin fe,loestrin | fe | lo loestrin | lo | loestrin fe | lo loestrin fe | 24 | loestrin 24 | 24 fe | loestrin 24 fe
+Birth Control,21,792,3.95,2.94,bleeding | stop | not | months | weeks,bleeding | stop | not | months | weeks | period | but | got | month | implant
+Birth Control,22,870,6.24,3.24,nexplanon | not | got | got nexplanon | period,nexplanon | not | got | got nexplanon | period | but | implant | months | getting | weeks
+Depression,0,384,7.09,2.92,mg | 10 | 10 mg | 20 mg | 20,mg | 10 | 10 mg | 20 mg | 20 | 50 mg | 50 | but | not | day
+Depression,1,230,7.51,2.76,pristiq | taking pristiq | not | but | taking,pristiq | taking pristiq | not | but | taking | feel | side | better | effects | years
+Depression,2,234,7.69,2.54,wellbutrin | xl | wellbutrin xl | not | but,wellbutrin | xl | wellbutrin xl | not | but | taking | 150 | started | taking wellbutrin | day
+Depression,3,334,7.2,2.65,weight | gain | weight gain | but | not,weight | gain | weight gain | but | not | gained | lbs | months | side | taking
+Depression,4,151,9.62,0.75,saved | saved life | life | years | not,saved | saved life | life | years | not | but | literally | side | literally saved life | literally saved
+Depression,5,188,7.51,2.53,dry | mouth | dry mouth | side | side effects,dry | mouth | dry mouth | side | side effects | effects | but | not | feel | taking
+Depression,6,417,5.94,3.54,did not | did | not | but | work,did not | did | not | but | work | not work | did not work | taking | anxiety | feel
+Depression,7,344,6.21,3.3,sleep | night | not | hours | but,sleep | night | not | hours | but | day | wake | morning | taking | took
+Depression,8,874,6.43,3.48,but | not | good | helped | taking,but | not | good | helped | taking | medicine | anxiety | very | better | weeks
+Depression,9,210,7.25,2.82,mood | swings | mood swings | but | not,mood | swings | mood swings | but | not | feel | anxiety | months | day | very
+Depression,10,122,8.52,2.18,works | great | works great | very | works very,works | great | works great | very | works very | but | works great but | medicine | works wonders | great but
+Depression,11,435,8.09,2.6,years | ago | years ago | but | life,years | ago | years ago | but | life | anxiety | not | time | taking | started
+Depression,12,88,5.39,3.36,cold | turkey | cold turkey | not | quit,cold | turkey | cold turkey | not | quit | quit cold | quit cold turkey | but | like | withdrawal
+Depression,13,100,5.52,3.51,not help | did not help | help | did not | did,not help | did not help | help | did not | did | not | but | anxiety | not help anxiety | help anxiety
+Depression,14,235,7.2,3.19,panic | attacks | panic attacks | anxiety | not,panic | attacks | panic attacks | anxiety | not | but | anxiety panic attacks | anxiety panic | having | started
+Depression,15,264,8.64,2.15,no side | no side effects | no | side effects | effects,no side | no side effects | no | side effects | effects | side | not | years | but | feel
+Depression,16,207,5.9,3.63,thoughts | suicidal | suicidal thoughts | not | but,thoughts | suicidal | suicidal thoughts | not | but | anxiety | weeks | taking | started | feel
+Depression,17,569,7.25,3.05,like | feel | feel like | not | but,like | feel | feel like | not | but | felt | just | taking | day | better
+Depression,18,264,6.46,3.28,ca not | ca | not | but | feel,ca not | ca | not | but | feel | like | day | sleep | ca not sleep | taking
+Depression,19,551,6.89,2.97,side effects | effects | side | not | but,side effects | effects | side | not | but | sexual | taking | anxiety | nausea | weeks
+Depression,20,184,7.33,2.91,effexor | effexor xr | xr | taking effexor | withdrawal,effexor | effexor xr | xr | taking effexor | withdrawal | years | dose | not | taking | life
+Depression,21,160,9.5,1.04,changed | changed life | life | not | but,changed | changed life | life | not | but | life better | better | changed life better | years | day
+Depression,22,214,7.16,2.86,sex | sex drive | drive | not | but,sex | sex drive | drive | not | but | side | no | taking | effects | feel
+Depression,23,127,8.26,2.11,helps | not | really | really helps | but,helps | not | really | really helps | but | sleep | anxiety | helps but | help | helps lot
+Depression,24,136,8.12,2.57,anti depressants | depressants | anti | years | not,anti depressants | depressants | anti | years | not | tried | side | effects | but | side effects
+Depression,25,87,5.44,3.09,blood | blood pressure | pressure | high | high blood pressure,blood | blood pressure | pressure | high | high blood pressure | high blood | but | not | side | heart
+Pain,0,65,8.06,2.9,gel | voltaren | voltaren gel | use | not,gel | voltaren | voltaren gel | use | not | used | using | knee | relief | just
+Pain,1,124,8.5,1.88,helps | but | helps lot | lot | really helps,helps | but | helps lot | lot | really helps | really | medicine helps | not | works | medicine
+Pain,2,1142,7.15,3.25,not | but | very | works | relief,not | but | very | works | relief | medicine | taking | no | day | effective
+Pain,3,162,8.72,2.07,no side effects | no side | no | side effects | effects,no side effects | no side | no | side effects | effects | side | not | day | medicine | taking
+Pain,4,182,8.41,2.58,dilaudid | iv | kidney | given | morphine,dilaudid | iv | kidney | given | morphine | stone | stones | hospital | kidney stones | kidney stone
+Pain,5,378,9.05,1.68,life | years | methadone | not | oxycontin,life | years | methadone | not | oxycontin | but | day | chronic | quality life | quality
+Pain,6,56,7.02,3.26,wisdom | teeth | wisdom teeth | got wisdom | removed,wisdom | teeth | wisdom teeth | got wisdom | removed | got | wisdom teeth removed | teeth removed | got wisdom teeth | not
+Pain,7,131,7.85,2.74,opana | er | opana er | day | not,opana | er | opana er | day | not | ir | mg | daily | but | oxycontin
+Pain,8,132,7.67,2.65,effect | side effect | side | but | not,effect | side effect | side | but | not | taking | mouth | no | years | no effect
+Pain,9,195,8.21,2.32,worked | helped | worked great | great | medicine,worked | helped | worked great | great | medicine | really | really helped | very | medicine worked | worked very
+Pain,10,113,8.36,2.01,good | very good | very | not good | pretty good,good | very good | very | not good | pretty good | good medicine | good but | but | good relief | medicine
+Pain,11,171,8.09,2.45,nerve | damage | nerve damage | left | right,nerve | damage | nerve damage | left | right | not | neck | years | but | shoulder
+Pain,12,110,9.31,1.19,best | best medicine | far | reliever | best reliever,best | best medicine | far | reliever | best reliever | far best | best thing | medicine | tried | works best
+Pain,13,152,6.96,3.27,ca not | ca | not | but | years,ca not | ca | not | but | years | just | taking | medicine | sleep | work
+Pain,14,360,7.27,2.87,side effects | effects | side | but | not,side effects | effects | side | but | not | taking | very | relief | nausea | no
+Pain,15,133,8.13,2.51,325 | 10 325 | 10 | norco | norco 10,325 | 10 325 | 10 | norco | norco 10 | norco 10 325 | percocet | percocet 10 | day | not
+Pain,16,220,7.64,2.66,sleep | night | not | but | sleep night,sleep | night | not | but | sleep night | taking | day | took | morning | hours
+Pain,17,178,7.76,2.64,times day | times | day | mg | taking,times day | times | day | mg | taking | not | mg times | years | mg times day | but
+Pain,18,65,4.12,3.67,patches | mylan | lidocaine | stick | brand,patches | mylan | lidocaine | stick | brand | not stick | waste | not | money | lidocaine patches
+Pain,19,291,5.83,3.66,did | did not | not | did not help | not help,did | did not | not | did not help | not help | but | help | did not work | work | but did
+Pain,20,237,6.04,3.45,does | does not | not | does not work | not work,does | does not | not | does not work | not work | work | help | but | does not help | but does
+Pain,21,103,8.37,2.16,degenerative disc | degenerative | disc disease | degenerative disc disease | disc,degenerative disc | degenerative | disc disease | degenerative disc disease | disc | disease | years | not | life | day
+Pain,22,62,8.27,2.14,lortab | taking lortab | lortab 10 | 500 | taking,lortab | taking lortab | lortab 10 | 500 | taking | severe | 10 | not | 10 500 | but
+Pain,23,126,8.72,1.81,great | works | works great | great relief | medicine,great | works | works great | great relief | medicine | great medicine | taking | not | relief | but
+Pain,24,160,7.78,2.46,patch | patches | fentanyl | hours | not,patch | patches | fentanyl | hours | not | use | 48 | days | 48 hours | day
+Pain,25,139,6.6,3.5,felt | felt like | like | not | took,felt | felt like | like | not | took | but | felt better | day | better | week
+Acne,0,238,6.81,3.08,effects | side effects | side | but | not,effects | side effects | side | but | not | taking | bad | skin | medicine | months
+Acne,1,203,8.31,2.43,old | years old | years | but | not,old | years old | years | but | not | face | skin | tried | 20 years | ago
+Acne,2,100,8.5,2.07,no side effects | no side | side effects | effects | no,no side effects | no side | side effects | effects | no | side | not | years | but | skin
+Acne,3,483,8.09,2.76,skin | but | not | face | clear,skin | but | not | face | clear | worked | cleared | months | using | very
+Acne,4,96,8.1,2.31,duac | skin | spots | using duac | using,duac | skin | spots | using duac | using | not | but | dry | days | use
+Acne,5,203,6.67,3.25,birth | birth control | control | but | not,birth | birth control | control | but | not | skin | months | started | taking | never
+Acne,6,233,7.55,2.77,epiduo | using epiduo | using | skin | not,epiduo | using epiduo | using | skin | not | but | face | use | dry | days
+Acne,7,212,7.82,2.88,product | using | using product | skin | face,product | using | using product | skin | face | not | but | used | use | week
+Acne,8,110,8.05,2.55,school | high school | high | year | year high,school | high school | high | year | year high | year high school | skin | face | but | not
+Acne,9,158,4.51,3.47,pill | period | not | but | taking,pill | period | not | but | taking | yasmin | months | taking pill | month | started
+Acne,10,103,7.41,2.56,weight | gain | weight gain | yaz | not,weight | gain | weight gain | yaz | not | no | but | taking | pill | gained
+Acne,11,82,7.49,3.56,self esteem | esteem | self | not | skin,self esteem | esteem | self | not | skin | but | accutane | months | face | low
+Acne,12,121,8.67,1.71,works | works great | great | really works | really,works | works great | great | really works | really | works wonders | but | skin | wonders | use
+Acne,13,286,7.63,2.86,face | use | night | skin | apply,face | use | night | skin | apply | moisturizer | using | wash | not | dry
+Acne,14,366,6.35,3.23,worse | better | but | skin | not,worse | better | but | skin | not | weeks | got | gets | started | pimples
+Acne,15,42,6.52,2.83,sprintec | tri | tri sprintec | taking tri | taking tri sprintec,sprintec | tri | tri sprintec | taking tri | taking tri sprintec | period | taking | periods | but | not
+Acne,16,80,5.8,3.3,swings | mood swings | mood | pill | control,swings | mood swings | mood | pill | control | not | birth | but | months | depression
+Acne,17,182,7.67,2.72,cream | tretinoin | using | skin | face,cream | tretinoin | using | skin | face | but | not | using cream | use | tretinoin cream
+Acne,18,195,8.35,2.55,accutane | months | years | but | month,accutane | months | years | but | month | not | tried | took | skin | no
+Acne,19,112,7.59,3.12,aczone | dermatologist | not | skin | face,aczone | dermatologist | not | skin | face | cystic | use | day | using aczone | dermatologist aczone
+Acne,20,235,8.62,2.11,lips | dry | dry lips | side | effects,lips | dry | dry lips | side | effects | side effects | accutane | skin | but | dry skin
+Acne,21,350,6.24,3.21,taking | not | started | but | day,taking | not | started | but | day | months | started taking | doxycycline | did | really
+Acne,22,47,6.28,3.19,cyclen | ortho | tri cyclen | tri | ortho tri,cyclen | ortho | tri cyclen | tri | ortho tri | ortho tri cyclen | pill | not | control | but
+Acne,23,126,6.13,3.6,not work | work | did not work | did not | did,not work | work | did not work | did not | did | not | but | does not work | does | skin
+Acne,24,186,7.83,2.67,results | not | seeing | but | months,results | not | seeing | but | months | skin | using | started | month | happy

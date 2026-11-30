@@ -1,0 +1,17 @@
+-e .
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn>=1.5
+matplotlib>=3.9
+nltk
+networkx
+openpyxl
+requests
+nbclient
+ipykernel
+pytest
+
+# notebook 05 only (use a GPU to compute the embeddings from scratch)
+# sentence-transformers

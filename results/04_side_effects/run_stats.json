@@ -1,0 +1,1050 @@
+{
+  "n_reviews_all": 128663,
+  "n_reviews_in_scope": 36365,
+  "n_drug_families_in_scope": 168,
+  "scope_by_condition": {
+    "Birth Control": {
+      "n_reviews": 19520,
+      "n_drugs": 19,
+      "mean_rating": 6.083,
+      "share_negative": 0.351
+    },
+    "Depression": {
+      "n_reviews": 7109,
+      "n_drugs": 52,
+      "mean_rating": 7.132,
+      "share_negative": 0.218
+    },
+    "Pain": {
+      "n_reviews": 5187,
+      "n_drugs": 72,
+      "mean_rating": 7.585,
+      "share_negative": 0.176
+    },
+    "Acne": {
+      "n_reviews": 4549,
+      "n_drugs": 34,
+      "mean_rating": 7.362,
+      "share_negative": 0.2
+    }
+  },
+  "lexicon_versions": {
+    "v1": {
+      "n_concepts": 49,
+      "n_variants": 298
+    },
+    "v2": {
+      "n_concepts": 57,
+      "n_variants": 383
+    },
+    "v3": {
+      "n_concepts": 57,
+      "n_variants": 450
+    }
+  },
+  "n_concepts": 57,
+  "n_variants": 450,
+  "extractor_validation": {
+    "precision": 0.74,
+    "recall": 0.67,
+    "n_reviews": 80,
+    "round": 2
+  },
+  "baskets": {
+    "n_mentions": 104986,
+    "n_mentions_kept": 73948,
+    "share_of_mentions_by_filter": {
+      "negated": 0.1273,
+      "hypothetical": 0.0048,
+      "excluded_indication": 0.1808,
+      "kept": 0.7044
+    },
+    "share_reviews_with_side_effect": 0.7226,
+    "mean_basket_size": 1.722,
+    "mean_basket_size_non_empty": 2.383,
+    "top_concept_by_condition": {
+      "Birth Control": "cramps (26 %)",
+      "Depression": "fatigue (10 %)",
+      "Pain": "headache (10 %)",
+      "Acne": "dry_skin (13 %)"
+    },
+    "mean_rating_by_n_side_effects": {
+      "Birth Control": {
+        "0": 7.49,
+        "1": 6.77,
+        "2": 6.29,
+        "3+": 5.18
+      },
+      "Depression": {
+        "0": 7.9,
+        "1": 7.09,
+        "2": 6.78,
+        "3+": 6.0
+      },
+      "Pain": {
+        "0": 7.89,
+        "1": 7.5,
+        "2": 7.11,
+        "3+": 5.75
+      },
+      "Acne": {
+        "0": 7.78,
+        "1": 7.25,
+        "2": 6.9,
+        "3+": 5.98
+      }
+    }
+  },
+  "lexicon_coverage_negative_reviews": {
+    "v1": {
+      "n_concepts": 49,
+      "n_variants": 298,
+      "negative_reviews_with_side_effect": 0.801,
+      "mean_basket_size": 2.214
+    },
+    "v2": {
+      "n_concepts": 57,
+      "n_variants": 383,
+      "negative_reviews_with_side_effect": 0.832,
+      "mean_basket_size": 2.356
+    },
+    "v3": {
+      "n_concepts": 57,
+      "n_variants": 450,
+      "negative_reviews_with_side_effect": 0.836,
+      "mean_basket_size": 2.39
+    }
+  },
+  "support_sensitivity": [
+    {
+      "condition_name": "Birth Control",
+      "min_support": 0.0025,
+      "min_count": 49,
+      "frequent_items": 47,
+      "frequent_pairs": 217,
+      "frequent_triples": 223
+    },
+    {
+      "condition_name": "Birth Control",
+      "min_support": 0.005,
+      "min_count": 98,
+      "frequent_items": 38,
+      "frequent_pairs": 137,
+      "frequent_triples": 86
+    },
+    {
+      "condition_name": "Birth Control",
+      "min_support": 0.01,
+      "min_count": 196,
+      "frequent_items": 27,
+      "frequent_pairs": 80,
+      "frequent_triples": 17
+    },
+    {
+      "condition_name": "Birth Control",
+      "min_support": 0.02,
+      "min_count": 391,
+      "frequent_items": 22,
+      "frequent_pairs": 35,
+      "frequent_triples": 1
+    },
+    {
+      "condition_name": "Birth Control",
+      "min_support": 0.05,
+      "min_count": 976,
+      "frequent_items": 16,
+      "frequent_pairs": 6,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Depression",
+      "min_support": 0.0025,
+      "min_count": 18,
+      "frequent_items": 41,
+      "frequent_pairs": 138,
+      "frequent_triples": 8
+    },
+    {
+      "condition_name": "Depression",
+      "min_support": 0.005,
+      "min_count": 36,
+      "frequent_items": 33,
+      "frequent_pairs": 50,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Depression",
+      "min_support": 0.01,
+      "min_count": 72,
+      "frequent_items": 29,
+      "frequent_pairs": 11,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Depression",
+      "min_support": 0.02,
+      "min_count": 143,
+      "frequent_items": 22,
+      "frequent_pairs": 1,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Depression",
+      "min_support": 0.05,
+      "min_count": 356,
+      "frequent_items": 8,
+      "frequent_pairs": 0,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Pain",
+      "min_support": 0.0025,
+      "min_count": 13,
+      "frequent_items": 35,
+      "frequent_pairs": 33,
+      "frequent_triples": 1
+    },
+    {
+      "condition_name": "Pain",
+      "min_support": 0.005,
+      "min_count": 26,
+      "frequent_items": 27,
+      "frequent_pairs": 7,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Pain",
+      "min_support": 0.01,
+      "min_count": 52,
+      "frequent_items": 19,
+      "frequent_pairs": 1,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Pain",
+      "min_support": 0.02,
+      "min_count": 104,
+      "frequent_items": 13,
+      "frequent_pairs": 0,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Pain",
+      "min_support": 0.05,
+      "min_count": 260,
+      "frequent_items": 2,
+      "frequent_pairs": 0,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Acne",
+      "min_support": 0.0025,
+      "min_count": 12,
+      "frequent_items": 37,
+      "frequent_pairs": 45,
+      "frequent_triples": 2
+    },
+    {
+      "condition_name": "Acne",
+      "min_support": 0.005,
+      "min_count": 23,
+      "frequent_items": 28,
+      "frequent_pairs": 15,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Acne",
+      "min_support": 0.01,
+      "min_count": 46,
+      "frequent_items": 24,
+      "frequent_pairs": 3,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Acne",
+      "min_support": 0.02,
+      "min_count": 91,
+      "frequent_items": 11,
+      "frequent_pairs": 1,
+      "frequent_triples": 0
+    },
+    {
+      "condition_name": "Acne",
+      "min_support": 0.05,
+      "min_count": 228,
+      "frequent_items": 4,
+      "frequent_pairs": 0,
+      "frequent_triples": 0
+    }
+  ],
+  "frequent_itemsets": {
+    "min_support": 0.005,
+    "min_count_floor": 20,
+    "min_count_by_condition": {
+      "Birth Control": 98,
+      "Depression": 36,
+      "Pain": 26,
+      "Acne": 23
+    },
+    "by_condition": {
+      "Birth Control": {
+        "frequent_items": 38,
+        "frequent_pairs": 137,
+        "frequent_triples": 86
+      },
+      "Depression": {
+        "frequent_items": 33,
+        "frequent_pairs": 50,
+        "frequent_triples": 0
+      },
+      "Pain": {
+        "frequent_items": 27,
+        "frequent_pairs": 7,
+        "frequent_triples": 0
+      },
+      "Acne": {
+        "frequent_items": 28,
+        "frequent_pairs": 15,
+        "frequent_triples": 0
+      }
+    },
+    "total": {
+      "frequent_items": 126,
+      "frequent_pairs": 209,
+      "frequent_triples": 86
+    }
+  },
+  "pcy_check": [
+    {
+      "condition_name": "Birth Control",
+      "same_itemsets_as_apriori": true,
+      "frequent_items_m": 38,
+      "apriori_candidate_pairs": 703,
+      "pcy_candidate_pairs": 137,
+      "pct_candidates_removed": 80.5,
+      "pct_frequent_buckets": 1.37,
+      "false_positive_buckets": 0
+    },
+    {
+      "condition_name": "Depression",
+      "same_itemsets_as_apriori": true,
+      "frequent_items_m": 33,
+      "apriori_candidate_pairs": 528,
+      "pcy_candidate_pairs": 50,
+      "pct_candidates_removed": 90.5,
+      "pct_frequent_buckets": 0.5,
+      "false_positive_buckets": 0
+    },
+    {
+      "condition_name": "Pain",
+      "same_itemsets_as_apriori": true,
+      "frequent_items_m": 27,
+      "apriori_candidate_pairs": 351,
+      "pcy_candidate_pairs": 7,
+      "pct_candidates_removed": 98.0,
+      "pct_frequent_buckets": 0.07,
+      "false_positive_buckets": 0
+    },
+    {
+      "condition_name": "Acne",
+      "same_itemsets_as_apriori": true,
+      "frequent_items_m": 28,
+      "apriori_candidate_pairs": 378,
+      "pcy_candidate_pairs": 15,
+      "pct_candidates_removed": 96.0,
+      "pct_frequent_buckets": 0.15,
+      "false_positive_buckets": 0
+    }
+  ],
+  "benchmark_bucket_sweep": [
+    {
+      "dataset": "Birth Control",
+      "n_buckets": 100,
+      "pct_frequent_buckets": 99.0,
+      "false_positive_buckets": 18,
+      "apriori_candidates": 703,
+      "pcy_candidates": 697,
+      "pct_candidates_removed": 0.853,
+      "pass2_bytes": 8389,
+      "apriori_pass2_bytes": 3040
+    },
+    {
+      "dataset": "Birth Control",
+      "n_buckets": 1000,
+      "pct_frequent_buckets": 13.9,
+      "false_positive_buckets": 20,
+      "apriori_candidates": 703,
+      "pcy_candidates": 338,
+      "pct_candidates_removed": 51.92,
+      "pass2_bytes": 4373,
+      "apriori_pass2_bytes": 3040
+    },
+    {
+      "dataset": "Birth Control",
+      "n_buckets": 10000,
+      "pct_frequent_buckets": 1.37,
+      "false_positive_buckets": 0,
+      "apriori_candidates": 703,
+      "pcy_candidates": 137,
+      "pct_candidates_removed": 80.512,
+      "pass2_bytes": 3122,
+      "apriori_pass2_bytes": 3040
+    },
+    {
+      "dataset": "Birth Control",
+      "n_buckets": 100000,
+      "pct_frequent_buckets": 0.137,
+      "false_positive_buckets": 0,
+      "apriori_candidates": 703,
+      "pcy_candidates": 137,
+      "pct_candidates_removed": 80.512,
+      "pass2_bytes": 14372,
+      "apriori_pass2_bytes": 3040
+    }
+  ],
+  "benchmark": {
+    "repeats": 5,
+    "n_buckets": 10000,
+    "same_itemsets_everywhere": true,
+    "pcy_time_ratio_median": 2.24,
+    "pct_candidates_removed_range": [
+      80.5,
+      98.0
+    ],
+    "apriori_pass2_KB_max": 3.0,
+    "table": [
+      {
+        "dataset": "Birth Control",
+        "frequent_items_m": 38,
+        "same_itemsets": true,
+        "apriori_ms": 211.426,
+        "pcy_ms": 455.984,
+        "time_pcy_vs_apriori": 2.157,
+        "apriori_pass2_KB": 2.969,
+        "pcy_pass2_KB": 3.049,
+        "apriori_pass2_peak_KB": 20.772,
+        "pcy_pass2_peak_KB": 16.26,
+        "pct_candidates_removed_by_pcy": 80.512
+      },
+      {
+        "dataset": "Depression",
+        "frequent_items_m": 33,
+        "same_itemsets": true,
+        "apriori_ms": 56.004,
+        "pcy_ms": 56.31,
+        "time_pcy_vs_apriori": 1.005,
+        "apriori_pass2_KB": 2.285,
+        "pcy_pass2_KB": 2.029,
+        "apriori_pass2_peak_KB": 7.852,
+        "pcy_pass2_peak_KB": 16.26,
+        "pct_candidates_removed_by_pcy": 90.53
+      },
+      {
+        "dataset": "Pain",
+        "frequent_items_m": 27,
+        "same_itemsets": true,
+        "apriori_ms": 10.666,
+        "pcy_ms": 27.571,
+        "time_pcy_vs_apriori": 2.585,
+        "apriori_pass2_KB": 1.594,
+        "pcy_pass2_KB": 1.525,
+        "apriori_pass2_peak_KB": 3.371,
+        "pcy_pass2_peak_KB": 16.205,
+        "pct_candidates_removed_by_pcy": 98.006
+      },
+      {
+        "dataset": "Acne",
+        "frequent_items_m": 28,
+        "same_itemsets": true,
+        "apriori_ms": 12.123,
+        "pcy_ms": 28.049,
+        "time_pcy_vs_apriori": 2.314,
+        "apriori_pass2_KB": 1.699,
+        "pcy_pass2_KB": 1.619,
+        "apriori_pass2_peak_KB": 3.914,
+        "pcy_pass2_peak_KB": 16.205,
+        "pct_candidates_removed_by_pcy": 96.032
+      }
+    ]
+  },
+  "rules": {
+    "n_rules": 934,
+    "n_rules_kept": 391,
+    "funnel": {
+      "all rules from frequent pairs and triples": {
+        "Birth Control": 790,
+        "Depression": 100,
+        "Pain": 14,
+        "Acne": 30,
+        "total": 934
+      },
+      "count(X u Y) >= 20": {
+        "Birth Control": 790,
+        "Depression": 100,
+        "Pain": 14,
+        "Acne": 30,
+        "total": 934
+      },
+      "+ confidence >= 0.1": {
+        "Birth Control": 440,
+        "Depression": 57,
+        "Pain": 11,
+        "Acne": 22,
+        "total": 530
+      },
+      "+ lift > 1": {
+        "Birth Control": 357,
+        "Depression": 55,
+        "Pain": 11,
+        "Acne": 20,
+        "total": 443
+      },
+      "+ q < 0.05 (Fisher + Benjamini-Hochberg)": {
+        "Birth Control": 313,
+        "Depression": 49,
+        "Pain": 10,
+        "Acne": 19,
+        "total": 391
+      }
+    },
+    "kept_by_condition": {
+      "Birth Control": 313,
+      "Depression": 49,
+      "Pain": 10,
+      "Acne": 19
+    },
+    "worked_example": {
+      "condition_name": "Birth Control",
+      "antecedent": "mood_swings",
+      "consequent": "depressed_mood",
+      "count": 1422,
+      "n_antecedent": 4717,
+      "n_consequent": 3088,
+      "support": 0.0728483606557377,
+      "confidence": 0.30146279414882343,
+      "lift": 1.9056197350340134,
+      "q_value": 3.4975477550718262e-186
+    },
+    "top_rules_by_lift": [
+      {
+        "condition_name": "Acne",
+        "antecedent": "nausea",
+        "consequent": "vomiting",
+        "count": 28,
+        "confidence": 0.157,
+        "lift": 11.181
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "vomiting",
+        "consequent": "nausea",
+        "count": 28,
+        "confidence": 0.438,
+        "lift": 11.181
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "anxiety",
+        "consequent": "depressed_mood",
+        "count": 38,
+        "confidence": 0.507,
+        "lift": 8.831
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "depressed_mood",
+        "consequent": "anxiety",
+        "count": 38,
+        "confidence": 0.146,
+        "lift": 8.831
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "muscle_joint_pain",
+        "consequent": "dry_lips",
+        "count": 25,
+        "confidence": 0.417,
+        "lift": 8.735
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "dry_lips",
+        "consequent": "muscle_joint_pain",
+        "count": 25,
+        "confidence": 0.115,
+        "lift": 8.735
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "nausea",
+        "consequent": "headache",
+        "count": 41,
+        "confidence": 0.23,
+        "lift": 7.431
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "headache",
+        "consequent": "nausea",
+        "count": 41,
+        "confidence": 0.291,
+        "lift": 7.431
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "depressed_mood",
+        "consequent": "mood_swings",
+        "count": 46,
+        "confidence": 0.176,
+        "lift": 5.381
+      },
+      {
+        "condition_name": "Acne",
+        "antecedent": "mood_swings",
+        "consequent": "depressed_mood",
+        "count": 46,
+        "confidence": 0.309,
+        "lift": 5.381
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "suicidal_thoughts",
+        "consequent": "depressed_mood",
+        "count": 119,
+        "confidence": 0.783,
+        "lift": 4.949
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "nausea + depressed_mood",
+        "consequent": "anxiety",
+        "count": 132,
+        "confidence": 0.361,
+        "lift": 4.653
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "vomiting",
+        "consequent": "nausea",
+        "count": 252,
+        "confidence": 0.462,
+        "lift": 4.308
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "nausea",
+        "consequent": "vomiting",
+        "count": 252,
+        "confidence": 0.12,
+        "lift": 4.308
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "anxiety + irritability",
+        "consequent": "depressed_mood",
+        "count": 99,
+        "confidence": 0.619,
+        "lift": 3.911
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "headache + depressed_mood",
+        "consequent": "anxiety",
+        "count": 143,
+        "confidence": 0.299,
+        "lift": 3.852
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "nausea",
+        "consequent": "dizziness",
+        "count": 237,
+        "confidence": 0.113,
+        "lift": 3.762
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "dizziness",
+        "consequent": "nausea",
+        "count": 237,
+        "confidence": 0.404,
+        "lift": 3.762
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "depressed_mood",
+        "consequent": "anxiety + mood_swings",
+        "count": 312,
+        "confidence": 0.101,
+        "lift": 3.68
+      },
+      {
+        "condition_name": "Birth Control",
+        "antecedent": "anxiety + mood_swings",
+        "consequent": "depressed_mood",
+        "count": 312,
+        "confidence": 0.582,
+        "lift": 3.68
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "nausea",
+        "consequent": "vomiting",
+        "count": 72,
+        "confidence": 0.104,
+        "lift": 4.917
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "vomiting",
+        "consequent": "nausea",
+        "count": 72,
+        "confidence": 0.48,
+        "lift": 4.917
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "dizziness",
+        "consequent": "nausea",
+        "count": 136,
+        "confidence": 0.373,
+        "lift": 3.817
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "nausea",
+        "consequent": "dizziness",
+        "count": 136,
+        "confidence": 0.196,
+        "lift": 3.817
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "diarrhea",
+        "consequent": "nausea",
+        "count": 63,
+        "confidence": 0.33,
+        "lift": 3.379
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "mood_swings",
+        "consequent": "irritability",
+        "count": 67,
+        "confidence": 0.239,
+        "lift": 3.174
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "irritability",
+        "consequent": "mood_swings",
+        "count": 67,
+        "confidence": 0.125,
+        "lift": 3.174
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "dizziness",
+        "consequent": "withdrawal",
+        "count": 51,
+        "confidence": 0.14,
+        "lift": 2.822
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "withdrawal",
+        "consequent": "dizziness",
+        "count": 51,
+        "confidence": 0.145,
+        "lift": 2.822
+      },
+      {
+        "condition_name": "Depression",
+        "antecedent": "nausea",
+        "consequent": "headache",
+        "count": 155,
+        "confidence": 0.223,
+        "lift": 2.781
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "nausea",
+        "consequent": "vomiting",
+        "count": 43,
+        "confidence": 0.154,
+        "lift": 7.614
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "vomiting",
+        "consequent": "nausea",
+        "count": 43,
+        "confidence": 0.41,
+        "lift": 7.614
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "depressed_mood",
+        "consequent": "anxiety",
+        "count": 26,
+        "confidence": 0.159,
+        "lift": 6.853
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "anxiety",
+        "consequent": "depressed_mood",
+        "count": 26,
+        "confidence": 0.217,
+        "lift": 6.853
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "nausea",
+        "consequent": "dizziness",
+        "count": 48,
+        "confidence": 0.172,
+        "lift": 5.188
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "dizziness",
+        "consequent": "nausea",
+        "count": 48,
+        "confidence": 0.279,
+        "lift": 5.188
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "vomiting",
+        "consequent": "headache",
+        "count": 26,
+        "confidence": 0.248,
+        "lift": 2.504
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "nausea",
+        "consequent": "headache",
+        "count": 64,
+        "confidence": 0.229,
+        "lift": 2.319
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "headache",
+        "consequent": "nausea",
+        "count": 64,
+        "confidence": 0.125,
+        "lift": 2.319
+      },
+      {
+        "condition_name": "Pain",
+        "antecedent": "dizziness",
+        "consequent": "headache",
+        "count": 32,
+        "confidence": 0.186,
+        "lift": 1.881
+      }
+    ]
+  },
+  "drug_comparison": {
+    "min_reviews_per_drug": 200,
+    "n_drugs_by_condition": {
+      "Birth Control": 12,
+      "Depression": 12,
+      "Pain": 7,
+      "Acne": 10
+    },
+    "n_tests": 2443,
+    "n_significant": 550,
+    "n_pairs_associated": 127,
+    "n_universal_pairs": 22,
+    "n_drug_specific_pairs": 98,
+    "categories_by_condition": {
+      "Birth Control": {
+        "associated, neither": 9,
+        "drug-specific": 46,
+        "not associated": 63,
+        "universal": 4,
+        "universal + drug-specific": 15
+      },
+      "Depression": {
+        "associated, neither": 11,
+        "drug-specific": 23,
+        "not associated": 15,
+        "universal": 0,
+        "universal + drug-specific": 1
+      },
+      "Pain": {
+        "associated, neither": 4,
+        "drug-specific": 0,
+        "not associated": 1,
+        "universal": 1,
+        "universal + drug-specific": 1
+      },
+      "Acne": {
+        "associated, neither": 0,
+        "drug-specific": 12,
+        "not associated": 3,
+        "universal": 0,
+        "universal + drug-specific": 0
+      }
+    },
+    "drug_specific_examples": [
+      {
+        "condition_name": "Acne",
+        "drug_family": "Isotretinoin",
+        "pair": "dry_lips + muscle_joint_pain",
+        "support": 0.037,
+        "support_other_drugs": 0.0,
+        "odds_ratio_vs_other_drugs": "inf"
+      },
+      {
+        "condition_name": "Acne",
+        "drug_family": "Isotretinoin",
+        "pair": "dry_skin + dry_lips",
+        "support": 0.109,
+        "support_other_drugs": 0.0,
+        "odds_ratio_vs_other_drugs": 470.533
+      },
+      {
+        "condition_name": "Depression",
+        "drug_family": "Vortioxetine",
+        "pair": "nausea + vomiting",
+        "support": 0.074,
+        "support_other_drugs": 0.006,
+        "odds_ratio_vs_other_drugs": 13.99
+      },
+      {
+        "condition_name": "Depression",
+        "drug_family": "Venlafaxine",
+        "pair": "dizziness + withdrawal",
+        "support": 0.038,
+        "support_other_drugs": 0.004,
+        "odds_ratio_vs_other_drugs": 8.959
+      },
+      {
+        "condition_name": "Acne",
+        "drug_family": "Minocycline",
+        "pair": "skin_irritation + rash",
+        "support": 0.027,
+        "support_other_drugs": 0.004,
+        "odds_ratio_vs_other_drugs": 7.78
+      },
+      {
+        "condition_name": "Depression",
+        "drug_family": "Viibryd",
+        "pair": "nausea + diarrhea",
+        "support": 0.047,
+        "support_other_drugs": 0.007,
+        "odds_ratio_vs_other_drugs": 7.41
+      },
+      {
+        "condition_name": "Birth Control",
+        "drug_family": "Levonorgestrel",
+        "pair": "spotting + cramps",
+        "support": 0.209,
+        "support_other_drugs": 0.037,
+        "odds_ratio_vs_other_drugs": 6.795
+      },
+      {
+        "condition_name": "Acne",
+        "drug_family": "Ethinyl estradiol / norgestimate",
+        "pair": "anxiety + depressed_mood",
+        "support": 0.041,
+        "support_other_drugs": 0.006,
+        "odds_ratio_vs_other_drugs": 6.716
+      },
+      {
+        "condition_name": "Birth Control",
+        "drug_family": "Levonorgestrel",
+        "pair": "dizziness + cramps",
+        "support": 0.042,
+        "support_other_drugs": 0.007,
+        "odds_ratio_vs_other_drugs": 6.583
+      },
+      {
+        "condition_name": "Acne",
+        "drug_family": "Ethinyl estradiol / norgestimate",
+        "pair": "depressed_mood + mood_swings",
+        "support": 0.048,
+        "support_other_drugs": 0.008,
+        "odds_ratio_vs_other_drugs": 6.535
+      },
+      {
+        "condition_name": "Acne",
+        "drug_family": "Epiduo",
+        "pair": "dry_skin + skin_irritation",
+        "support": 0.124,
+        "support_other_drugs": 0.021,
+        "odds_ratio_vs_other_drugs": 6.464
+      },
+      {
+        "condition_name": "Depression",
+        "drug_family": "Bupropion",
+        "pair": "weight_loss + insomnia",
+        "support": 0.023,
+        "support_other_drugs": 0.004,
+        "odds_ratio_vs_other_drugs": 5.903
+      },
+      {
+        "condition_name": "Birth Control",
+        "drug_family": "Nexplanon",
+        "pair": "weight_gain + no_period",
+        "support": 0.06,
+        "support_other_drugs": 0.012,
+        "odds_ratio_vs_other_drugs": 5.213
+      },
+      {
+        "condition_name": "Depression",
+        "drug_family": "Desvenlafaxine",
+        "pair": "headache + withdrawal",
+        "support": 0.019,
+        "support_other_drugs": 0.004,
+        "odds_ratio_vs_other_drugs": 4.549
+      },
+      {
+        "condition_name": "Birth Control",
+        "drug_family": "Ethinyl estradiol / norelgestromin",
+        "pair": "nausea + vomiting",
+        "support": 0.049,
+        "support_other_drugs": 0.012,
+        "odds_ratio_vs_other_drugs": 4.283
+      },
+      {
+        "condition_name": "Birth Control",
+        "drug_family": "Ethinyl estradiol / norgestimate",
+        "pair": "nausea + vomiting",
+        "support": 0.039,
+        "support_other_drugs": 0.01,
+        "odds_ratio_vs_other_drugs": 4.058
+      },
+      {
+        "condition_name": "Depression",
+        "drug_family": "Desvenlafaxine",
+        "pair": "decreased_appetite + nausea",
+        "support": 0.019,
+        "support_other_drugs": 0.005,
+        "odds_ratio_vs_other_drugs": 3.978
+      },
+      {
+        "condition_name": "Birth Control",
+        "drug_family": "Ethinyl estradiol / norelgestromin",
+        "pair": "nausea + headache",
+        "support": 0.096,
+        "support_other_drugs": 0.029,
+        "odds_ratio_vs_other_drugs": 3.518
+      },
+      {
+        "condition_name": "Pain",
+        "drug_family": "Gabapentin",
+        "pair": "nausea + dizziness",
+        "support": 0.019,
+        "support_other_drugs": 0.008,
+        "odds_ratio_vs_other_drugs": 2.507
+      }
+    ]
+  },
+  "runtime_minutes": 5.3
+}

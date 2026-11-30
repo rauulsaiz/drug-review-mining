@@ -1,0 +1,1389 @@
+drug_family_id,drug_family_name,drug_names,n_drug_names,n_reviews
+107,Levonorgestrel,Levonorgestrel | Skyla | Plan B | Plan B One-Step | Mirena | Liletta | Next Choice | My Way | Take Action | Opcicon One-Step | Aftera | EContra EZ | Fallback Solo | Kyleena,14,4921
+813,Nexplanon,Nexplanon | Implanon | Etonogestrel,3,4420
+169,Ethinyl estradiol / norethindrone,Ethinyl estradiol / norethindrone | Lo Loestrin Fe | Microgestin Fe 1 / 20 | Minastrin 24 Fe | Junel Fe 1 / 20 | femhrt | Balziva | Junel Fe 24 | Necon 7 / 7 / 7 | Loestrin 21 1 / 20 | Zenchent | Briellyn | Gildess 1.5 / 30 | Larin Fe 1 / 20 | Alyacen 1 / 35 | Blisovi 24 Fe | Blisovi Fe 1 / 20 | Blisovi Fe 1.5 / 30 | Cyclafem 1 / 35 | Cyclafem 7 / 7 / 7 | Dasetta 1 / 35 | Dasetta 7 / 7 / 7 | Femcon Fe | Generess Fe | Gildess 1 / 20 | Gildess 24 Fe | Gildess Fe 1 / 20 | Gildess Fe 1.5 / 30 | Junel 1 / 20 | Junel 1.5 / 30 | Junel Fe 1.5 / 30 | Larin 24 Fe | Larin Fe 1.5 / 30 | Loestrin 21 1.5 / 30 | Loestrin 24 Fe | Loestrin Fe 1 / 20 | Loestrin Fe 1.5 / 30 | Lomedia 24 Fe | Mibelas 24 Fe | Microgestin 1 / 20 | Microgestin 1.5 / 30 | Microgestin Fe 1.5 / 30 | Necon 1 / 35 | Norinyl 1+35 | Nortrel 1 / 35 | Nortrel 7 / 7 / 7 | Ortho-Novum 1 / 35 | Ortho-Novum 7 / 7 / 7 | Ovcon 35 | Philith | Pirmella 1 / 35 | Tarina Fe 1 / 20 | Taytulla | Wera,54,3752
+797,Ethinyl estradiol / norgestimate,Ethinyl estradiol / norgestimate | Sprintec | Mononessa | Previfem | Tri-Estarylla | Tri-Lo-Estarylla | Estarylla | Mono-Linyah | Ortho Cyclen | Ortho Tri-Cyclen | Ortho Tri-Cyclen Lo | Tri-Linyah | Tri-Lo-Marzia | Tri-Lo-Sprintec | Tri-Previfem | Tri-Sprintec | TriNessa | TriNessa Lo,18,2787
+620,Duloxetine,Duloxetine | Pregabalin | Latuda | Lurasidone | Cymbalta | Lyrica,6,2550
+585,Gabapentin,Gabapentin | Tramadol | Ultram | Ultram ER | Ultram ODT | Ryzolt | Gralise | Neurontin | ConZip | Gabarone,10,2547
+129,Ethinyl estradiol / levonorgestrel,Ethinyl estradiol / levonorgestrel | Seasonique | Orsythia | Lutera | Sronyx | LoSeasonique | Levora | Camrese | Alesse | Portia | Chateal | Lybrel | CamreseLo | Amethyst | Aubra | Falmina | Lillow | Altavera | Amethia | Amethia Lo | Ashlyna | Aviane | Introvale | Jolessa | Larissia | Lessina | Levlen | Marlissa | Quasense | Seasonale | Trivora | Vienva,32,2500
+267,Sertraline,Sertraline | Lorazepam | Ativan | Lorazepam Intensol | Zoloft,5,2459
+90,Phentermine,Phentermine | Adipex-P | Fastin | Ionamin | Phentercot | Phentride | Suprenza | Zantryl | Lomaira | T-Diet,10,2084
+793,Lexapro,Lexapro | Escitalopram,2,1744
+221,Bupropion,Bupropion | Wellbutrin | Wellbutrin XL | Wellbutrin SR | Zyban | Budeprion XL | Aplenzin | Budeprion SR | Buproban | Forfivo XL,10,1368
+1080,Miconazole,Miconazole | Monistat 7-Day Combination Pack | Zeasorb-AF | Lotrimin AF Athlete's Foot Powder | M-Zole 3 | Micon 7 | Monistat 1-Day or Night Combination Pack | Monistat 3-Day Combination Pack | Monistat 7 | Zeasorb-AF Drying Gel,10,1344
+746,Venlafaxine,Venlafaxine | Effexor | Effexor XR,3,1337
+659,Medroxyprogesterone,Medroxyprogesterone | Provera | Depo-Provera | Depo-Provera Contraceptive | depo-subQ provera 104,5,1307
+478,Citalopram,Citalopram | Celexa,2,1307
+417,Contrave,Contrave | Bupropion / naltrexone,2,1248
+872,Quetiapine,Quetiapine | Seroquel | Seroquel XR | Luvox | Fluvoxamine | Luvox CR,6,1224
+855,Metronidazole,Metronidazole | Flagyl | Flagyl ER | Flagyl IV | MetroCream | MetroGel | MetroGel-Vaginal | Noritate | Nuvessa | Rozex | Vandazole,11,1207
+729,Yaz,Yaz | Yasmin | Gianvi | Ocella | Drospirenone / ethinyl estradiol | Loryna | Nikki | Vestura | Zarah,9,1183
+558,Clonazepam,Clonazepam | Klonopin | Klonopin Wafer,3,1143
+491,Chantix,Chantix | Varenicline,2,1090
+1073,Liraglutide,Liraglutide | Saxenda | Victoza,3,1021
+868,Fluoxetine,Fluoxetine | Sarafem | Prozac | Prozac Weekly,4,1009
+1352,Tioconazole,Tioconazole | Vagistat-1,2,980
+156,Xanax,Xanax | Alprazolam | Xanax XR | Alprazolam Intensol | Niravam,5,929
+182,Amitriptyline,Amitriptyline | Elavil | Vanatrip,3,918
+398,Paxil,Paxil | Paroxetine | Paxil CR | Brisdelle | Pexeva,5,852
+70,Doxycycline,Doxycycline | Doryx | Oracea | Monodox | Doxy 100 | Vibramycin | Adoxa | Acticlate,8,841
+806,Ethinyl estradiol / etonogestrel,Ethinyl estradiol / etonogestrel | NuvaRing,2,834
+1097,Magnesium sulfate / potassium sulfate / sodium sulfate,Magnesium sulfate / potassium sulfate / sodium sulfate | Suprep Bowel Prep Kit,2,823
+593,ParaGard,ParaGard | Copper,2,801
+667,Desvenlafaxine,Desvenlafaxine | Pristiq,2,794
+668,Trazodone,Trazodone | Desyrel | Oleptro | Desyrel Dividose,4,793
+1273,Topiramate,Topiramate | Topiragen | Trokendi XR | Qudexy XR | Topamax,5,788
+1047,Lamictal,Lamictal | Lamotrigine | Lamictal ODT | Lamictal XR,4,782
+333,Belviq,Belviq | Lorcaserin | Belviq XR,3,774
+1151,Mirtazapine,Mirtazapine | Remeron | Remeron SolTab,3,726
+301,Azithromycin,Azithromycin | Azasite | Azithromycin Dose Pack | Zithromax,4,723
+46,Acetaminophen / hydrocodone,Acetaminophen / hydrocodone | Triazolam | Vicodin ES | Lorcet 10 / 650 | Anexsia | Lorcet | Maxidone | Halcion | Lortab | Norco | Vicodin | Vicodin HP | Xodol,13,723
+376,Bisacodyl,Bisacodyl | Dulcolax Laxative | Doxidan Tablet | Feen-A-Mint | Correctol | Dulcolax | Fleet Bisacodyl,7,703
+319,Sulfamethoxazole / trimethoprim,Sulfamethoxazole / trimethoprim | Bactrim DS | SMZ-TMP DS | Septra DS | Septra | Co-trimoxazole | Bactrim | Sulfatrim,8,702
+12,Isotretinoin,Isotretinoin | Claravis | Amnesteem | Zenatane | Myorisan | Sotret | Absorica | Accutane,8,699
+225,Desogestrel / ethinyl estradiol,Desogestrel / ethinyl estradiol | Reclipsen | Ortho-Cept | Mircette | Cyred | Enskyce | Pimtrea | Juleber | Emoquette | Apri | Azurette | Caziant | Cyclessa | Desogen | Kariva | Velivet | Viorele,17,686
+1362,Vortioxetine,Vortioxetine | Trintellix,2,681
+886,Nitrofurantoin,Nitrofurantoin | Macrobid | Macrodantin | Furadantin,4,665
+6,Abilify,Abilify | Aripiprazole | Abilify Discmelt | Abilify Maintena,4,665
+644,Oxycodone,Oxycodone | OxyContin | Roxicodone | Xtampza ER | Roxicodone Intensol | Oxaydo | Oxyfast | Dazidox | Oxydose | OxyIR,10,642
+173,Zolpidem,Zolpidem | Ambien | Ambien CR | Edluar | Intermezzo | Zolpimist,6,630
+994,Propranolol,Propranolol | Inderal | Inderal LA | InnoPran XL,4,627
+1074,Vyvanse,Vyvanse | Lisdexamfetamine,2,624
+409,Buspirone,Buspirone | BuSpar | Vanspar,3,622
+440,Diclofenac,Diclofenac | Voltaren Gel | Voltaren | Flector Patch | Zipsor | Cambia | Pennsaid | Zorvolex | Solaraze | Cataflam | Voltaren-XR,11,617
+414,Buprenorphine / naloxone,Buprenorphine / naloxone | Bunavail | Suboxone | Zubsolv,4,606
+227,Concerta,Concerta | Methylphenidate | Ritalin | Daytrana | Methylin ER | Ritalin LA | Aptensio XR | Ritalin-SR | Metadate ER | Metadate CD | Methylin | Quillivant XR,12,603
+263,Hydroxyzine,Hydroxyzine | Vistaril | Atarax | Hyzine,4,596
+82,Humira,Humira | Etanercept | Adalimumab | Enbrel,4,583
+297,Norethindrone,Norethindrone | Nora-Be | Jolivette | Ortho Micronor | Lyza | Errin | Sharobel | Heather | Jencycla | Aygestin | Camila | Deblitane | Nor-QD | Norlyda,14,557
+1377,Viibryd,Viibryd | Vilazodone,2,555
+84,Epiduo,Epiduo | Adapalene / benzoyl peroxide | Epiduo Forte,3,549
+86,Amphetamine / dextroamphetamine,Amphetamine / dextroamphetamine | Mydayis | Adderall | Adderall XR,4,548
+47,Acetaminophen / oxycodone,Acetaminophen / oxycodone | Magnacet | Endocet | Percocet | Primlev | Roxicet | Tylox | Xartemis XR,8,513
+547,Clindamycin,Clindamycin | Cleocin HCl | Cleocin | Cleocin Ovules | Clindagel | Clindamax | Clindesse,7,511
+808,Ethinyl estradiol / norelgestromin,Ethinyl estradiol / norelgestromin | Xulane | Ortho Evra,3,509
+1245,Qsymia,Qsymia | Phentermine / topiramate,2,493
+532,Ciprofloxacin,Ciprofloxacin | Cipro,2,476
+717,Methadone,Methadone | Dolophine | Methadone Diskets | Methadose,4,442
+164,Aluminum chloride hexahydrate,Aluminum chloride hexahydrate | Drysol | Hypercare | Xerac AC,4,439
+1068,Linaclotide,Linaclotide | Linzess,2,430
+197,Augmentin,Augmentin | Amoxicillin / clavulanate | Augmentin XR | Augmentin ES-600,4,424
+1058,Levofloxacin,Levofloxacin | Levaquin,2,424
+85,Cialis,Cialis | Tadalafil | Adcirca,3,419
+683,Diazepam,Diazepam | Diastat | Diastat AcuDial | Diazepam Intensol | Valium | Zetran,6,417
+130,Naproxen,Naproxen | Aleve | Naprelan | Anaprox | Midol Extended Relief | Anaprox-DS | Flanax Pain Reliever | Naprosyn,8,399
+465,Clonidine,Clonidine | Kapvay | Catapres | Catapres-TTS,4,397
+367,Clarithromycin,Clarithromycin | Biaxin | Biaxin XL,3,393
+207,Testosterone,Testosterone | Axiron | Testim | Fortesta | Testopel | Depo-Testosterone | Aveed | Delatestryl | Striant | AndroGel | Androderm | Natesto,12,391
+649,Prednisone,Prednisone | Sterapred DS | Prednicot | Deltasone | Rayos | Sterapred,6,391
+1075,Lisinopril,Lisinopril | Prinivil | Zestril,3,389
+201,Cyclobenzaprine,Cyclobenzaprine | Flexeril | Amrix | Fexmid,4,376
+1061,Levothyroxine,Levothyroxine | Synthroid | Tirosint | Levoxyl | Levothroid | Unithroid | Levo-T,7,376
+737,Minocycline,Minocycline | Dynacin | Minocin | Solodyn,4,370
+1205,Zyprexa,Zyprexa | Olanzapine | Zyprexa Zydis | Zyprexa Intramuscular,4,368
+329,Buprenorphine,Buprenorphine | Belbuca | Buprenex | Butrans | Subutex,5,365
+15,Benzoyl peroxide / clindamycin,Benzoyl peroxide / clindamycin | Benzaclin | Acanya | Onexton | Duac,5,356
+698,Hydromorphone,Hydromorphone | Dilaudid | Dilaudid-HP | Exalgo | Palladone,5,350
+159,Sumatriptan,Sumatriptan | Alsuma | Imitrex | Imitrex Nasal | Imitrex Statdose | Onzetra Xsail | Sumavel DosePro | Zecuity,8,343
+878,Metformin,Metformin | Glucophage | Glucophage XR | Fortamet | Glumetza,5,343
+272,Tretinoin,Tretinoin | Tretin-X | Atralin | Avita | Retin A Micro | Retin-A | Vesanoid,7,331
+292,Nortriptyline,Nortriptyline | Aventyl Hydrochloride | Pamelor,3,327
+1300,Risperidone,Risperidone | Risperdal | Risperdal M-Tab | Risperdal Consta,4,326
+1110,Meloxicam,Meloxicam | Mobic,2,324
+13,Fentanyl,Fentanyl | Abstral | Actiq | Duragesic | Fentanyl Transdermal System | Fentora | Lazanda | Sublimaze | Subsys,9,316
+122,Spironolactone,Spironolactone | Aldactone,2,315
+548,Estradiol,Estradiol | Vagifem | Climara | Femring | Estradiol Patch | Evamist | Estrace | Minivelle | Elestrin | Divigel | Estraderm | Vivelle | Estrasorb | Femtrace | Estrace Vaginal Cream | Estring | Vivelle-Dot | Yuvafem,18,310
+656,Divalproex sodium,Divalproex sodium | Depakote | Depakote ER | Depakote Sprinkles,4,301
+731,Trulicity,Trulicity | Dulaglutide,2,299
+1371,Valacyclovir,Valacyclovir | Valtrex,2,298
+1204,Nucynta,Nucynta | Tapentadol | Nucynta ER,3,293
+579,Polyethylene glycol 3350 with electrolytes,Polyethylene glycol 3350 with electrolytes | GoLYTELY | PEG-3350 with Electolytes | Colyte | GaviLyte-C | GaviLyte-G | GaviLyte-N | MoviPrep | NuLYTELY | TriLyte,10,293
+268,Atomoxetine,Atomoxetine | Strattera,2,291
+1077,Metoprolol,Metoprolol | Toprol-XL | Lopressor | Metoprolol Tartrate,4,290
+1147,Savella,Savella | Milnacipran,2,285
+1154,Modafinil,Modafinil | Provigil,2,280
+293,Morphine,Morphine | Duramorph | Oramorph SR | Infumorph | Avinza | Kadian | MS Contin,7,279
+1213,Zofran,Zofran | Ondansetron | Zofran ODT,3,278
+347,Benzonatate,Benzonatate | Tessalon | Tessalon Perles,3,274
+332,Suvorexant,Suvorexant | Belsomra,2,273
+939,Ledipasvir / sofosbuvir,Ledipasvir / sofosbuvir | Harvoni,2,272
+239,Armodafinil,Armodafinil | Nuvigil,2,272
+708,Propofol,Propofol | Diprivan,2,263
+693,Fluconazole,Fluconazole | Diflucan,2,261
+1219,Tamiflu,Tamiflu | Oseltamivir,2,254
+249,Saphris,Saphris | Asenapine,2,250
+906,Ziprasidone,Ziprasidone | Geodon,2,250
+185,Amlodipine,Amlodipine | Norvasc,2,250
+422,Bydureon,Bydureon | Byetta | Exenatide,3,247
+1156,Singulair,Singulair | Montelukast,2,244
+860,Flomax,Flomax | Tamsulosin,2,243
+794,Lithium,Lithium | Lithobid | Eskalith | Eskalith-CR,4,240
+1292,Temazepam,Temazepam | Restoril,2,239
+83,Adapalene,Adapalene | Differin,2,239
+226,Lialda,Lialda | Pentasa | Asacol | Apriso | Mesalamine | Asacol HD | Canasa | Salofalk | Rowasa | Canasa Pac | Delzicol,11,237
+1169,Naltrexone,Naltrexone | Revia | Vivitrol,3,233
+452,Carbamazepine,Carbamazepine | Carbatrol | Epitol | Equetro | Tegretol | Tegretol XR,6,232
+1293,Viagra,Viagra | Sildenafil | Revatio,3,231
+1029,Keppra,Keppra | Levetiracetam | Keppra XR,3,230
+77,Ketorolac,Ketorolac | Sprix | Acular LS | Acuvail | Toradol | Toradol IV / IM,6,227
+1048,Terbinafine,Terbinafine | Lamisil | Lamisil AT,3,225
+602,Losartan,Losartan | Cozaar,2,224
+724,Doxepin,Doxepin | Silenor | Sinequan,3,222
+318,Baclofen,Baclofen | Gablofen | Lioresal | Lioresal Intrathecal,4,219
+389,OnabotulinumtoxinA,OnabotulinumtoxinA | Botox | Botox Cosmetic,3,219
+10,Docosanol,Docosanol | Abreva,2,215
+537,Magnesium citrate,Magnesium citrate | Citrate of Magnesia,2,214
+217,Oxybutynin,Oxybutynin | Oxytrol | Ditropan | Gelnique | Anturol | Ditropan XL,6,213
+144,Orlistat,Orlistat | Xenical | Alli,3,210
+802,Lunesta,Lunesta | Eszopiclone,2,210
+123,Imiquimod,Imiquimod | Aldara | Zyclara,3,209
+1137,Metoclopramide,Metoclopramide | Metozolv ODT | Reglan,3,208
+240,Thyroid desiccated,Thyroid desiccated | WP Thyroid | Armour Thyroid | NP Thyroid | Nature-Throid | Westhroid,6,208
+1102,Maxalt,Maxalt | Maxalt-MLT | Rizatriptan,3,206
+658,Methylprednisolone,Methylprednisolone | Depo-Medrol | Medrol | Medrol Dosepak | Solu-Medrol,5,205
+481,Cephalexin,Cephalexin | Keflex,2,203
+757,Leuprolide,Leuprolide | Eligard | Lupron | Lupron Depot | Lupron Depot-PED,5,200
+611,Cryselle,Cryselle | Ethinyl estradiol / norgestrel | Lo / Ovral-28 | Elinest | Lo / Ovral | Low-Ogestrel-21 | Ogestrel-28,7,199
+1289,Ropinirole,Ropinirole | Requip | Requip XL,3,198
+365,Beyaz,Beyaz | Drospirenone / ethinyl estradiol / levomefolate calcium | Rajani | Safyral,4,197
+443,Invokana,Invokana | Canagliflozin,2,196
+1353,Tizanidine,Tizanidine | Zanaflex,2,196
+223,Apremilast,Apremilast | Otezla,2,195
+1215,Oxymorphone,Oxymorphone | Opana | Opana ER,3,189
+462,Soma,Soma | Carisoprodol,2,184
+80,Aczone,Aczone | Dapsone,2,183
+181,Amitiza,Amitiza | Lubiprostone,2,180
+468,Cefdinir,Cefdinir | Omnicef,2,179
+931,Guaifenesin / pseudoephedrine,Guaifenesin / pseudoephedrine | Mucinex D | Mucinex D Maximum Strength,3,179
+1224,Oxcarbazepine,Oxcarbazepine | Trileptal | Oxtellar XR,3,178
+1244,Promethazine,Promethazine | Phenergan,2,178
+25,Fioricet,Fioricet | Acetaminophen / butalbital / caffeine | Esgic | Dolgic Plus | Esgic-Plus,5,177
+932,Guanfacine,Guanfacine | Tenex | Intuniv,3,173
+1132,Methocarbamol,Methocarbamol | Robaxin | Robaxin-750,3,172
+410,Delsym,Delsym | Dextromethorphan | Delsym 12 Hour Cough Relief | Buckleys Mixture | Robitussin CoughGels Long-Acting | Vicks Formula 44,6,171
+1062,Xyzal,Xyzal | Levocetirizine,2,168
+815,Sodium hyaluronate,Sodium hyaluronate | Supartz | Hyalgan | Euflexxa | Hylira | RadiaPlexRx,6,167
+291,Avelox,Avelox | Moxifloxacin | Moxeza | Vigamox,4,166
+1133,Methotrexate,Methotrexate | Otrexup | Rheumatrex Dose Pack,3,162
+928,Guaifenesin,Guaifenesin | Mucinex | Mucinex Maximum Strength,3,159
+975,Plaquenil,Plaquenil | Hydroxychloroquine,2,155
+334,Diphenhydramine,Diphenhydramine | Benadryl | Simply Sleep | Nytol | ZzzQuil | Compoz Nighttime Sleep Aid | Vicks QlearQuil Nighttime Allergy Relief | Benadryl Allergy | Q-Dryl | Sominex | Unisom SleepGels | Unisom SleepMelts,12,154
+265,Atenolol,Atenolol | Tenormin,2,151
+138,Zyrtec,Zyrtec | Cetirizine | All Day Allergy,3,149
+477,Celebrex,Celebrex | Celecoxib,2,149
+423,Bystolic,Bystolic | Nebivolol,2,147
+195,Amoxicillin,Amoxicillin | Amoxil | Moxatag,3,147
+545,Polyethylene glycol 3350,Polyethylene glycol 3350 | ClearLax | MiraLax | PEG3350,4,146
+344,Dicyclomine,Dicyclomine | Bentyl,2,145
+241,Flonase,Flonase | Fluticasone | Flovent | Flovent HFA | Arnuity Ellipta | Cutivate | Flonase Allergy Relief | Flonase Sensimist | Veramyst,9,145
+676,Dexilant,Dexilant | Kapidex | Dexlansoprazole,3,144
+14,Acamprosate,Acamprosate | Campral,2,143
+996,Infliximab,Infliximab | Remicade,2,140
+216,Meclizine,Meclizine | Bonine | Antivert | Dramamine II | Dramamine Less Drowsy,5,140
+237,Triamcinolone,Triamcinolone | Nasacort | Nasacort Allergy 24HR | Nasacort AQ | Aristocort A | Aristocort | Aristospan | Azmacort | Kenalog | Kenalog-10 | Kenalog-40,11,140
+995,Indomethacin,Indomethacin | Indocin SR | Indocin,3,138
+1157,Naloxegol,Naloxegol | Movantik,2,138
+78,Acyclovir,Acyclovir | Zovirax Cream | Zovirax Ointment | Sitavig | Zovirax,5,137
+1006,Paliperidone,Paliperidone | Invega | Invega Sustenna | Invega Trinza,4,137
+1150,Pramipexole,Pramipexole | Mirapex | Mirapex ER,3,135
+849,Fetzima,Fetzima | Levomilnacipran,2,133
+1108,Melatonin,Melatonin,1,131
+621,Cyproheptadine,Cyproheptadine,1,131
+35,Acetaminophen / codeine,Acetaminophen / codeine | Tylenol with Codeine | Tylenol with Codeine #3 | Tylenol with Codeine #4,4,130
+1042,Lidocaine,Lidocaine | LMX 4 | LMX 5 | Lidocaine Viscous | Lidoderm | Medi-Quik Spray | RectiCare | Solarcaine Burn Relief | Xylocaine Jelly,9,129
+675,Dexedrine,Dexedrine | Dextroamphetamine | Dextrostat | ProCentra | Zenzedi,5,128
+1149,Myrbetriq,Myrbetriq | Mirabegron,2,127
+1059,Vardenafil,Vardenafil | Levitra | Staxyn,3,126
+761,Eluxadoline,Eluxadoline | Viberzi,2,125
+677,Focalin XR,Focalin XR | Focalin | Dexmethylphenidate,3,125
+91,Phendimetrazine,Phendimetrazine | Adipost | Bontril PDM | Bontril Slow Release | Phendiet,5,124
+1230,Pantoprazole,Pantoprazole | Protonix | Protonix IV,3,123
+1020,Ivermectin,Ivermectin | Sklice | Soolantra | Stromectol,4,122
+968,Hydrocodone,Hydrocodone | Hysingla ER | Zohydro ER,3,121
+1211,Omeprazole,Omeprazole | Prilosec | Prilosec OTC,3,120
+1095,Phillips' Milk of Magnesia,Phillips' Milk of Magnesia | Magnesium hydroxide | Milk of Magnesia,3,119
+394,Rexulti,Rexulti | Brexpiprazole,2,119
+977,Hylan g-f 20,Hylan g-f 20 | Synvisc | Synvisc-One,3,118
+503,Chlordiazepoxide,Chlordiazepoxide | Librium,2,118
+755,Eletriptan,Eletriptan | Relpax,2,117
+581,Nicotine,Nicotine | Nicoderm CQ | Leader Nicotine Polacrilex | Commit | Habitrol | Nicorette | Nicotrol Inhaler | Nicotrol NS,8,117
+206,Anastrozole,Anastrozole | Arimidex,2,115
+795,Esomeprazole,Esomeprazole | Nexium | Nexium 24HR | Nexium IV,4,115
+958,Orthovisc,Orthovisc | Hyaluronan | Monovisc,3,114
+690,Diethylpropion,Diethylpropion | Tenuate | Tenuate Dospan,3,113
+22,Acetaminophen / aspirin / caffeine,Acetaminophen / aspirin / caffeine | Excedrin | Goody's Extra-Strength Headache Powders | Goody's Headache Powders | Vanquish,5,112
+269,Atorvastatin,Atorvastatin | Lipitor,2,112
+538,Citric acid / magnesium oxide / sodium picosulfate,Citric acid / magnesium oxide / sodium picosulfate | Prepopik,2,111
+429,Verapamil,Verapamil | Calan | Calan SR | Isoptin SR | Verelan | Verelan PM,6,109
+1312,Transderm-Scop,Transderm-Scop | Scopolamine,2,108
+1302,Xarelto,Xarelto | Rivaroxaban,2,108
+116,Albuterol,Albuterol | Proventil | Vospire ER | ProAir HFA | ProAir RespiClick | Proventil HFA | Ventolin | Ventolin HFA,8,108
+203,Clomipramine,Clomipramine | Anafranil,2,107
+250,Mometasone,Mometasone | Asmanex Twisthaler | Elocon | Nasonex,4,107
+550,Clindamycin / tretinoin,Clindamycin / tretinoin | Veltin | Ziana,3,106
+1326,Solifenacin,Solifenacin | VESIcare,2,105
+1331,Ustekinumab,Ustekinumab | Stelara,2,104
+96,Ibuprofen,Ibuprofen | Advil | Motrin | Advil Liqui-Gels | Motrin IB | Children's Motrin | Advil Migraine | IBU | Motrin Infant Drops,9,104
+412,Symbicort,Symbicort | Budesonide / formoterol,2,104
+618,Tranexamic acid,Tranexamic acid | Cyklokapron | Lysteda,3,103
+1148,Prazosin,Prazosin | Minipress,2,103
+591,Copaxone,Copaxone | Glatopa | Glatiramer,3,103
+725,Doxylamine,Doxylamine | Unisom SleepTabs | Sleep Aid,3,103
+1210,Xolair,Xolair | Omalizumab,2,103
+154,Brimonidine,Brimonidine | Alphagan P | Mirvaso,3,101
+963,Hydrochlorothiazide,Hydrochlorothiazide | Microzide,2,101
+341,Benicar,Benicar | Olmesartan,2,100
+510,Chlorpheniramine / hydrocodone,Chlorpheniramine / hydrocodone | TussiCaps | Tussionex Pennkinetic,3,100
+748,Efinaconazole,Efinaconazole | Jublia,2,99
+273,Atripla,Atripla | Efavirenz / emtricitabine / tenofovir,2,95
+1385,Zolmitriptan,Zolmitriptan | Zomig | Zomig-ZMT,3,95
+1126,Metaxalone,Metaxalone | Skelaxin,2,95
+307,Phenazopyridine,Phenazopyridine | Uricalm | Azo-Standard | Azo Urinary Pain Relief | Pyridium | Uristat,6,94
+464,Carvedilol,Carvedilol | Coreg | Coreg CR,3,94
+56,Acetazolamide,Acetazolamide | Diamox | Diamox Sequels,3,93
+1172,Treximet,Treximet | Naproxen / sumatriptan,2,91
+657,Deplin,Deplin | L-methylfolate,2,91
+105,Afrin,Afrin | Oxymetazoline | Rhofade | Afrin Original | Afrin NoDrip Sinus | Afrin Sinus | Zicam Extreme Congestion Relief | Mucinex Sinus-Max Full Force | Nostrilla | Todays Health Nasal  Relief Extra Moisturizing | Vicks Sinex 12-Hour Decongestant Nasal Spray,11,90
+1280,Ranitidine,Ranitidine | Zantac | Zantac 150,3,90
+140,Allegra,Allegra | Fexofenadine | Allegra Allergy | Aller-Ease | Allegra ODT,5,90
+93,Fluticasone / salmeterol,Fluticasone / salmeterol | Advair Diskus | Advair HFA | AirDuo Respiclick,4,89
+838,Letrozole,Letrozole | Femara,2,89
+450,Fluorouracil,Fluorouracil | Carac | Tolak | Efudex | Fluoroplex,5,89
+1281,Silodosin,Silodosin | Rapaflo,2,89
+605,Crestor,Crestor | Rosuvastatin,2,88
+857,Flecainide,Flecainide | Tambocor,2,87
+1067,Xiidra,Xiidra | Lifitegrast,2,86
+555,Clobetasol,Clobetasol | Clobex | Olux-E | Embeline | Olux | Temovate,6,85
+458,Diltiazem,Diltiazem | Cardizem CD | Cardizem | Cardizem LA | Cartia XT | Dilt-XR | Taztia XT | Tiazac,8,85
+1044,Vimpat,Vimpat | Lacosamide,2,85
+378,Pylera,Pylera | Bismuth subcitrate potassium / metronidazole / tetracycline,2,84
+582,Compazine,Compazine | Prochlorperazine | Compro,3,84
+1320,Simvastatin,Simvastatin | Zocor,2,83
+703,Diovan,Diovan | Valsartan,2,83
+687,Diclegis,Diclegis | Doxylamine / pyridoxine,2,81
+461,Cariprazine,Cariprazine | Vraylar,2,80
+852,Finasteride,Finasteride | Propecia | Proscar,3,79
+951,Homatropine / hydrocodone,Homatropine / hydrocodone | Hycodan | Tussigon | Hydromet,4,79
+252,Fiorinal,Fiorinal | Aspirin / butalbital / caffeine | Butalbital Compound,3,79
+157,Edex,Edex | Muse | Alprostadil | Caverject Impulse | Caverject,5,78
+568,Stribild,Stribild | Cobicistat / elvitegravir / emtricitabine / tenofovir,2,77
+934,Minoxidil,Minoxidil | Rogaine | Rogaine Women's | Rogaine Men's Extra Strength | Hair Regrowth Treatment for Women,5,76
+1175,Natalizumab,Natalizumab | Tysabri,2,76
+1327,Zaleplon,Zaleplon | Sonata,2,76
+1301,Rituximab,Rituximab | Rituxan,2,75
+1368,Ulipristal,Ulipristal | ella,2,75
+1324,Xyrem,Xyrem | Sodium oxybate,2,74
+53,Acetaminophen / propoxyphene,Acetaminophen / propoxyphene | Darvocet A500 | Balacet | Darvocet-N 50,4,73
+653,Prolia,Prolia | Denosumab | Xgeva,3,73
+626,Dabigatran,Dabigatran | Pradaxa,2,72
+302,Azelaic acid,Azelaic acid | Azelex | Finacea,3,72
+475,Cefuroxime,Cefuroxime | Ceftin,2,71
+853,Fingolimod,Fingolimod | Gilenya,2,70
+2,Triumeq,Triumeq | Abacavir / dolutegravir / lamivudine,2,70
+521,Cholestyramine,Cholestyramine | Prevalite | Questran Light | Cholestyramine Light | Questran,5,68
+476,Ceftriaxone,Ceftriaxone | Rocephin,2,67
+924,Golimumab,Golimumab | Simponi | Simponi Aria,3,67
+1329,Spiriva,Spiriva | Spiriva Respimat | Tiotropium,3,67
+940,Tacrolimus,Tacrolimus | Hecoria | Prograf | Protopic,4,67
+1386,Zonisamide,Zonisamide | Zonegran,2,67
+303,Dymista,Dymista | Azelastine / fluticasone,2,67
+1050,Lansoprazole,Lansoprazole | Prevacid OTC | Prevacid SoluTab | Prevacid,4,67
+645,Dexamethasone,Dexamethasone | Decadron | Dexamethasone Intensol | Ozurdex | Maxidex | Dexasone | Dexpak Taperpak,7,66
+325,Insulin glargine,Insulin glargine | Lantus Solostar | Toujeo Solostar | Basaglar | Lantus | Toujeo,6,66
+1024,Januvia,Januvia | Sitagliptin,2,66
+651,Meperidine,Meperidine | Demerol | Meperitab,3,66
+300,Azathioprine,Azathioprine | Azasan | Imuran,3,65
+635,Farxiga,Farxiga | Dapagliflozin,2,65
+411,Budesonide,Budesonide | Entocort EC | Uceris | Pulmicort Flexhaler | Pulmicort Turbuhaler | Rhinocort Aqua | Pulmicort Respules | Rhinocort,8,65
+969,Hydrocodone / ibuprofen,Hydrocodone / ibuprofen | Reprexain | Ibudone | Vicoprofen,4,65
+697,Phenytoin,Phenytoin | Dilantin | Phenytek,3,64
+295,Interferon beta-1a,Interferon beta-1a | Rebif | Avonex Pen | Rebif Rebidose | Avonex,5,63
+759,Pentosan polysulfate sodium,Pentosan polysulfate sodium | Elmiron,2,63
+1345,Terconazole,Terconazole | Terazol 7 | Terazol 3 | Terazol,4,63
+779,Sofosbuvir / velpatasvir,Sofosbuvir / velpatasvir | Epclusa,2,63
+1283,Reclast,Reclast | Zoledronic acid | Zometa,3,63
+43,Acetaminophen / dichloralphenazone / isometheptene mucate,Acetaminophen / dichloralphenazone / isometheptene mucate | Epidrin,2,62
+212,Antabuse,Antabuse | Disulfiram,2,62
+81,Nifedipine,Nifedipine | Procardia | Nifedical XL | Procardia XL | Adalat CC,5,62
+392,Breo Ellipta,Breo Ellipta | Fluticasone / vilanterol,2,62
+260,Azelastine,Azelastine | Astepro | Astelin | Optivar,4,62
+1278,Ramelteon,Ramelteon | Rozerem,2,61
+936,Haloperidol,Haloperidol | Haldol Decanoate | Haldol,3,61
+196,Amoxicillin / clarithromycin / lansoprazole,Amoxicillin / clarithromycin / lansoprazole | Prevpac,2,61
+978,Hyoscyamine,Hyoscyamine | Levsin | Symax Duotab | HyoMax SL | Hyosyne | HyoMax | HyoMax SR | Levsin SL,8,60
+1298,Xifaxan,Xifaxan | Rifaximin,2,60
+1208,Olopatadine,Olopatadine | Patanol | Patanase | Pataday | Pazeo,5,59
+310,Sulfasalazine,Sulfasalazine | Azulfidine | Sulfazine,3,59
+104,Afrezza,"Afrezza | Exubera | Insulin inhalation, rapid acting",3,58
+887,Furosemide,Furosemide | Lasix,2,58
+312,Niacin,Niacin | Slo-Niacin | B3-500-Gr | Niaspan,4,58
+820,Senna,Senna | Senokot | Senna Lax | Ex-Lax Maximum Relief Formula | Ex-Lax Regular Strength Pills | Fletchers Castoria | Senexon,7,58
+1122,Meridia,Meridia,1,57
+536,"Multivitamin, prenatal","Multivitamin, prenatal | CitraNatal 90 DHA | Vitafol-OB+DHA | CitraNatal Assure | Concept DHA | Duet DHA | Natelle One | Neevo DHA | OB Complete Gold | PR Natal 400 | PreNexa | Prenatabs FA | Prenatal Plus | Provida DHA | Tandem DHA | Vitafol Ultra",16,57
+812,Etodolac,Etodolac | Lodine,2,57
+557,Clomiphene,Clomiphene | Clomid,2,57
+879,Forteo,Forteo | Teriparatide,2,57
+99,Amphetamine,Amphetamine | Dyanavel XR | Adzenys XR-ODT | Evekeo,4,56
+574,Colchicine,Colchicine | Colcrys,2,56
+617,Cyclosporine,Cyclosporine | Neoral | Gengraf | Restasis,4,56
+569,Genvoya,Genvoya | Cobicistat / elvitegravir / emtricitabine / tenofovir alafenamide,2,55
+480,Conjugated estrogens,Conjugated estrogens | Premarin Vaginal | Enjuvia | Cenestin | Premarin,5,55
+1330,St. john's wort,St. john's wort,1,55
+1231,Parnate,Parnate | Tranylcypromine,2,55
+749,Vaniqa,Vaniqa | Eflornithine,2,54
+672,Drixoral Cold and Allergy,Drixoral Cold and Allergy | Dexbrompheniramine / pseudoephedrine,2,54
+493,Cheratussin AC,Cheratussin AC | Codeine / guaifenesin | Iophen-C NR | Virtussin A / C,4,54
+765,Empagliflozin,Empagliflozin | Jardiance,2,54
+805,Ethinyl estradiol / ethynodiol,Ethinyl estradiol / ethynodiol | Zovia | Zovia 1 / 35 | Zovia 1 / 50,4,54
+161,Ramipril,Ramipril | Altace,2,54
+1232,Votrient,Votrient | Pazopanib,2,54
+220,Eliquis,Eliquis | Apixaban,2,53
+1161,Primidone,Primidone | Mysoline,2,53
+190,Azor,Azor | Amlodipine / olmesartan,2,53
+576,Welchol,Welchol | Colesevelam,2,52
+1106,Megestrol,Megestrol | Megace | Megace ES,3,52
+200,Dalfampridine,Dalfampridine | Ampyra,2,52
+1162,Nabumetone,Nabumetone | Relafen,2,52
+544,Ocular lubricant,Ocular lubricant | Systane | Lacrisert | Systane Ultra | GenTeal | Hypotears | Systane Balance | Tears Again | TheraTears | Refresh Liquigel | Refresh PM | Clear Eyes Contact Lens Multi-Action Relief | FreshKote | Oasis Tears,14,52
+1351,Tinidazole,Tinidazole | Tindamax,2,51
+869,Symbyax,Symbyax | Fluoxetine / olanzapine,2,51
+112,Loratadine,Loratadine | Claritin | Alavert | Children's Claritin Allergy,4,51
+63,Rabeprazole,Rabeprazole | Aciphex,2,50
+583,Emtricitabine / rilpivirine / tenofovir,Emtricitabine / rilpivirine / tenofovir | Complera,2,50
+482,Multivitamin,Multivitamin | Cerefolin NAC | MVI Adult,3,49
+866,Tri-Luma,Tri-Luma | Fluocinolone / hydroquinone / tretinoin,2,49
+1087,Lysine,Lysine,1,49
+421,Stadol,Stadol | Butorphanol,2,49
+145,Allopurinol,Allopurinol | Aloprim | Zyloprim,3,48
+287,Avapro,Avapro | Irbesartan,2,48
+818,Repatha,Repatha | Evolocumab,2,48
+447,Capsaicin,Capsaicin | Capsin | Capzasin | Capzasin-HP | Capzasin-P | Qutenza | Trixaicin HP | Zostrix | Zostrix Diabetic Foot Pain,9,48
+1197,Tamoxifen,Tamoxifen | Nolvadex,2,47
+1317,Silver sulfadiazine,Silver sulfadiazine | Silvadene,2,47
+976,Hydroxyprogesterone,Hydroxyprogesterone | Makena,2,47
+327,Beclomethasone,Beclomethasone | QNASL | Beconase AQ | Qvar,4,47
+504,Chlordiazepoxide / clidinium,Chlordiazepoxide / clidinium | Librax,2,47
+689,Dienogest / estradiol,Dienogest / estradiol | Natazia,2,46
+359,Taclonex,Taclonex | Betamethasone / calcipotriene | Enstilar | Taclonex Scalp,4,46
+132,Alfuzosin,Alfuzosin | Uroxatral,2,46
+669,Tolterodine,Tolterodine | Detrol | Detrol LA,3,46
+113,Claritin-D,Claritin-D | Loratadine / pseudoephedrine | Claritin-D 24 Hour | Alavert D-12 Hour Allergy and Sinus | Loratadine-D 24 Hour | Claritin-D 12 Hour,6,45
+451,Sucralfate,Sucralfate | Carafate,2,45
+559,Plavix,Plavix | Clopidogrel,2,45
+571,Codeine / promethazine,Codeine / promethazine,1,44
+55,Acetaminophen / tramadol,Acetaminophen / tramadol | Ultracet,2,44
+495,Pseudoephedrine,Pseudoephedrine | Sudafed Congestion | Nexafed Nasal Decongestant | Sudafed 24-Hour | Children's Dimetapp Decongestant Infant | Drixoral Decongestant Non-Drowsy | Sudafed 12-Hour,7,44
+599,Cosentyx,Cosentyx | Secukinumab,2,44
+1279,Ranexa,Ranexa | Ranolazine,2,43
+218,Hydrocortisone,Hydrocortisone | Proctosol-HC | Anusol-HC Suppositories | Anucort-HC | Cortef | Cortenema | Cortizone-10 | Hydrocortone | Locoid Lipocream | Westcort,10,43
+762,Embeda,Embeda | Morphine / naltrexone,2,42
+824,Ezetimibe,Ezetimibe | Zetia,2,42
+518,Chlorzoxazone,Chlorzoxazone | Lorzone | Parafon Forte DSC,3,42
+699,Dimenhydrinate,Dimenhydrinate | Dramamine | Travel-Eze,3,42
+236,Donepezil,Donepezil | Aricept | Aricept ODT,3,42
+290,Emollients,Emollients | EpiCeram | Aveeno | Bag Balm | Blistex Lip Balm | Cetaphil Lotion | Corn Huskers Lotion | Eletone | Biafine,9,42
+1268,Propafenone,Propafenone | Rythmol SR | Rythmol,3,42
+455,Sinemet,Sinemet | Carbidopa / levodopa | Rytary | Sinemet CR,4,42
+1254,Plecanatide,Plecanatide | Trulance,2,42
+479,Mycophenolate mofetil,Mycophenolate mofetil | CellCept,2,42
+735,Hydrochlorothiazide / triamterene,Hydrochlorothiazide / triamterene | Dyazide | Maxzide,3,42
+246,Arthrotec,Arthrotec | Diclofenac / misoprostol,2,42
+1325,Sovaldi,Sovaldi | Sofosbuvir,2,41
+1223,Oxazepam,Oxazepam | Serax,2,41
+1076,Pitavastatin,Pitavastatin | Livalo,2,41
+276,Atropine / diphenoxylate,Atropine / diphenoxylate | Lomotil | Lonox,3,41
+214,Imodium,Imodium | Loperamide | Imodium A-D | Anti-Diarrheal | Imotil,5,41
+232,Leflunomide,Leflunomide | Arava,2,41
+288,Sulfacetamide sodium / sulfur,Sulfacetamide sodium / sulfur | Clarifoam EF | Rosula | Avar | Avar LS Cleanser | Plexion Cleanser | Prascion RA | Rosac | Sumadan,9,41
+590,Lactulose,Lactulose | Enulose | Generlac | Constulose,4,41
+716,Tikosyn,Tikosyn | Dofetilide,2,40
+1002,Tresiba,Tresiba | Insulin degludec,2,40
+192,Exforge,Exforge | Amlodipine / valsartan,2,40
+1173,Nardil,Nardil | Phenelzine,2,40
+516,Thorazine,Thorazine | Chlorpromazine,2,40
+1023,Janumet,Janumet | Metformin / sitagliptin,2,40
+242,Exemestane,Exemestane | Aromasin,2,39
+964,Hydrochlorothiazide / lisinopril,Hydrochlorothiazide / lisinopril | Zestoretic | Prinzide,3,39
+884,Frovatriptan,Frovatriptan | Frova,2,39
+629,Daliresp,Daliresp | Roflumilast,2,39
+20,Acetaminophen,Acetaminophen | Tylenol | Tylenol 8 Hour | Vitapap | Tylenol Arthritis Pain | Feverall,6,39
+829,Famciclovir,Famciclovir | Famvir,2,38
+1105,Mefenamic acid,Mefenamic acid | Ponstel,2,38
+858,Sodium biphosphate / sodium phosphate,Sodium biphosphate / sodium phosphate | Fleet Enema | Fleet Phospho Soda | OsmoPrep,4,38
+172,Glimepiride,Glimepiride | Amaryl,2,38
+284,Avanafil,Avanafil | Stendra,2,38
+914,Glipizide,Glipizide | Glucotrol | GlipiZIDE XL,3,37
+726,Marinol,Marinol | Dronabinol,2,37
+1355,Tofacitinib,Tofacitinib | Xeljanz XR | Xeljanz,3,37
+848,Toviaz,Toviaz | Fesoterodine,2,37
+1185,Rotigotine,Rotigotine | Neupro,2,37
+732,Dulera,Dulera | Formoterol / mometasone,2,36
+1142,Midazolam,Midazolam | Versed,2,36
+180,Amiodarone,Amiodarone | Cordarone | Pacerone,3,36
+601,Warfarin,Warfarin | Coumadin | Jantoven,3,36
+965,Hydrochlorothiazide / losartan,Hydrochlorothiazide / losartan | Hyzaar,2,36
+570,Codeine,Codeine,1,36
+834,Febuxostat,Febuxostat | Uloric,2,36
+652,Penciclovir,Penciclovir | Denavir,2,36
+622,Cytomel,Cytomel | Liothyronine,2,35
+424,Cabergoline,Cabergoline | Dostinex,2,34
+989,Imipramine,Imipramine | Tofranil,2,34
+756,Elidel,Elidel | Pimecrolimus,2,33
+1136,Methylnaltrexone,Methylnaltrexone | Relistor,2,33
+213,Fenofibrate,Fenofibrate | Antara | Lipofen | TriCor,4,33
+141,Fexofenadine / pseudoephedrine,Fexofenadine / pseudoephedrine | Allegra-D 24 Hour | Allegra-D 12 Hour,3,33
+606,Progesterone,Progesterone | Crinone | Prometrium,3,33
+1181,Nefazodone,Nefazodone | Serzone,2,33
+822,Ketoconazole,Ketoconazole | Xolegel | Nizoral A-D | Nizoral Topical | Extina | Nizoral Shampoo | Nizoral,7,33
+752,Emsam,Emsam | Selegiline | Eldepryl | Zelapar,4,33
+1200,Orphenadrine,Orphenadrine | Norflex,2,33
+925,Zoladex,Zoladex | Goserelin,2,32
+791,Erlotinib,Erlotinib | Tarceva,2,32
+1309,Sanctura,Sanctura | Sanctura XR | Trospium,3,32
+360,Sotalol,Sotalol | Betapace | Betapace AF | Sotalol Hydrochloride AF,4,32
+988,Isosorbide mononitrate,Isosorbide mononitrate | Imdur,2,32
+663,Desonide,Desonide | DesOwen | Desonate | Verdeso,4,32
+1263,Proctofoam,Proctofoam | Pramoxine | Prax | Sarna Sensitive,4,32
+911,Imatinib,Imatinib | Gleevec,2,31
+533,Ciprofloxacin / dexamethasone,Ciprofloxacin / dexamethasone | Ciprodex,2,31
+867,Fluocinonide,Fluocinonide | Lidex,2,31
+76,Pioglitazone,Pioglitazone | Actos,2,31
+700,Tecfidera,Tecfidera | Dimethyl fumarate,2,31
+982,Terazosin,Terazosin | Hytrin,2,31
+187,Lotrel,Lotrel | Amlodipine / benazepril,2,31
+666,Desoxyn,Desoxyn | Methamphetamine,2,31
+624,Migranal,Migranal | D.H.E. 45 | Dihydroergotamine,3,30
+176,Amerge,Amerge | Naratriptan,2,30
+1140,Telmisartan,Telmisartan | Micardis,2,30
+1021,Ixekizumab,Ixekizumab | Taltz,2,30
+106,Vicks Sinex Nasal Spray (old formulation),Vicks Sinex Nasal Spray (old formulation) | Phenylephrine | Afrin 4 Hour Extra Moisturizing | Neo-Synephrine Nasal | Sudafed PE Congestion | Prefrin,6,29
+1069,Tradjenta,Tradjenta | Linagliptin,2,29
+1266,Pravastatin,Pravastatin | Pravachol,2,29
+831,Iloperidone,Iloperidone | Fanapt,2,29
+128,Alendronate,Alendronate | Fosamax,2,29
+345,Benzoyl peroxide / erythromycin,Benzoyl peroxide / erythromycin | Benzamycin,2,29
+146,Almotriptan,Almotriptan | Axert,2,28
+607,Crisaborole,Crisaborole | Eucrisa,2,28
+1218,Prednisolone,Prednisolone | Orapred,2,28
+385,Ibandronate,Ibandronate | Boniva,2,28
+459,Doxazosin,Doxazosin | Cardura XL | Cardura,3,28
+655,Valproic acid,Valproic acid | Depakene | Stavzor,3,28
+280,Aubagio,Aubagio | Teriflunomide,2,28
+1196,Nivolumab,Nivolumab | Opdivo,2,27
+751,Elbasvir / grazoprevir,Elbasvir / grazoprevir | Zepatier,2,27
+563,Clozapine,Clozapine | Clozaril,2,27
+313,Benzoyl peroxide,Benzoyl peroxide | PanOxyl | BP Wash | BenzEFoam Ultra | Desquam-X Wash | Oxy-10 | PanOxyl 10% Acne Foaming Wash | BenzEFoam,8,27
+1212,Zegerid,Zegerid | Zegerid OTC | Omeprazole / sodium bicarbonate,3,27
+739,Erythromycin,Erythromycin | Erythrocin | Ery-Tab | E.E.S.-400 | Ery Pads,5,27
+595,Nadolol,Nadolol | Corgard,2,27
+44,Acetaminophen / diphenhydramine,Acetaminophen / diphenhydramine | Headache Relief PM | Excedrin PM | Midol PM | Tylenol PM,5,27
+251,Aspirin,Aspirin | Bayer Aspirin | Bayer Children's Aspirin,3,26
+1166,Nubain,Nubain | Nalbuphine,2,26
+294,Avodart,Avodart | Dutasteride,2,26
+342,Benicar HCT,Benicar HCT | Hydrochlorothiazide / olmesartan,2,26
+117,Albuterol / ipratropium,Albuterol / ipratropium | Combivent | Combivent Respimat | DuoNeb,4,26
+1184,Pegfilgrastim,Pegfilgrastim | Neulasta,2,26
+134,Alirocumab,Alirocumab | Praluent,2,26
+560,Clorazepate,Clorazepate | Tranxene | Tranxene SD,3,26
+796,Esomeprazole / naproxen,Esomeprazole / naproxen | Vimovo,2,25
+62,Lactobacillus acidophilus,Lactobacillus acidophilus | Acidophilus,2,25
+1111,Namenda,Namenda | Memantine | Namenda XR,3,25
+5,Abatacept,Abatacept | Orencia,2,25
+277,Donnatal,Donnatal | Atropine / hyoscyamine / phenobarbital / scopolamine | Phenohytro,3,25
+247,Aspirin / butalbital / caffeine / codeine,Aspirin / butalbital / caffeine / codeine | Ascomp with Codeine | Fiorinal with Codeine,3,25
+497,Chlorpheniramine,Chlorpheniramine | Chlor-Trimeton | Wal-finate,3,25
+1364,Trolamine salicylate,Trolamine salicylate,1,25
+358,Betamethasone,Betamethasone | Luxiq | Diprolene AF | Diprosone | Celestone,5,25
+97,Advil Cold and Sinus,Advil Cold and Sinus | Ibuprofen / pseudoephedrine | Advil Cold and Sinus Liqui-Gels,3,25
+1124,Mestinon,Mestinon | Pyridostigmine | Mestinon Timespan,3,25
+727,Dronedarone,Dronedarone | Multaq,2,24
+135,Aliskiren,Aliskiren | Tekturna,2,24
+1081,Omega-3 polyunsaturated fatty acids,Omega-3 polyunsaturated fatty acids | Lovaza | Omacor | TheraTears Nutrition,4,24
+382,Bisoprolol / hydrochlorothiazide,Bisoprolol / hydrochlorothiazide | Ziac,2,24
+171,Amantadine,Amantadine | Symmetrel,2,24
+1375,Vancomycin,Vancomycin | Vancocin | Vancocin HCl,3,24
+1072,Zyvox,Zyvox | Linezolid,2,24
+604,Creon,Creon | Pancrelipase | Zenpep | Pancreaze,4,24
+889,Horizant,Horizant | Gabapentin enacarbil,2,24
+763,Emetrol,Emetrol | Phosphorated carbohydrate solution,2,24
+949,Methenamine,Methenamine | Mandelamine | Hiprex,3,24
+897,Gardasil,Gardasil | Human papillomavirus vaccine,2,23
+444,Capecitabine,Capecitabine | Xeloda,2,23
+74,Risedronate,Risedronate | Actonel | Atelvia,3,23
+527,Ciclopirox,Ciclopirox | Ciclodan | Loprox | Pedipirox-4 | Penlac | Penlac Nail Lacquer,6,23
+320,Mupirocin,Mupirocin | Bactroban,2,23
+271,Malarone,Malarone | Atovaquone / proguanil,2,23
+1018,Itraconazole,Itraconazole | Sporanox,2,23
+1195,Nitroglycerin,Nitroglycerin | Nitro-Bid | Nitrolingual Pumpspray | Nitro-Dur | Nitrostat | Rectiv,6,23
+395,Brilinta,Brilinta | Ticagrelor,2,23
+1191,Nystatin,Nystatin | Nilstat | Nystop | Nyamyc | Pedi-Dri,5,23
+586,Podofilox,Podofilox | Condylox,2,22
+938,Halobetasol,Halobetasol | Ultravate,2,22
+1030,Kerydin,Kerydin | Tavaborole,2,22
+485,Cimzia,Cimzia | Certolizumab,2,22
+426,Caffeine / ergotamine,Caffeine / ergotamine | Cafergot | Migergot,3,22
+733,Dupilumab,Dupilumab | Dupixent,2,22
+664,Desipramine,Desipramine | Norpramin,2,22
+26,Acetaminophen / butalbital / caffeine / codeine,Acetaminophen / butalbital / caffeine / codeine | Fioricet with Codeine,2,22
+1341,Tegaserod,Tegaserod | Zelnorm,2,22
+1190,Nilotinib,Nilotinib | Tasigna,2,22
+168,Alvesco,Alvesco | Ciclesonide | Omnaris,3,22
+1379,Xylometazoline,Xylometazoline,1,21
+1347,Tetracycline,Tetracycline,1,21
+151,Alosetron,Alosetron | Lotronex,2,21
+262,Candesartan,Candesartan | Atacand,2,21
+1003,Insulin detemir,Insulin detemir | Levemir,2,21
+640,Propoxyphene,Propoxyphene | Darvon,2,21
+1032,Ketoprofen,Ketoprofen | Orudis KT | Orudis | Oruvail,4,21
+776,Vedolizumab,Vedolizumab | Entyvio,2,21
+625,Desmopressin,Desmopressin | DDAVP | Stimate | DDAVP Rhinal Tube | DDAVP Nasal,5,21
+888,Fycompa,Fycompa | Perampanel,2,21
+1031,Ketamine,Ketamine | Ketalar,2,21
+839,Trilipix,Trilipix | Fenofibric acid,2,20
+836,Feldene,Feldene | Piroxicam,2,20
+1236,Penicillin v potassium,Penicillin v potassium | Penicillin VK,2,20
+210,Umeclidinium / vilanterol,Umeclidinium / vilanterol | Anoro Ellipta,2,20
+474,Cefprozil,Cefprozil | Cefzil,2,20
+706,Diphenhydramine / naproxen,Diphenhydramine / naproxen,1,20
+208,Angeliq,Angeliq | Drospirenone / estradiol,2,20
+118,Alcaftadine,Alcaftadine | Lastacaft,2,20
+289,Avastin,Avastin | Bevacizumab,2,20
+830,Famotidine,Famotidine | Pepcid | Pepcid AC Chewable Tablets,3,20
+630,Dalmane,Dalmane | Flurazepam,2,20
+205,Hydrocortisone / pramoxine,Hydrocortisone / pramoxine | Pramosone | Proctofoam HC | Analpram-HC,4,20
+956,Humatrope,Humatrope | Somatropin | Tev-Tropin | Norditropin | Nutropin | Omnitrope | Saizen | Serostim,8,19
+219,Octreotide,Octreotide | Insulin regular | Insulin isophane / insulin regular | Insulin glulisine | Apidra | ReliOn / Novolin 70 / 30 | Humulin R U-500 (Concentrated) | Novolin 70 / 30 | Sandostatin | Sandostatin LAR Depot,10,19
+321,Balsalazide,Balsalazide | Colazal,2,19
+1168,Talwin Nx,Talwin Nx | Naloxone / pentazocine,2,19
+941,Multivitamin with minerals,Multivitamin with minerals | Hemax,2,19
+11,Salonpas Pain Patch,Salonpas Pain Patch | Methyl salicylate | Absorbine Jr.,3,19
+960,Hydralazine,Hydralazine,1,19
+638,Enablex,Enablex | Darifenacin,2,19
+661,Dermal filler,Dermal filler | Juvederm Voluma XC,2,19
+665,Desoximetasone,Desoximetasone | Topicort | Topicort LP,3,19
+505,Chlorhexidine,Chlorhexidine | Peridex | Periogard,3,19
+986,Icosapent,Icosapent | Vascepa,2,19
+1143,Midodrine,Midodrine | Orvaten | ProAmatine,3,19
+1338,Sunitinib,Sunitinib | Sutent,2,19
+330,Benlysta,Benlysta | Belimumab,2,18
+734,Jalyn,Jalyn | Dutasteride / tamsulosin,2,18
+704,Diovan HCT,Diovan HCT | Hydrochlorothiazide / valsartan,2,18
+983,Palbociclib,Palbociclib | Ibrance,2,18
+68,Actemra,Actemra | Tocilizumab,2,18
+551,Sulindac,Sulindac | Clinoril,2,18
+821,Rivastigmine,Rivastigmine | Exelon,2,18
+613,Immune globulin subcutaneous,Immune globulin subcutaneous | Vivaglobin | Cuvitru | Hizentra,4,18
+230,Saliva substitutes,Saliva substitutes | NeutraSal | Aquoral | Biotene Mouthwash | SalivaMAX | Salivart,6,18
+401,Bromfed DM,Bromfed DM | Brompheniramine / dextromethorphan / pseudoephedrine | Q-Tapp DM,3,18
+427,NoDoz,NoDoz | Vivarin | Caffeine,3,18
+1057,Xopenex,Xopenex | Xopenex HFA | Levalbuterol,3,18
+72,Estradiol / norethindrone,Estradiol / norethindrone | Activella | CombiPatch | Mimvey,4,18
+561,Clotrimazole,Clotrimazole | Mycelex Troche,2,17
+403,Bromocriptine,Bromocriptine | Parlodel,2,17
+498,Somnote,Somnote | Chloral hydrate,2,17
+549,Climara Pro,Climara Pro | Estradiol / levonorgestrel,2,17
+1216,Opium,Opium | Paregoric | Opium Deodorized,3,17
+827,Tazarotene,Tazarotene | Fabior | Tazorac,3,17
+1121,Mercaptopurine,Mercaptopurine | Purinethol,2,17
+1255,Prevnar 13,Prevnar 13 | Pneumococcal 13-valent vaccine,2,17
+305,Azilsartan medoxomil,Azilsartan medoxomil | Edarbi,2,17
+1038,Metamucil,Metamucil | Konsyl | Psyllium,3,17
+463,Urea,Urea | Carmol 20 | Kerafoam | Nutraplus | Rea Lo 40 | X-Viate,6,16
+28,Acetaminophen / caffeine / dihydrocodeine,Acetaminophen / caffeine / dihydrocodeine | Panlor DC | Panlor SS | Trezix,4,16
+642,Sprycel,Sprycel | Dasatinib,2,16
+825,Ezetimibe / simvastatin,Ezetimibe / simvastatin | Vytorin,2,16
+730,Famotidine / ibuprofen,Famotidine / ibuprofen | Duexis,2,16
+1053,Latanoprost,Latanoprost | Xalatan,2,16
+781,Primatene Mist,Primatene Mist | EpiPen | Epinephrine,3,16
+842,Ferrous sulfate,Ferrous sulfate | Slow Fe | Feosol Original,3,16
+770,Multivitamin with iron,Multivitamin with iron | EnLyte | Ferralet 90 | Integra | Integra F | Maxaron Forte,6,16
+354,Bepreve,Bepreve | Bepotastine,2,16
+1217,Orap,Orap | Pimozide,2,16
+52,Acetaminophen / phenyltoloxamine,Acetaminophen / phenyltoloxamine | Lagesic | Myophen,3,16
+432,Calcipotriene,Calcipotriene | Dovonex,2,15
+381,Bisoprolol,Bisoprolol | Zebeta,2,15
+188,Amlodipine / hydrochlorothiazide / olmesartan,Amlodipine / hydrochlorothiazide / olmesartan | Tribenzor,2,15
+439,Cyanocobalamin,Cyanocobalamin | CaloMist | Vitamin B12,3,15
+1243,Perphenazine,Perphenazine | Trilafon,2,15
+819,Naloxone,Naloxone | Narcan Injection | Evzio,3,15
+862,Fludrocortisone,Fludrocortisone | Florinef | Florinef Acetate,3,15
+1315,Selenium sulfide,Selenium sulfide | Selsun Blue,2,15
+1085,Phenobarbital,Phenobarbital | Luminal,2,15
+589,Conjugated estrogens / medroxyprogesterone,Conjugated estrogens / medroxyprogesterone | Premphase | Prempro,3,15
+1037,Kombiglyze XR,Kombiglyze XR | Metformin / saxagliptin,2,14
+1306,S-adenosylmethionine,S-adenosylmethionine,1,14
+984,Imbruvica,Imbruvica | Ibrutinib,2,14
+798,Estazolam,Estazolam | Prosom,2,14
+903,Gemfibrozil,Gemfibrozil | Lopid,2,14
+962,Hydroxyurea,Hydroxyurea | Hydrea,2,14
+542,Desloratadine,Desloratadine | Clarinex,2,14
+108,Aggrenox,Aggrenox | Aspirin / dipyridamole,2,14
+775,Entresto,Entresto | Sacubitril / valsartan,2,14
+1214,Saxagliptin,Saxagliptin | Onglyza,2,14
+1360,Trimethoprim,Trimethoprim,1,14
+742,Econazole,Econazole | Spectazole,2,14
+565,Psoriasin,Psoriasin | Coal tar | Cutar | MG217 Medicated Tar | Scytera,5,14
+244,Artane,Artane | Trihexyphenidyl,2,14
+346,Benzocaine,Benzocaine | Lanacane | Orajel | Cepacol Dual Relief Sore Throat | Retre-Gel | Skeeter Stik | Solarcaine First Aid Medicated Spray | Topical Anesthetic Dental Gel | Trocaine,9,14
+278,Ipratropium,Ipratropium | Atrovent Nasal | Atrovent HFA | Ipratropium Inhalation Solution | Atrovent,5,14
+1233,Pegasys,Pegasys | Peginterferon alfa-2a,2,14
+69,Acthar,Acthar | Corticotropin | H.P. Acthar Gel,3,13
+682,Dextromethorphan / quinidine,Dextromethorphan / quinidine | Nuedexta,2,13
+430,Calcium carbonate,Calcium carbonate | Tums Regular Strength | Calci-Chew | Tums Smoothies,4,13
+718,Dolutegravir,Dolutegravir | Tivicay,2,13
+1045,Lactase,Lactase | Lactaid | Lactaid Ultra,3,13
+967,Hydrochlorothiazide / telmisartan,Hydrochlorothiazide / telmisartan | Micardis HCT,2,13
+162,Lovastatin,Lovastatin | Altoprev | Mevacor,3,13
+1096,Magnesium oxide,Magnesium oxide,1,13
+800,Esterified estrogens / methyltestosterone,Esterified estrogens / methyltestosterone | Estratest | Estratest H.S.,3,13
+747,Effient,Effient | Prasugrel,2,13
+1171,Naphazoline / pheniramine,Naphazoline / pheniramine | Opcon-A | Visine-A,3,13
+255,Soma Compound,Soma Compound | Aspirin / carisoprodol,2,13
+351,Didrex,Didrex | Benzphetamine | Regimex,3,13
+24,Acetaminophen / butalbital,Acetaminophen / butalbital | Bupap | Phrenilin,3,13
+1170,Privine,Privine | Naphazoline,2,13
+299,Vidaza,Vidaza | Azacitidine,2,13
+769,Truvada,Truvada | Emtricitabine / tenofovir,2,13
+788,Ergocalciferol,Ergocalciferol | Vitamin D2,2,13
+512,Zutripro,Zutripro | Chlorpheniramine / hydrocodone / pseudoephedrine,2,13
+1207,Olodaterol / tiotropium,Olodaterol / tiotropium | Stiolto Respimat,2,13
+1010,Raltegravir,Raltegravir | Isentress,2,13
+771,Enalapril,Enalapril | Vasotec,2,13
+598,Hydrocortisone / neomycin / polymyxin b,Hydrocortisone / neomycin / polymyxin b | Cortisporin Otic,2,13
+64,Soriatane,Soriatane | Acitretin,2,12
+980,Hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium biphosphate,Hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium biphosphate | Phosphasal | Uribel,3,12
+158,Loteprednol,Loteprednol | Alrex | Lotemax,3,12
+102,Everolimus,Everolimus | Afinitor,2,12
+224,Emend,Emend | Aprepitant,2,12
+372,Bimatoprost,Bimatoprost | Latisse | Lumigan,3,12
+380,Bismuth subsalicylate,Bismuth subsalicylate | Pepto-Bismol,2,12
+352,Benztropine,Benztropine | Cogentin,2,12
+336,Benazepril,Benazepril | Lotensin,2,12
+7,Abiraterone,Abiraterone | Zytiga,2,12
+48,Acetaminophen / pamabrom,Acetaminophen / pamabrom,1,12
+573,Docusate,Docusate | Colace | Dulcolax Stool Softener | Enemeez Mini,4,12
+979,Hyoscyamine / methenamine / methylene blue / phenyl salicylate,Hyoscyamine / methenamine / methylene blue / phenyl salicylate | Urised,2,12
+1052,Mefloquine,Mefloquine | Lariam,2,12
+1130,Methimazole,Methimazole | Tapazole,2,12
+525,Chorionic gonadotropin (hcg),Chorionic gonadotropin (hcg) | Pregnyl | Ovidrel,3,12
+1272,Quinine,Quinine | Qualaquin,2,12
+1034,Keytruda,Keytruda | Pembrolizumab,2,12
+609,Cromolyn,Cromolyn | Intal | Intal Inhaler | Gastrocrom,4,12
+758,Permethrin,Permethrin | Elimite,2,11
+1332,Stelazine,Stelazine | Trifluoperazine,2,11
+714,Senokot S,Senokot S | Docusate / senna | Senna Plus | Doc-Q-Lax | Doculax | Peri-Colace | Senna S,7,11
+773,Lovenox,Lovenox | Enoxaparin,2,11
+61,Acetylcysteine,Acetylcysteine | Mucomyst | Mucomyst-10,3,11
+1060,Levorphanol,Levorphanol | Levo-Dromoran,2,11
+953,Insulin lispro,Insulin lispro | Humalog | Humalog KwikPen,3,11
+1012,Isoniazid,Isoniazid,1,11
+324,Barium sulfate,Barium sulfate | Readi-Cat 2 | Readi-Cat | Smoothie Readi-Cat 2 | Volumen,5,11
+999,Insulin aspart,Insulin aspart | NovoLog FlexPen | Novolog,3,11
+1036,Potassium chloride,Potassium chloride | Klor-Con,2,11
+65,Tudorza Pressair,Tudorza Pressair | Aclidinium,2,11
+397,Brimonidine / timolol,Brimonidine / timolol | Combigan,2,11
+71,Actifed,Actifed | Pseudoephedrine / triprolidine,2,11
+490,Cevimeline,Cevimeline | Evoxac,2,11
+103,Eylea,Eylea | Aflibercept,2,11
+306,Edarbyclor,Edarbyclor | Azilsartan medoxomil / chlorthalidone,2,11
+115,Albiglutide,Albiglutide | Tanzeum,2,11
+434,Calcitriol,Calcitriol | Rocaltrol | Vectical,3,11
+885,Griseofulvin,Griseofulvin | Gris-PEG | Fulvicin U / F | Grifulvin V,4,11
+253,Norgesic,Norgesic | Norgesic Forte | Aspirin / caffeine / orphenadrine,3,11
+679,Mucinex DM,Mucinex DM | Dextromethorphan / guaifenesin | Robitussin Cough + Chest Congestion DM | Mucinex DM Maximum Strength,4,11
+877,Foradil Aerolizer,Foradil Aerolizer | Formoterol | Perforomist,3,11
+1065,Lexiscan,Lexiscan | Regadenoson,2,10
+1134,Methscopolamine,Methscopolamine | Pamine | Pamine Forte,3,10
+514,Rynatan,Rynatan | R-Tanna | Chlorpheniramine / phenylephrine | Ed A-Hist,4,10
+614,Marezine,Marezine | Cyclizine,2,10
+1344,Tenofovir,Tenofovir | Viread,2,10
+1370,Ursodiol,Ursodiol | Urso | Urso Forte,3,10
+375,Biotin,"Biotin | Hair, Skin & Nails",2,10
+864,"Influenza virus vaccine, live, trivalent","Influenza virus vaccine, live, trivalent | FluMist Quadrivalent | FluMist",3,10
+1287,Tyvaso,Tyvaso | Remodulin | Treprostinil,3,10
+261,Asthmanefrin,Asthmanefrin | Racepinephrine,2,10
+899,Gas-X,Gas-X | Mylanta Gas | Simethicone,3,10
+174,Letairis,Letairis | Ambrisentan,2,10
+1349,Visine Totality Multi-Symptom Relief,Visine Totality Multi-Symptom Relief | Tetrahydrozoline / zinc sulfate,2,10
+298,Ayr Saline Nasal,Ayr Saline Nasal | Sodium chloride,2,10
+1242,Perindopril,Perindopril,1,10
+741,Echinacea,Echinacea,1,10
+766,Glyxambi,Glyxambi | Empagliflozin / linagliptin,2,10
+526,Chromium picolinate,Chromium picolinate,1,10
+1297,Rifampin,Rifampin | Rifadin,2,9
+170,Ammonium lactate,Ammonium lactate | AmLactin | Lac-Hydrin,3,9
+501,Phenol,Phenol | Chloraseptic Sore Throat Spray,2,9
+160,Altabax,Altabax | Retapamulin,2,9
+471,Cefixime,Cefixime | Suprax,2,9
+554,Clobazam,Clobazam | Onfi,2,9
+364,Bextra,Bextra | Valdecoxib,2,9
+391,Zinc oxide,Zinc oxide | Boudreaux Butt Paste | Triple Paste,3,9
+1381,Yohimbine,Yohimbine,1,9
+1274,Theophylline,Theophylline | Quibron-T | Theo-24 | Uniphyl,4,9
+552,Fluoride,Fluoride | Clinpro 5000 | Fluoridex | Prevident 5000 Plus | Pro-Den Rx,5,9
+835,Felbatol,Felbatol | Felbamate,2,9
+880,Monurol,Monurol | Fosfomycin,2,9
+696,Digoxin,Digoxin | Lanoxicaps,2,9
+445,Fluocinolone,Fluocinolone | Capex | Retisert | Derma-Smoothe / FS (Scalp) | Iluvien | Synalar | Synalar Ointment,7,9
+1334,Succinylcholine,Succinylcholine,1,9
+990,Telaprevir,Telaprevir | Incivek,2,9
+1187,Sorafenib,Sorafenib | Nexavar,2,9
+1342,Temozolomide,Temozolomide | Temodar,2,9
+628,Daclatasvir,Daclatasvir | Daklinza,2,9
+927,Granisetron,Granisetron | Kytril | Sancuso,3,9
+523,Chondroitin / glucosamine,Chondroitin / glucosamine | Osteo Bi-Flex | Cosamin DS | Schiff Move Free,4,9
+564,CoQ10,CoQ10 | Coenzyme Q10 | Ubiquinone | Liquid Co-Q10,4,9
+1238,Talwin,Talwin | Pentazocine,2,9
+1116,Meperidine / promethazine,Meperidine / promethazine,1,9
+1220,Ospemifene,Ospemifene | Osphena,2,9
+774,EnteraGam,EnteraGam | Immune globulin oral,2,9
+228,Eslicarbazepine,Eslicarbazepine | Aptiom,2,9
+930,Guaifenesin / phenylephrine,Guaifenesin / phenylephrine,1,9
+515,Chlorpheniramine / pseudoephedrine,Chlorpheniramine / pseudoephedrine | Deconamine,2,9
+623,Misoprostol,Misoprostol | Cytotec,2,8
+29,Prodrin,Prodrin | Acetaminophen / caffeine / isometheptene mucate,2,8
+183,Amitriptyline / chlordiazepoxide,Amitriptyline / chlordiazepoxide | Limbitrol | Limbitrol DS,3,8
+893,Galantamine,Galantamine | Razadyne ER,2,8
+641,Viekira Pak,Viekira Pak | Dasabuvir / ombitasvir / paritaprevir / ritonavir,2,8
+393,Terbutaline,Terbutaline | Brethine,2,8
+1374,Valturna,Valturna,1,8
+530,Cinacalcet,Cinacalcet | Sensipar,2,8
+1288,Renvela,Renvela | Sevelamer | Renagel,3,8
+1033,Ketotifen,Ketotifen | Zaditor,2,8
+1083,Lucentis,Lucentis | Ranibizumab,2,8
+1025,Jentadueto,Jentadueto | Linagliptin / metformin,2,8
+594,Flurandrenolide,Flurandrenolide | Cordran Tape,2,8
+368,Casodex,Casodex | Bicalutamide,2,8
+529,Cimetidine,Cimetidine | Tagamet,2,8
+489,Erbitux,Erbitux | Cetuximab,2,8
+326,Duavee,Duavee | Bazedoxifene / conjugated estrogens,2,8
+1188,Simcor,Simcor | Niacin / simvastatin,2,8
+790,Halaven,Halaven | Eribulin,2,8
+1125,Mestranol / norethindrone,Mestranol / norethindrone | Necon 1 / 50,2,8
+373,Bioflavonoids,Bioflavonoids | Limbrel,2,8
+408,Bronkaid,Bronkaid | Ephedrine / guaifenesin | Primatene,3,8
+764,Emla,Emla | Lidocaine / prilocaine | Oraqix,3,8
+616,Cytoxan,Cytoxan | Cyclophosphamide,2,8
+1159,Nystatin / triamcinolone,Nystatin / triamcinolone | Mycolog II,2,8
+816,Evening Primrose Oil,Evening Primrose Oil,1,8
+870,Fluphenazine,Fluphenazine | Prolixin,2,8
+34,Acetaminophen / chlorpheniramine / phenylephrine,Acetaminophen / chlorpheniramine / phenylephrine | Alka-Seltzer Plus Cold,2,8
+517,Chlorthalidone,Chlorthalidone,1,8
+837,Felodipine,Felodipine | Plendil,2,7
+1228,Taxol,Taxol | Paclitaxel,2,7
+861,Florastor,Florastor | Saccharomyces boulardii lyo,2,7
+715,Docetaxel,Docetaxel | Taxotere,2,7
+784,Epoetin alfa,Epoetin alfa | Epogen | Procrit,3,7
+810,Ethosuximide,Ethosuximide | Zarontin,2,7
+487,Nabilone,Nabilone | Cesamet,2,7
+1129,Methergine,Methergine | Methylergonovine,2,7
+1366,Tryptophan,Tryptophan,1,7
+745,Sustiva,Sustiva | Efavirenz,2,7
+1311,Saw palmetto,Saw palmetto,1,7
+859,Glycerin,Glycerin | Fleet Glycerin Suppositories Adult,2,7
+1082,Loxapine,Loxapine,1,7
+695,Difluprednate,Difluprednate | Durezol,2,7
+619,Cylert,Cylert | Pemoline,2,7
+681,Dextromethorphan / promethazine,Dextromethorphan / promethazine | Promethazine DM,2,7
+311,Belladonna / opium,Belladonna / opium | B & O Supprettes,2,7
+454,Carbidopa / entacapone / levodopa,Carbidopa / entacapone / levodopa | Stalevo | Stalevo 150 | Stalevo 200,4,7
+643,Daypro,Daypro | Oxaprozin,2,7
+204,Kineret,Kineret | Anakinra,2,7
+592,Ribavirin,Ribavirin | Copegus | Moderiba | Rebetol | Ribasphere,5,7
+54,Ornex,Ornex | Sine-Off Maximum Strength | Acetaminophen / pseudoephedrine | Alka-Seltzer Cold and Sinus,4,7
+211,Flurbiprofen,Flurbiprofen | Ansaid,2,7
+1055,Lenalidomide,Lenalidomide | Revlimid,2,7
+920,Glyburide,Glyburide,1,7
+901,Gefitinib,Gefitinib | Iressa,2,7
+1265,Repaglinide,Repaglinide | Prandin,2,7
+304,Rasagiline,Rasagiline | Azilect,2,7
+873,"Influenza virus vaccine, inactivated","Influenza virus vaccine, inactivated | Fluzone",2,6
+507,Coricidin HBP Cough & Cold,Coricidin HBP Cough & Cold | Chlorpheniramine / dextromethorphan,2,6
+1318,Silver,Silver,1,6
+315,Bacitracin / neomycin / polymyxin b,Bacitracin / neomycin / polymyxin b | Neosporin | Triple Antibiotic,3,6
+833,Faslodex,Faslodex | Fulvestrant,2,6
+691,Dificid,Dificid | Fidaxomicin,2,6
+720,Doral,Doral | Quazepam,2,6
+694,Diflunisal,Diflunisal | Dolobid,2,6
+895,Gamunex,Gamunex | Immune globulin intravenous | Octagam | Privigen,4,6
+27,Excedrin Tension Headache,Excedrin Tension Headache | Acetaminophen / caffeine | Excedrin Quick Tab,3,6
+446,Dextromethorphan / guaifenesin / pseudoephedrine,Dextromethorphan / guaifenesin / pseudoephedrine | Maxifed DM | Capmist DM,3,6
+1316,Uptravi,Uptravi | Selexipag,2,6
+1314,Secobarbital,Secobarbital | Seconal | Seconal Sodium,3,6
+1022,Ruxolitinib,Ruxolitinib | Jakafi,2,6
+1350,Trimethobenzamide,Trimethobenzamide | Tigan,2,6
+508,Chlorpheniramine / dextromethorphan / phenylephrine,Chlorpheniramine / dextromethorphan / phenylephrine | Sildec-PE DM,2,6
+600,Dorzolamide / timolol,Dorzolamide / timolol | Cosopt | Cosopt PF,3,6
+286,Avandia,Avandia | Rosiglitazone,2,6
+670,Dexamethasone / neomycin / polymyxin b,Dexamethasone / neomycin / polymyxin b | Maxitrol | Neo-Poly-Dex,3,6
+32,Coricidin HBP Cold & Flu,Coricidin HBP Cold & Flu | Acetaminophen / chlorpheniramine,2,6
+633,Danazol,Danazol | Danocrine,2,6
+404,Brompheniramine,Brompheniramine,1,6
+191,Amlodipine / telmisartan,Amlodipine / telmisartan | Twynsta,2,6
+671,Dexamethasone / tobramycin,Dexamethasone / tobramycin | TobraDex,2,6
+1084,Maprotiline,Maprotiline | Ludiomil,2,6
+1120,Meprobamate,Meprobamate | Miltown,2,6
+900,Zymar,Zymar | Gatifloxacin,2,6
+89,Adenosine,Adenosine,1,6
+1259,Polymyxin b / trimethoprim,Polymyxin b / trimethoprim | Polytrim,2,6
+296,Nizatidine,Nizatidine | Axid | Axid AR,3,6
+283,Hydrochlorothiazide / irbesartan,Hydrochlorothiazide / irbesartan | Avalide,2,6
+1054,Lecithin,Lecithin,1,6
+828,Gemifloxacin,Gemifloxacin | Factive,2,6
+738,Triamterene,Triamterene | Dyrenium,2,6
+66,Salicylic acid,Salicylic acid | Acnex | Duofilm | Duoplant | Wart Remover,5,6
+1178,Natroba,Natroba | Spinosad,2,6
+863,Ofloxacin,Ofloxacin | Floxin,2,6
+685,Nupercainal,Nupercainal | Dibucaine,2,6
+441,Camphor / menthol,Camphor / menthol | Tiger Balm | Fast Freeze,3,5
+235,Arginine,Arginine,1,5
+361,Betaseron,Betaseron | Interferon beta-1b,2,5
+23,Acetaminophen / aspirin / caffeine / salicylamide,Acetaminophen / aspirin / caffeine / salicylamide | Levacet,2,5
+38,Acetaminophen / dextromethorphan / doxylamine / pseudoephedrine,Acetaminophen / dextromethorphan / doxylamine / pseudoephedrine | Vicks Nyquil D Cold and Flu Nighttime Relief,2,5
+73,ActoPlus Met,ActoPlus Met | Metformin / pioglitazone,2,5
+143,Allerx Dose Pack DF,Allerx Dose Pack DF,1,5
+166,Aluminum hydroxide / magnesium trisilicate,Aluminum hydroxide / magnesium trisilicate,1,5
+519,Vitamin D3,Vitamin D3 | Cholecalciferol | D3,3,5
+1101,Maxair Autohaler,Maxair Autohaler | Maxair | Pirbuterol,3,5
+1008,Niferex,Niferex | Poly Iron | ProFe | Iron polysaccharide,4,5
+710,Norpace CR,Norpace CR | Norpace | Disopyramide,3,5
+723,Dorzolamide,Dorzolamide | Trusopt,2,5
+760,Eltrombopag,Eltrombopag | Promacta,2,5
+807,Ethinyl estradiol / folic acid / levonorgestrel,Ethinyl estradiol / folic acid / levonorgestrel,1,5
+413,Bumetanide,Bumetanide | Bumex,2,5
+415,Bupivacaine,Bupivacaine | Marcaine | Sensorcaine-MPF,3,5
+238,Fondaparinux,Fondaparinux | Arixtra,2,5
+1009,Iron sucrose,Iron sucrose | Venofer,2,5
+1027,Kava,Kava,1,5
+1098,Malathion,Malathion | Ovide,2,5
+1119,Mepolizumab,Mepolizumab | Nucala,2,5
+1139,Mexiletine,Mexiletine | Mexitil,2,5
+1199,Norel SR,Norel SR,1,5
+9,Paclitaxel protein-bound,Paclitaxel protein-bound | Abraxane,2,5
+1028,Procyclidine,Procyclidine | Kemadrin,2,5
+1250,Pyrantel,Pyrantel | Pin-X | Reese's Pinworm Medicine,3,5
+817,Raloxifene,Raloxifene | Evista,2,5
+970,Rezira,Rezira | Hydrocodone / pseudoephedrine,2,5
+323,Rufinamide,Rufinamide | Banzel,2,5
+256,Soma Compound with Codeine,Soma Compound with Codeine | Aspirin / carisoprodol / codeine,2,5
+750,Tesamorelin,Tesamorelin | Egrifta,2,5
+1179,Thiothixene,Thiothixene | Navane,2,5
+1367,Turmeric,Turmeric,1,5
+1387,Zoster vaccine live,Zoster vaccine live | Zostavax,2,5
+1079,Zylet,Zylet | Loteprednol / tobramycin,2,5
+114,Albendazole,Albendazole | Albenza,2,5
+254,Aspirin / caffeine / salicylamide,Aspirin / caffeine / salicylamide | BC Fast Pain Relief,2,5
+362,Bethanechol,Bethanechol | Urecholine,2,5
+407,Brompheniramine / pseudoephedrine,Brompheniramine / pseudoephedrine,1,5
+473,Cefpodoxime,Cefpodoxime | Vantin,2,5
+486,Cervidil,Cervidil | Dinoprostone,2,5
+509,Chlorpheniramine / dextromethorphan / pseudoephedrine,Chlorpheniramine / dextromethorphan / pseudoephedrine | Maxichlor PSE DM,2,5
+142,Chlorpheniramine / methscopolamine / phenylephrine,Chlorpheniramine / methscopolamine / phenylephrine | Allergy DN PE,2,5
+528,Cilostazol,Cilostazol | Pletal,2,5
+556,Cloderm,Cloderm | Clocortolone,2,5
+1016,Timolol,Timolol | Timoptic | Istalol | Timoptic Ocudose,4,5
+1354,Tobramycin,Tobramycin | Tobrex,2,5
+1295,Vitamin B2,Vitamin B2 | Riboflavin,2,5
+1339,Zioptan,Zioptan | Tafluprost,2,5
+355,Cinryze,Cinryze | Berinert | C1 esterase inhibitor (human),3,5
+584,Comtan,Comtan | Entacapone,2,5
+972,Hydroquinone,Hydroquinone | Melpaque HP | Melquin HP,3,5
+992,Incruse Ellipta,Incruse Ellipta | Umeclidinium,2,5
+125,Methyldopa,Methyldopa | Aldomet,2,5
+259,Percodan,Percodan | Aspirin / oxycodone,2,5
+1270,Provenge,Provenge | Sipuleucel-T,2,5
+18,Quinapril,Quinapril | Accupril,2,5
+1221,Sulfacetamide sodium,Sulfacetamide sodium | Ovace Plus,2,5
+165,Gelusil,Gelusil | Di-Gel | Mylanta | Aluminum hydroxide / magnesium hydroxide / simethicone,4,4
+45,Acetaminophen / diphenhydramine / phenylephrine,Acetaminophen / diphenhydramine / phenylephrine | Sudafed PE Severe Cold | Mucinex Fast-Max Night Time Cold & Flu | Tylenol Allergy Multi-Symptom Nighttime,4,4
+433,Calcitonin,Calcitonin | Fortical | Miacalcin | Miacalcin Nasal,4,4
+1358,Travatan,Travatan | Travoprost | Travatan Z,3,4
+513,Chlorpheniramine / methscopolamine / pseudoephedrine,Chlorpheniramine / methscopolamine / pseudoephedrine | VisRx Dose Pack,2,4
+1103,Mephobarbital,Mephobarbital | Mebaral,2,4
+438,Menthol / zinc oxide,Menthol / zinc oxide | Calmoseptine,2,4
+1165,Naftifine,Naftifine | Naftin,2,4
+1146,Milk thistle,Milk thistle,1,4
+854,Icatibant,Icatibant | Firazyr,2,4
+712,Magnesium salicylate,Magnesium salicylate | Doans Pills Extra Strength,2,4
+902,Gemcitabine,Gemcitabine | Gemzar,2,4
+100,Flunisolide,Flunisolide | Aerobid | Aerobid-M | Nasarel,4,4
+856,Flavoxate,Flavoxate | Urispas,2,4
+87,Flibanserin,Flibanserin | Addyi,2,4
+847,Ferrous gluconate,Ferrous gluconate,1,4
+647,Firmagon,Firmagon | Degarelix,2,4
+406,Dimetapp Children's Cold & Cough,Dimetapp Children's Cold & Cough | BroveX PEB DM | Brompheniramine / dextromethorphan / phenylephrine,3,4
+266,Atenolol / chlorthalidone,Atenolol / chlorthalidone | Tenoretic 50,2,4
+184,Amitriptyline / perphenazine,Amitriptyline / perphenazine | Triavil,2,4
+234,Brovana,Brovana | Arformoterol,2,4
+416,Bupivacaine liposome,Bupivacaine liposome | Exparel,2,4
+453,Carbamide peroxide,Carbamide peroxide | Debrox,2,4
+511,Chlorpheniramine / hydrocodone / phenylephrine,Chlorpheniramine / hydrocodone / phenylephrine,1,4
+194,Amoxapine,Amoxapine | Asendin,2,4
+136,Tekturna HCT,Tekturna HCT | Aliskiren / hydrochlorothiazide,2,4
+222,Apomorphine,Apomorphine | Apokyn,2,4
+650,Torsemide,Torsemide | Demadex,2,4
+127,Alemtuzumab,Alemtuzumab | Lemtrada,2,4
+1039,Pegloticase,Pegloticase | Krystexxa,2,4
+1246,Phenylephrine / pramoxine,Phenylephrine / pramoxine,1,4
+1340,Tarka,Tarka | Trandolapril / verapamil,2,4
+1262,Pramlintide,Pramlintide | Symlin | SymlinPen 60,3,4
+36,Acetaminophen / dexbrompheniramine / pseudoephedrine,Acetaminophen / dexbrompheniramine / pseudoephedrine | Drixoral Cold / Flu,2,4
+92,Adriamycin,Adriamycin | Doxorubicin,2,4
+945,Trastuzumab,Trastuzumab | Herceptin,2,4
+1369,Undecylenic acid,Undecylenic acid,1,4
+229,Vitamin e,Vitamin e | Aquavite-E,2,4
+1141,Vusion,Vusion | Miconazole / zinc oxide,2,4
+636,Xigduo XR,Xigduo XR | Dapagliflozin / metformin,2,4
+1376,Zelboraf,Zelboraf | Vemurafenib,2,4
+680,Dextromethorphan / guaifenesin / phenylephrine,Dextromethorphan / guaifenesin / phenylephrine | Mucinex Fast-Max Severe Congestion & Cough,2,4
+673,Dexchlorpheniramine,Dexchlorpheniramine,1,4
+231,Darbepoetin alfa,Darbepoetin alfa | Aranesp,2,4
+639,Darunavir,Darunavir | Prezista,2,4
+8,Dysport,Dysport | AbobotulinumtoxinA,2,4
+377,Bisacodyl / polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride,Bisacodyl / polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride | HalfLytely and Bisacodyl,2,4
+189,Exforge HCT,Exforge HCT | Amlodipine / hydrochlorothiazide / valsartan,2,4
+783,Eplerenone,Eplerenone | Inspra,2,4
+1299,Riluzole,Riluzole | Rilutek,2,4
+1359,Triptorelin,Triptorelin | Trelstar LA | Trelstar,3,4
+469,Spectracef,Spectracef | Cefditoren,2,4
+488,Zyrtec-D,Zyrtec-D | Cetirizine / pseudoephedrine | Zyrtec-D 12 Hour,3,4
+1240,Trental,Trental | Pentoxifylline,2,4
+1206,Striverdi Respimat,Striverdi Respimat | Olodaterol,2,4
+608,Xalkori,Xalkori | Crizotinib,2,4
+1,A / B Otic,A / B Otic | Antipyrine / benzocaine,2,4
+957,Insulin isophane,Insulin isophane | Novolin N | Humulin N,3,4
+987,Ilevro,Ilevro | Nevanac | Nepafenac,3,4
+1160,Myfortic,Myfortic | Mycophenolic acid,2,4
+343,Benzoic acid / salicylic acid,Benzoic acid / salicylic acid | Bensal HP,2,4
+338,Bendamustine,Bendamustine | Treanda,2,4
+890,Tiagabine,Tiagabine | Gabitril,2,4
+369,Bicillin L-A,Bicillin L-A | Penicillin g benzathine,2,4
+947,Hexachlorophene,Hexachlorophene | pHisoHex,2,3
+186,Caduet,Caduet | Amlodipine / atorvastatin,2,3
+419,Butabarbital,Butabarbital | Butisol Sodium,2,3
+248,Ascorbic acid,Ascorbic acid | Vitamin C,2,3
+1229,Vectibix,Vectibix | Panitumumab,2,3
+950,Supprelin LA,Supprelin LA | Histrelin,2,3
+789,Ergotamine,Ergotamine | Ergomar,2,3
+610,Eurax,Eurax | Crotamiton,2,3
+456,Palgic,Palgic | Carbinoxamine,2,3
+1026,Kaletra,Kaletra | Lopinavir / ritonavir,2,3
+954,Humalog Mix 75 / 25,Humalog Mix 75 / 25 | Insulin lispro / insulin lispro protamine,2,3
+801,Ogen,Ogen | Estropipate,2,3
+322,Balsam peru / castor oil / trypsin,Balsam peru / castor oil / trypsin | Granulex | Xenaderm,3,3
+3,Abacavir / lamivudine,Abacavir / lamivudine | Epzicom,2,3
+317,Bacitracin / polymyxin b,Bacitracin / polymyxin b | Polysporin First Aid Antibiotic Ointment,2,3
+177,Amikacin,Amikacin | Amikin,2,3
+51,Acetaminophen / phenylephrine,Acetaminophen / phenylephrine | Excedrin Sinus Headache | Sudafed PE Pressure + Pain,3,3
+646,Demeclocycline,Demeclocycline | Declomycin,2,3
+308,Cranberry,Cranberry | Azo-Cranberry,2,3
+692,Diflorasone,Diflorasone | Psorcon | Psorcon E,3,3
+457,Carboplatin,Carboplatin | Paraplatin,2,3
+466,Ceftibuten,Ceftibuten | Cedax,2,3
+492,Chaparral,Chaparral,1,3
+524,Chondroitin / glucosamine / methylsulfonylmethane,Chondroitin / glucosamine / methylsulfonylmethane,1,3
+578,Collagenase clostridium histolyticum,Collagenase clostridium histolyticum | Xiaflex,2,3
+449,Captopril,Captopril,1,3
+275,Atropine / difenoxin,Atropine / difenoxin | Motofen,2,3
+153,Alpha 1-proteinase inhibitor,Alpha 1-proteinase inhibitor | Prolastin-C | Zemaira,3,3
+245,Artemether / lumefantrine,Artemether / lumefantrine | Coartem,2,3
+202,Aspirin / caffeine,Aspirin / caffeine | Anacin,2,3
+929,Guaifenesin / hydrocodone,Guaifenesin / hydrocodone,1,3
+754,Epinastine,Epinastine | Elestat,2,3
+772,Fuzeon,Fuzeon | Enfuvirtide,2,3
+1000,Insulin aspart / insulin aspart protamine,Insulin aspart / insulin aspart protamine | NovoLog Mix 70 / 30,2,3
+894,Immune globulin intravenous and subcutaneous,Immune globulin intravenous and subcutaneous | Gammagard | Gamunex-C,3,3
+390,Botulinum toxin type b,Botulinum toxin type b | Myobloc,2,3
+370,Bifidobacterium infantis / lactobacillus acidophilus,Bifidobacterium infantis / lactobacillus acidophilus | Phillips Colon Health,2,3
+1004,Interferon alfa-2b,Interferon alfa-2b | Intron A,2,3
+1014,Isosorbide dinitrate,Isosorbide dinitrate,1,3
+782,Lamivudine,Lamivudine | Epivir | Epivir-HBV,3,3
+1209,Simeprevir,Simeprevir | Olysio,2,3
+580,Lamivudine / zidovudine,Lamivudine / zidovudine | Combivir,2,3
+896,Ganciclovir,Ganciclovir | Zirgan,2,3
+933,Guarana,Guarana,1,3
+935,Halcinonide,Halcinonide | Halog | Halog-E,3,3
+981,Hyoscyamine / methenamine / methylene blue / sodium biphosphate,Hyoscyamine / methenamine / methylene blue / sodium biphosphate | Uta,2,3
+942,Heme iron polypeptide,Heme iron polypeptide | Proferrin-ES,2,3
+777,Enzalutamide,Enzalutamide | Xtandi,2,3
+780,Ephedrine,Ephedrine,1,3
+1192,Nimodipine,Nimodipine | Nimotop,2,3
+1186,Nevirapine,Nevirapine | Viramune,2,3
+1177,Natpara,Natpara | Parathyroid hormone,2,3
+1138,Metolazone,Metolazone | Zaroxolyn,2,3
+1011,Marplan,Marplan | Isocarboxazid,2,3
+1135,Methylcellulose,Methylcellulose,1,3
+499,Leukeran,Leukeran | Chlorambucil,2,3
+1222,Oxaliplatin,Oxaliplatin,1,3
+567,Prezcobix,Prezcobix | Cobicistat / darunavir,2,3
+340,Probenecid,Probenecid | Benemid,2,3
+711,Pamabrom,Pamabrom | Diurex Water Capsules,2,3
+728,Droperidol,Droperidol | Inapsine,2,3
+997,Picato,Picato | Ingenol,2,3
+1252,Piperacillin / tazobactam,Piperacillin / tazobactam | Zosyn,2,3
+1256,Pneumococcal 23-polyvalent vaccine,Pneumococcal 23-polyvalent vaccine,1,3
+955,Paromomycin,Paromomycin | Humatin,2,3
+396,Simbrinza,Simbrinza | Brimonidine / brinzolamide,2,3
+400,Siliq,Siliq | Brodalumab,2,3
+709,Salsalate,Salsalate | Disalcid,2,3
+883,Salicylic acid / sulfur,Salicylic acid / sulfur | Fostex Medicated | Pernox | Sebulex,4,3
+1290,Reserpine,Reserpine,1,3
+1284,Red yeast rice,Red yeast rice,1,3
+1357,Tolnaftate,Tolnaftate,1,3
+1239,Thiopental,Thiopental | Pentothal,2,3
+1365,Tropicamide,Tropicamide,1,3
+767,Synjardy,Synjardy | Empagliflozin / metformin,2,3
+1286,Zanamivir,Zanamivir | Relenza,2,3
+17,Zafirlukast,Zafirlukast | Accolate,2,3
+1267,Ziconotide,Ziconotide | Prialt,2,3
+917,Glucose,Glucose | Insta-Glucose,2,3
+918,Glyburide / metformin,Glyburide / metformin | Glucovance,2,3
+1378,Vincristine,Vincristine | Vincasar PFS,2,3
+1203,Nplate,Nplate | Romiplostim,2,2
+1167,Naloxone / oxycodone,Naloxone / oxycodone | Targiniq ER,2,2
+1015,Isoxsuprine,Isoxsuprine | Vasodilan,2,2
+998,Innohep,Innohep | Tinzaparin,2,2
+881,Fosinopril,Fosinopril | Monopril,2,2
+660,DermaZinc Shampoo,DermaZinc Shampoo | Pyrithione zinc,2,2
+500,Chloramphenicol,Chloramphenicol | Chloromycetin,2,2
+436,Calcium acetate,Calcium acetate | PhosLo,2,2
+357,Betadine Aerosol Spray,Betadine Aerosol Spray | Povidone iodine,2,2
+155,BeneFix,BeneFix | Coagulation factor ix | Alphanine SD,3,2
+270,Atovaquone,Atovaquone | Mepron,2,2
+178,Amiloride,Amiloride | Midamor,2,2
+101,Afatinib,Afatinib | Gilotrif,2,2
+94,Advate,Advate | Nuwiq | Antihemophilic factor,3,2
+41,Acetaminophen / dextromethorphan / phenylephrine,Acetaminophen / dextromethorphan / phenylephrine | Vicks Dayquil Cold & Flu Relief,2,2
+919,Glutamine,Glutamine,1,2
+916,Glucosamine,Glucosamine,1,2
+915,Glipizide / metformin,Glipizide / metformin,1,2
+1198,Nonoxynol 9,Nonoxynol 9,1,2
+149,Nesina,Nesina | Alogliptin,2,2
+1163,Nafarelin,Nafarelin | Synarel,2,2
+418,Myleran,Myleran | Busulfan,2,2
+1155,Moexipril,Moexipril | Univasc,2,2
+167,Metaproterenol,Metaproterenol | Alupent,2,2
+1118,Mepivacaine,Mepivacaine | Polocaine,2,2
+1115,Menthol,Menthol,1,2
+1099,Maraviroc,Maraviroc | Selzentry,2,2
+786,Magnesium sulfate,Magnesium sulfate | Epsom Salt,2,2
+1092,Magnesium amino acids chelate,Magnesium amino acids chelate,1,2
+215,Antihemophilic factor / von willebrand factor,Antihemophilic factor / von willebrand factor | Humate-P,2,2
+199,Ampicillin / sulbactam,Ampicillin / sulbactam | Unasyn,2,2
+198,Ampicillin,Ampicillin,1,2
+21,Acetaminophen / aspirin,Acetaminophen / aspirin | Excedrin Back & Body,2,2
+16,Acarbose,Acarbose,1,2
+139,Allantoin / camphor / phenol,Allantoin / camphor / phenol | Blistex,2,2
+120,Alcortin A,Alcortin A | Aloe vera / hydrocortisone / iodoquinol,2,2
+119,Alclometasone,Alclometasone,1,2
+67,Acrivastine / pseudoephedrine,Acrivastine / pseudoephedrine | Semprex-D,2,2
+30,Acetaminophen / caffeine / magnesium salicylate,Acetaminophen / caffeine / magnesium salicylate | KneeRelief,2,2
+428,Calamine,Calamine,1,2
+402,Bromfenac,Bromfenac | Prolensa,2,2
+399,Brivaracetam,Brivaracetam | Briviact,2,2
+387,Bosentan,Bosentan | Tracleer,2,2
+383,Blephamide,Blephamide | Prednisolone / sulfacetamide sodium,2,2
+363,Bexarotene,Bexarotene | Targretin,2,2
+356,Besivance,Besivance | Besifloxacin,2,2
+350,Benzoyl peroxide / sulfur,Benzoyl peroxide / sulfur | NuOx,2,2
+285,Avandamet,Avandamet | Metformin / rosiglitazone,2,2
+281,Auranofin,Auranofin | Ridaura,2,2
+233,Arcalyst,Arcalyst | Rilonacept,2,2
+384,Victrelis,Victrelis | Boceprevir,2,2
+386,Velcade,Velcade | Bortezomib,2,2
+1373,Valerian,Valerian,1,2
+1356,Tolmetin,Tolmetin | Tolectin DS,2,2
+1109,Thioridazine,Thioridazine | Mellaril,2,2
+50,Talacen,Talacen | Acetaminophen / pentazocine,2,2
+1335,Sucroferric oxyhydroxide,Sucroferric oxyhydroxide | Velphoro,2,2
+1285,Stivarga,Stivarga | Regorafenib,2,2
+1035,Sodium polystyrene sulfonate,Sodium polystyrene sulfonate | Kionex,2,2
+19,Sectral,Sectral | Acebutolol,2,2
+1310,Sansert,Sansert,1,2
+1308,Salmeterol,Salmeterol,1,2
+1303,Rocuronium,Rocuronium,1,2
+778,Eovist,Eovist | Gadoxetate disodium,2,2
+753,Electrolyte replacement solutions,Electrolyte replacement solutions,1,2
+705,Diphenhydramine / hydrocortisone,Diphenhydramine / hydrocortisone | HC-Derma-Pax,2,2
+688,Dicloxacillin,Dicloxacillin,1,2
+674,Dexchlorpheniramine / dextromethorphan / pseudoephedrine,Dexchlorpheniramine / dextromethorphan / pseudoephedrine,1,2
+654,Deoxycholic acid,Deoxycholic acid | Kybella,2,2
+634,Dantrolene,Dantrolene | Dantrium,2,2
+502,Dallergy,Dallergy | Chlorcyclizine / phenylephrine,2,2
+603,Creatine,Creatine,1,2
+587,Conestat alfa,Conestat alfa | Ruconest,2,2
+575,Colchicine / probenecid,Colchicine / probenecid | Probenecid and Colchicine,2,2
+572,Codimal DM,Codimal DM | Dextromethorphan / phenylephrine / pyrilamine,2,2
+437,Calcium carbonate / simethicone,Calcium carbonate / simethicone,1,2
+909,Ginseng,Ginseng,1,2
+905,Gentian violet,Gentian violet,1,2
+891,Gadobutrol,Gadobutrol | Gadavist,2,2
+874,Folic acid,Folic acid,1,2
+826,Fluorometholone,Fluorometholone | FML Forte Liquifilm,2,2
+851,Filgrastim,Filgrastim | Neupogen,2,2
+282,Ferric citrate,Ferric citrate | Auryxia,2,2
+843,Feraheme,Feraheme | Ferumoxytol,2,2
+840,Fenoprofen,Fenoprofen | Nalfon,2,2
+1294,Rho (d) immune globulin,Rho (d) immune globulin | WinRho SDF,2,2
+662,Prednicarbate,Prednicarbate | Dermatop,2,2
+371,Praziquantel,Praziquantel | Biltricide,2,2
+1261,Potassium citrate,Potassium citrate,1,2
+1258,Polidocanol,Polidocanol,1,2
+1234,Plegridy,Plegridy | Peginterferon beta-1a,2,2
+1248,Pilocarpine,Pilocarpine | Salagen,2,2
+111,Pemirolast,Pemirolast | Alamast,2,2
+133,Pemetrexed,Pemetrexed | Alimta,2,2
+974,Paremyd,Paremyd | Hydroxyamphetamine / tropicamide,2,2
+1225,Oxiconazole,Oxiconazole | Oxistat,2,2
+1089,Opsumit,Opsumit | Macitentan,2,2
+768,Odefsey,Odefsey | Emtricitabine / rilpivirine / tenofovir alafenamide,2,2
+1201,Norfloxacin,Norfloxacin | Noroxin,2,2
+814,Etravirine,Etravirine | Intelence,2,2
+803,Ethambutol,Ethambutol,1,2
+799,Esterified estrogens,Esterified estrogens | Menest,2,2
+785,Epoprostenol,Epoprostenol | Flolan,2,2
+993,Indapamide,Indapamide,1,2
+985,Iclusig,Iclusig | Ponatinib,2,2
+973,Hydroxocobalamin,Hydroxocobalamin,1,2
+971,Hydrocortisone / lidocaine,Hydrocortisone / lidocaine,1,2
+121,Hydrochlorothiazide / spironolactone,Hydrochlorothiazide / spironolactone | Aldactazide,2,2
+952,Horse chestnut,Horse chestnut,1,2
+420,Gynazole-1,Gynazole-1 | Butoconazole,2,2
+875,Gonal-f,Gonal-f | Follicle stimulating hormone,2,2
+1066,Lidocaine / menthol,Lidocaine / menthol,1,2
+1056,Lesinurad,Lesinurad | Zurampic,2,2
+882,Lanthanum carbonate,Lanthanum carbonate | Fosrenol,2,2
+1046,Lactic acid,Lactic acid,1,2
+1041,L-Methylfolate Calcium,L-Methylfolate Calcium,1,2
+744,Savaysa,Savaysa | Edoxaban,2,1
+1313,Scullcap,Scullcap,1,1
+1319,Silver nitrate,Silver nitrate,1,1
+1321,Slippery elm,Slippery elm,1,1
+1322,Sodium bicarbonate,Sodium bicarbonate,1,1
+1323,Sodium hypochlorite,Sodium hypochlorite,1,1
+1328,Sorbitol,Sorbitol,1,1
+1333,Streptokinase,Streptokinase,1,1
+1336,Sulfinpyrazone,Sulfinpyrazone,1,1
+1337,Sulfur,Sulfur,1,1
+1343,Temsirolimus,Temsirolimus | Torisel,2,1
+1346,Tetracaine,Tetracaine,1,1
+522,Trilisate,Trilisate | Choline salicylate / magnesium salicylate,2,1
+1361,Trimipramine,Trimipramine,1,1
+1363,Triprolidine,Triprolidine | Zymine,2,1
+1264,Tronolane Anesthetic for Hemorrhoids,Tronolane Anesthetic for Hemorrhoids | Pramoxine / zinc oxide,2,1
+1237,Pennyroyal,Pennyroyal,1,1
+1182,Pentobarbital,Pentobarbital | Nembutal Sodium,2,1
+1241,Peppermint,Peppermint,1,1
+1247,Phenylephrine / pyrilamine,Phenylephrine / pyrilamine,1,1
+1251,Pindolol,Pindolol,1,1
+1253,Piperonyl butoxide / pyrethrins,Piperonyl butoxide / pyrethrins | RID,2,1
+1257,Podophyllum resin,Podophyllum resin,1,1
+850,Polycarbophil,Polycarbophil | FiberCon,2,1
+1260,Pomalidomide,Pomalidomide | Pomalyst,2,1
+1249,Potassium iodide,Potassium iodide | Pima,2,1
+684,Proglycem,Proglycem | Diazoxide,2,1
+124,Proleukin,Proleukin | Aldesleukin,2,1
+534,Propulsid,Propulsid | Cisapride,2,1
+1127,Provocholine,Provocholine | Methacholine,2,1
+1275,Quinidine,Quinidine,1,1
+1276,"Rabies vaccine, human diploid cell","Rabies vaccine, human diploid cell",1,1
+0,A + D Cracked Skin Relief,A + D Cracked Skin Relief | Benzalkonium chloride / lidocaine,2,1
+4,Abacavir / lamivudine / zidovudine,Abacavir / lamivudine / zidovudine | Trizivir,2,1
+31,Acetaminophen / caffeine / pyrilamine,Acetaminophen / caffeine / pyrilamine,1,1
+33,Acetaminophen / chlorpheniramine / dextromethorphan / pseudoephedrine,Acetaminophen / chlorpheniramine / dextromethorphan / pseudoephedrine | Tylenol Cold,2,1
+37,Acetaminophen / dextromethorphan / doxylamine,Acetaminophen / dextromethorphan / doxylamine,1,1
+39,Acetaminophen / dextromethorphan / guaifenesin / phenylephrine,Acetaminophen / dextromethorphan / guaifenesin / phenylephrine,1,1
+40,Acetaminophen / dextromethorphan / guaifenesin / pseudoephedrine,Acetaminophen / dextromethorphan / guaifenesin / pseudoephedrine | Robitussin Cold Cough and Flu,2,1
+42,Acetaminophen / dextromethorphan / pseudoephedrine,Acetaminophen / dextromethorphan / pseudoephedrine,1,1
+49,Acetaminophen / pamabrom / pyrilamine,Acetaminophen / pamabrom / pyrilamine | Premsyn PMS,2,1
+57,Acetic acid,Acetic acid,1,1
+58,Acetic acid / antipyrine / benzocaine / polycosanol,Acetic acid / antipyrine / benzocaine / polycosanol,1,1
+59,Acetic acid / hydrocortisone,Acetic acid / hydrocortisone | Vosol HC,2,1
+60,Acetohydroxamic acid,Acetohydroxamic acid | Lithostat,2,1
+75,Actonel with Calcium,Actonel with Calcium | Calcium carbonate / risedronate,2,1
+79,Acyclovir / hydrocortisone,Acyclovir / hydrocortisone,1,1
+88,Adempas,Adempas | Riociguat,2,1
+95,Advicor,Advicor | Lovastatin / niacin,2,1
+98,Advil PM,Advil PM | Diphenhydramine / ibuprofen,2,1
+109,Ala-Quin,Ala-Quin | Clioquinol / hydrocortisone,2,1
+126,Alefacept,Alefacept | Amevive,2,1
+131,Aleve-D Sinus & Cold,Aleve-D Sinus & Cold | Naproxen / pseudoephedrine,2,1
+147,Alocril,Alocril | Nedocromil,2,1
+148,Aloe vera,Aloe vera,1,1
+152,Aloxi,Aloxi | Palonosetron,2,1
+175,Amcinonide,Amcinonide,1,1
+179,Amino acids,Amino acids,1,1
+193,Ammonium lactate / halobetasol,Ammonium lactate / halobetasol,1,1
+243,Arsenic trioxide,Arsenic trioxide,1,1
+137,Aspirin / chlorpheniramine / phenylephrine,Aspirin / chlorpheniramine / phenylephrine | Alka-Seltzer Plus Cold Formula Sparkling Original Effervescent Tablets,2,1
+257,Aspirin / diphenhydramine,Aspirin / diphenhydramine,1,1
+258,Aspirin / meprobamate,Aspirin / meprobamate | Micrainin,2,1
+274,Atropine,Atropine,1,1
+279,Attapulgite,Attapulgite,1,1
+314,Bacitracin,Bacitracin,1,1
+316,Bacitracin / neomycin / polymyxin b / pramoxine,Bacitracin / neomycin / polymyxin b / pramoxine,1,1
+328,Bee pollen,Bee pollen,1,1
+331,Belladonna Tincture,Belladonna Tincture | Belladonna,2,1
+337,Benazepril / hydrochlorothiazide,Benazepril / hydrochlorothiazide,1,1
+349,Benzoyl peroxide / salicylic acid,Benzoyl peroxide / salicylic acid | Inova 4 / 1,2,1
+353,Benzyl alcohol,Benzyl alcohol | Ulesfia,2,1
+374,Bioflavonoids / zinc glycinate,Bioflavonoids / zinc glycinate | Limbrel 500,2,1
+209,Bivalirudin,Bivalirudin | Angiomax,2,1
+388,Bosulif,Bosulif | Bosutinib,2,1
+309,Brinzolamide,Brinzolamide | Azopt,2,1
+405,Brompheniramine / codeine / phenylephrine,Brompheniramine / codeine / phenylephrine | M-End PE,2,1
+435,Caltrate 600+D,Caltrate 600+D | Calcium / vitamin d,2,1
+448,Capsaicin / menthol / methyl salicylate,Capsaicin / menthol / methyl salicylate | Medrox,2,1
+467,Cefazolin,Cefazolin,1,1
+470,Cefepime,Cefepime,1,1
+472,Cefotaxime,Cefotaxime,1,1
+483,Cerezyme,Cerezyme | Imiglucerase,2,1
+484,Ceritinib,Ceritinib,1,1
+496,Chlophedianol / guaifenesin / pseudoephedrine,Chlophedianol / guaifenesin / pseudoephedrine | Vanatab DX,2,1
+506,Chlorothiazide,Chlorothiazide,1,1
+520,Cholecalciferol / folic acid,Cholecalciferol / folic acid | Ortho D,2,1
+535,Cisplatin,Cisplatin | Platinol,2,1
+539,Citric acid / potassium citrate,Citric acid / potassium citrate | Cytra-K,2,1
+540,Citric acid / simethicone / sodium bicarbonate,Citric acid / simethicone / sodium bicarbonate | E-Z-Gas II,2,1
+546,Clemastine,Clemastine,1,1
+553,Clioquinol,Clioquinol,1,1
+562,Clove,Clove,1,1
+566,Coal tar / salicylic acid / sulfur,Coal tar / salicylic acid / sulfur,1,1
+494,Codeine / guaifenesin / pseudoephedrine,Codeine / guaifenesin / pseudoephedrine | Cheratussin DAC,2,1
+577,Collagenase,Collagenase | Collagenase Santyl,2,1
+425,Cometriq,Cometriq | Cabozantinib,2,1
+597,Cortisone,Cortisone,1,1
+339,Corzide 80 / 5,Corzide 80 / 5 | Bendroflumethiazide / nadolol,2,1
+612,Cubicin,Cubicin | Daptomycin,2,1
+615,Cyclogyl,Cyclogyl | Cyclopentolate,2,1
+627,Dabrafenib,Dabrafenib | Tafinlar,2,1
+632,Damiana,Damiana,1,1
+637,Daraprim,Daraprim | Pyrimethamine,2,1
+648,Dehydroepiandrosterone,Dehydroepiandrosterone,1,1
+543,Desloratadine / pseudoephedrine,Desloratadine / pseudoephedrine | Clarinex-D 12 Hour,2,1
+379,Devrom,Devrom | Bismuth subgallate,2,1
+678,Dexpanthenol,Dexpanthenol,1,1
+686,Dichlorphenamide,Dichlorphenamide,1,1
+701,Dimethyl sulfoxide,Dimethyl sulfoxide,1,1
+702,Diosmiplex,Diosmiplex | Vasculera,2,1
+110,Diphenhydramine / phenylephrine,Diphenhydramine / phenylephrine | Alahist LQ,2,1
+335,Diphenhydramine / pseudoephedrine,Diphenhydramine / pseudoephedrine | Benadryl Allergy Sinus,2,1
+713,Dobutamine,Dobutamine,1,1
+719,Dong quai,Dong quai,1,1
+721,Doripenem,Doripenem | Doribax,2,1
+722,Dornase alfa,Dornase alfa | Pulmozyme,2,1
+736,DynaCirc CR,DynaCirc CR | Isradipine,2,1
+787,Eptifibatide,Eptifibatide,1,1
+792,Ertaczo,Ertaczo | Sertaconazole,2,1
+743,Ethacrynic acid,Ethacrynic acid | Edecrin,2,1
+804,Ethchlorvynol,Ethchlorvynol,1,1
+809,Ethmozine,Ethmozine,1,1
+811,Ethotoin,Ethotoin | Peganone,2,1
+823,Eyebright,Eyebright,1,1
+832,Fansidar,Fansidar | Pyrimethamine / sulfadoxine,2,1
+841,Fenugreek,Fenugreek,1,1
+844,Ferrlecit,Ferrlecit | Sodium ferric gluconate complex,2,1
+845,Ferrous fumarate,Ferrous fumarate,1,1
+846,Ferrous fumarate / iron polysaccharide,Ferrous fumarate / iron polysaccharide | Tandem,2,1
+865,Fludarabine,Fludarabine | Fludara,2,1
+871,Fluvastatin,Fluvastatin | Lescol,2,1
+876,Folotyn,Folotyn | Pralatrexate,2,1
+631,Fragmin,Fragmin | Dalteparin,2,1
+898,Garlic,Garlic,1,1
+904,Gentamicin,Gentamicin,1,1
+907,Ginger,Ginger,1,1
+908,Ginkgo,Ginkgo,1,1
+912,Glimepiride / pioglitazone,Glimepiride / pioglitazone,1,1
+913,Glimepiride / rosiglitazone,Glimepiride / rosiglitazone,1,1
+922,Gold sodium thiomalate,Gold sodium thiomalate,1,1
+923,Goldenseal,Goldenseal,1,1
+926,Gramicidin / neomycin / polymyxin b,Gramicidin / neomycin / polymyxin b,1,1
+937,Halofantrine,Halofantrine | Halfan,2,1
+944,Hepatitis b adult vaccine,Hepatitis b adult vaccine,1,1
+946,Hetlioz,Hetlioz | Tasimelteon,2,1
+163,Hexalen,Hexalen | Altretamine,2,1
+961,Hydralazine / hydrochlorothiazide / reserpine,Hydralazine / hydrochlorothiazide / reserpine,1,1
+366,Hydralazine / isosorbide dinitrate,Hydralazine / isosorbide dinitrate | BiDil,2,1
+966,Hydrochlorothiazide / moexipril,Hydrochlorothiazide / moexipril | Uniretic,2,1
+959,Hylenex,Hylenex | Hyaluronidase,2,1
+991,IncobotulinumtoxinA,IncobotulinumtoxinA | Xeomin,2,1
+1001,Insulin aspart / insulin degludec,Insulin aspart / insulin degludec,1,1
+1005,Inulin,Inulin,1,1
+442,Irinotecan,Irinotecan | Camptosar,2,1
+1013,Isoproterenol,Isoproterenol,1,1
+596,Ivabradine,Ivabradine | Corlanor,2,1
+740,Kalbitor,Kalbitor | Ecallantide,2,1
+1019,Kalydeco,Kalydeco | Ivacaftor,2,1
+150,Kazano,Kazano | Alogliptin / metformin,2,1
+460,Kyprolis,Kyprolis | Carfilzomib,2,1
+1040,L-Carnitine,L-Carnitine | Levocarnitine,2,1
+1049,Lanolin,Lanolin,1,1
+1051,Lapatinib,Lapatinib | Tykerb,2,1
+541,Leustatin,Leustatin | Cladribine,2,1
+1063,Levodopa,Levodopa,1,1
+1064,Levophed,Levophed | Norepinephrine,2,1
+1070,Lincomycin,Lincomycin | Lincocin,2,1
+1071,Lindane,Lindane,1,1
+1078,Lorabid,Lorabid | Loracarbef,2,1
+1086,Lymphoseek,Lymphoseek | Tilmanocept,2,1
+1088,MCT,MCT | Medium chain triglycerides,2,1
+1091,Magaldrate / simethicone,Magaldrate / simethicone,1,1
+1093,Magnesium aspartate,Magnesium aspartate,1,1
+1094,Magnesium gluconate,Magnesium gluconate,1,1
+892,Magnevist,Magnevist | Gadopentetate dimeglumine,2,1
+1100,Mavik,Mavik | Trandolapril,2,1
+910,Mavyret,Mavyret | Glecaprevir / pibrentasvir,2,1
+1104,Mebendazole,Mebendazole,1,1
+1107,Mekinist,Mekinist | Trametinib,2,1
+1112,Meningococcal conjugate vaccine,Meningococcal conjugate vaccine | Menactra,2,1
+1113,Meningococcal group B vaccine,Meningococcal group B vaccine,1,1
+1114,Menopur,Menopur | Menotropins,2,1
+1117,Mephyton,Mephyton | Phytonadione,2,1
+1123,Meropenem,Meropenem,1,1
+1128,Methenamine / sodium acid phosphate,Methenamine / sodium acid phosphate | Uroqid-Acid No2,2,1
+1131,Methitest,Methitest | Methyltestosterone,2,1
+1145,Mifepristone,Mifepristone,1,1
+921,Miglitol,Miglitol | Glyset,2,1
+1153,Moban,Moban | Molindone,2,1
+1158,Mumps virus vaccine,Mumps virus vaccine,1,1
+1164,Nafcillin,Nafcillin,1,1
+1176,Nateglinide,Nateglinide,1,1
+1282,Raspberry,Raspberry,1,1
+431,Rayaldee,Rayaldee | Calcifediol,2,1
+531,Reslizumab,Reslizumab | Cinqair,2,1
+1291,Resorcinol / sulfur,Resorcinol / sulfur,1,1
+264,Reyataz,Reyataz | Atazanavir,2,1
+1296,Rifabutin,Rifabutin,1,1
+1017,Romidepsin,Romidepsin | Istodax,2,1
+1174,Ropivacaine,Ropivacaine | Naropin Polyamp,2,1
+1305,Royal jelly,Royal jelly,1,1
+1144,Rydapt,Rydapt | Midostaurin,2,1
+1307,Salvax Duo,Salvax Duo | Salicylic acid / urea,2,1
+1372,Valcyte,Valcyte | Valganciclovir,2,1
+348,Vanoxide-HC,Vanoxide-HC | Benzoyl peroxide / hydrocortisone,2,1
+588,Vaprisol,Vaprisol | Conivaptan,2,1
+1304,Varubi,Varubi | Rolapitant,2,1
+1348,Visine Original,Visine Original | Tetrahydrozoline,2,1
+1180,Necitumumab,Necitumumab,1,1
+1183,Neostigmine,Neostigmine | Prostigmin Bromide,2,1
+1189,Niacinamide,Niacinamide,1,1
+1193,Niraparib,Niraparib | Zejula,2,1
+1194,Nisoldipine,Nisoldipine | Sular,2,1
+1043,Normodyne,Normodyne | Labetalol,2,1
+1202,Norvir,Norvir | Ritonavir,2,1
+1152,Novantrone,Novantrone | Mitoxantrone,2,1
+1007,Omnipaque 350,Omnipaque 350 | Iohexol,2,1
+1226,Oxymetholone,Oxymetholone,1,1
+1227,Oxytocin,Oxytocin | Pitocin,2,1
+948,Pancreatin,Pancreatin | Hi-Vegi-Lip,2,1
+943,Panhematin,Panhematin | Hemin,2,1
+1090,Pegaptanib,Pegaptanib | Macugen,2,1
+1235,Penicillamine,Penicillamine,1,1
+1277,Radium 223 dichloride,Radium 223 dichloride,1,1
+1271,Vitamin B6,Vitamin B6 | Pyridoxine,2,1
+1269,Vivactil,Vivactil | Protriptyline,2,1
+707,Vontrol,Vontrol | Diphenidol,2,1
+1380,Yellow fever vaccine,Yellow fever vaccine,1,1
+1382,Zileuton,Zileuton,1,1
+1383,Zinc gluconate,Zinc gluconate,1,1
+1384,Zinc sulfate,Zinc sulfate,1,1

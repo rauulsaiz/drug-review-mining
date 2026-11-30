@@ -1,0 +1,5 @@
+condition,k,baseline_top_drug_share,purity_tfidf,purity_sbert_unmasked,DB_sbert,DB_tfidf_in_sbert_space,ARI_vs_tfidf,rating_spread_tfidf,rating_spread_sbert
+depression,26,0.093,0.168,0.484,3.056,9.663,0.049,1.147,1.052
+birth control,23,0.148,0.358,0.439,3.346,9.286,0.13,1.223,1.395
+pain,26,0.085,0.256,0.293,3.435,9.017,0.03,1.12,0.862
+acne,25,0.121,0.387,0.429,3.312,7.668,0.089,1.034,1.264

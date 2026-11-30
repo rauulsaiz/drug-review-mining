@@ -1,0 +1,122 @@
+{
+  "n_reviews_all": 128663,
+  "n_reviews_in_scope": 36365,
+  "share_top10_terms_that_are_drug_or_condition_names": 0.145,
+  "clusters_with_name_in_top5": 51,
+  "ctfidf_word_overlap_with_tfidf_mean": 0.479,
+  "npmi_mean_clusters": 0.128,
+  "npmi_mean_random_baseline": -0.178,
+  "cohesion_gap_mean": -0.008,
+  "model": "FremyCompany/BioLORD-2023",
+  "embedding_dim": 768,
+  "n_reviews_embedded": 36365,
+  "conditions": [
+    "depression",
+    "birth control",
+    "pain",
+    "acne"
+  ],
+  "n_clusters": 100,
+  "sbert_unmasked": [
+    {
+      "condition": "depression",
+      "k": 26,
+      "baseline_top_drug_share": 0.093,
+      "purity_tfidf": 0.168,
+      "purity_sbert_unmasked": 0.484,
+      "DB_sbert": 3.056,
+      "DB_tfidf_in_sbert_space": 9.663,
+      "ARI_vs_tfidf": 0.049,
+      "rating_spread_tfidf": 1.147,
+      "rating_spread_sbert": 1.052
+    },
+    {
+      "condition": "birth control",
+      "k": 23,
+      "baseline_top_drug_share": 0.148,
+      "purity_tfidf": 0.358,
+      "purity_sbert_unmasked": 0.439,
+      "DB_sbert": 3.346,
+      "DB_tfidf_in_sbert_space": 9.286,
+      "ARI_vs_tfidf": 0.13,
+      "rating_spread_tfidf": 1.223,
+      "rating_spread_sbert": 1.395
+    },
+    {
+      "condition": "pain",
+      "k": 26,
+      "baseline_top_drug_share": 0.085,
+      "purity_tfidf": 0.256,
+      "purity_sbert_unmasked": 0.293,
+      "DB_sbert": 3.435,
+      "DB_tfidf_in_sbert_space": 9.017,
+      "ARI_vs_tfidf": 0.03,
+      "rating_spread_tfidf": 1.12,
+      "rating_spread_sbert": 0.862
+    },
+    {
+      "condition": "acne",
+      "k": 25,
+      "baseline_top_drug_share": 0.121,
+      "purity_tfidf": 0.387,
+      "purity_sbert_unmasked": 0.429,
+      "DB_sbert": 3.312,
+      "DB_tfidf_in_sbert_space": 7.668,
+      "ARI_vs_tfidf": 0.089,
+      "rating_spread_tfidf": 1.034,
+      "rating_spread_sbert": 1.264
+    }
+  ],
+  "sbert_masked_v2": [
+    {
+      "condition": "depression",
+      "k": 26,
+      "baseline_top_drug_share": 0.093,
+      "purity_tfidf": 0.168,
+      "purity_sbert_masked_v2": 0.143,
+      "ARI_vs_tfidf": 0.02,
+      "rating_spread_tfidf": 1.147,
+      "rating_spread_masked": 1.635
+    },
+    {
+      "condition": "birth control",
+      "k": 23,
+      "baseline_top_drug_share": 0.148,
+      "purity_tfidf": 0.358,
+      "purity_sbert_masked_v2": 0.255,
+      "ARI_vs_tfidf": 0.074,
+      "rating_spread_tfidf": 1.223,
+      "rating_spread_masked": 1.691
+    },
+    {
+      "condition": "pain",
+      "k": 26,
+      "baseline_top_drug_share": 0.085,
+      "purity_tfidf": 0.256,
+      "purity_sbert_masked_v2": 0.151,
+      "ARI_vs_tfidf": 0.022,
+      "rating_spread_tfidf": 1.12,
+      "rating_spread_masked": 0.866
+    },
+    {
+      "condition": "acne",
+      "k": 25,
+      "baseline_top_drug_share": 0.121,
+      "purity_tfidf": 0.387,
+      "purity_sbert_masked_v2": 0.311,
+      "ARI_vs_tfidf": 0.039,
+      "rating_spread_tfidf": 1.034,
+      "rating_spread_masked": 1.352
+    }
+  ],
+  "masked_names_in_list": 3460,
+  "residual_unmasked_name_share": 0.0,
+  "dbscan_noise_share": {
+    "Acne": 0.973,
+    "Birth Control": 0.999,
+    "Depression": 0.314,
+    "Pain": 0.266
+  },
+  "model_comparison_sample": null,
+  "runtime_minutes": 18.5
+}

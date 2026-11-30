@@ -1,0 +1,2280 @@
+drug_names,n_reviews
+Etonogestrel | Nexplanon,2892
+Levonorgestrel | Mirena,1673
+Etonogestrel | Implanon,1506
+Escitalopram | Lexapro,1248
+Bupropion / naltrexone | Contrave,1214
+Depo-Provera | Medroxyprogesterone,1155
+Cymbalta | Duloxetine,1140
+Sertraline | Zoloft,1085
+Levonorgestrel | Skyla,1076
+Ethinyl estradiol / norethindrone | Lo Loestrin Fe,914
+Chantix | Varenicline,862
+Ethinyl estradiol / etonogestrel | NuvaRing,826
+Magnesium sulfate / potassium sulfate / sodium sulfate | Suprep Bowel Prep Kit,807
+Levonorgestrel | Plan B,793
+Belviq | Lorcaserin,755
+Desvenlafaxine | Pristiq,730
+Ethinyl estradiol / norgestimate | Sprintec,706
+Celexa | Citalopram,662
+Ethinyl estradiol / norethindrone | Loestrin 24 Fe,649
+Fluoxetine | Prozac,623
+Alprazolam | Xanax,604
+Lyrica | Pregabalin,602
+Lisdexamfetamine | Vyvanse,601
+Paroxetine | Paxil,600
+Abilify | Aripiprazole,593
+Clonazepam | Klonopin,553
+Levonorgestrel | Plan B One-Step,550
+Effexor XR | Venlafaxine,522
+Ethinyl estradiol / norethindrone | Microgestin Fe 1 / 20,518
+Viibryd | Vilazodone,512
+Copper | ParaGard,509
+Bisacodyl | Dulcolax,508
+Ethinyl estradiol / norgestimate | Tri-Sprintec,501
+Adapalene / benzoyl peroxide | Epiduo,485
+Trintellix | Vortioxetine,485
+Drospirenone / ethinyl estradiol | Yaz,482
+Buprenorphine / naloxone | Suboxone,475
+Liraglutide | Saxenda,468
+Liraglutide | Victoza,466
+Topamax | Topiramate,448
+Lamictal | Lamotrigine,444
+Adipex-P | Phentermine,441
+Accutane | Isotretinoin,441
+Latuda | Lurasidone,430
+Quetiapine | Seroquel,428
+Phentermine / topiramate | Qsymia,422
+Linaclotide | Linzess,416
+Bupropion | Wellbutrin,397
+Ambien | Zolpidem,383
+Adalimumab | Humira,375
+Ethinyl estradiol / norgestimate | TriNessa,370
+Cialis | Tadalafil,368
+Effexor | Venlafaxine,355
+BuSpar | Buspirone,346
+Aviane | Ethinyl estradiol / levonorgestrel,343
+Macrobid | Nitrofurantoin,316
+Ativan | Lorazepam,300
+Ethinyl estradiol / norelgestromin | Ortho Evra,291
+Dulaglutide | Trulicity,289
+Ethinyl estradiol / norethindrone | Junel Fe 1 / 20,286
+Apri | Desogestrel / ethinyl estradiol,284
+Ethinyl estradiol / norgestimate | Ortho Tri-Cyclen Lo,283
+Levaquin | Levofloxacin,282
+Ethinyl estradiol / levonorgestrel | Lutera,282
+Atomoxetine | Strattera,282
+Ethinyl estradiol / levonorgestrel | Seasonique,281
+Milnacipran | Savella,279
+Bactrim | Sulfamethoxazole / trimethoprim,273
+Adderall | Amphetamine / dextroamphetamine,272
+Levonorgestrel | Liletta,272
+Concerta | Methylphenidate,268
+Harvoni | Ledipasvir / sofosbuvir,268
+Belsomra | Suvorexant,265
+Dilaudid | Hydromorphone,264
+Bupropion | Wellbutrin XL,260
+OxyContin | Oxycodone,253
+Oseltamivir | Tamiflu,247
+Drospirenone / ethinyl estradiol | Yasmin,231
+Asenapine | Saphris,229
+Amoxicillin / clavulanate | Augmentin,227
+Ethinyl estradiol / norethindrone | Gildess Fe 1 / 20,226
+Armodafinil | Nuvigil,225
+Geodon | Ziprasidone,224
+Cipro | Ciprofloxacin,215
+Aluminum chloride hexahydrate | Drysol,212
+Olanzapine | Zyprexa,212
+Botox | OnabotulinumtoxinA,209
+Aluminum chloride hexahydrate | Hypercare,206
+Nucynta | Tapentadol,206
+Acetaminophen / hydrocodone | Norco,206
+Kyleena | Levonorgestrel,206
+Ethinyl estradiol / norelgestromin | Xulane,205
+Abreva | Docosanol,205
+Valacyclovir | Valtrex,204
+Ethinyl estradiol / norethindrone | Minastrin 24 Fe,203
+MoviPrep | Polyethylene glycol 3350 with electrolytes,200
+Tramadol | Ultram,199
+Diazepam | Valium,199
+Depakote | Divalproex sodium,196
+Ethinyl estradiol / levonorgestrel | Orsythia,192
+Acetaminophen / oxycodone | Percocet,192
+Enbrel | Etanercept,191
+Canagliflozin | Invokana,191
+Apremilast | Otezla,188
+Ethinyl estradiol / norgestimate | Mononessa,182
+Ethinyl estradiol / norgestimate | Ortho Tri-Cyclen,180
+Gabapentin | Neurontin,180
+Flagyl | Metronidazole,177
+Amitiza | Lubiprostone,177
+Drospirenone / ethinyl estradiol | Gianvi,176
+Bydureon | Exenatide,173
+Eszopiclone | Lunesta,173
+Bactrim DS | Sulfamethoxazole / trimethoprim,171
+Ethinyl estradiol / levonorgestrel | Levora,170
+Aczone | Dapsone,169
+Mirtazapine | Remeron,169
+Keppra | Levetiracetam,164
+Quetiapine | Seroquel XR,163
+Ethinyl estradiol / norgestimate | Tri-Previfem,163
+Ondansetron | Zofran,163
+Benzoyl peroxide / clindamycin | Duac,162
+Sildenafil | Viagra,158
+Guaifenesin / pseudoephedrine | Mucinex D,157
+Flomax | Tamsulosin,156
+Amitriptyline | Elavil,155
+Cyclobenzaprine | Flexeril,151
+Risperdal | Risperidone,151
+Chateal | Ethinyl estradiol / levonorgestrel,150
+Imitrex | Sumatriptan,149
+Adderall XR | Amphetamine / dextroamphetamine,149
+Ketorolac | Toradol,149
+Levocetirizine | Xyzal,148
+Buprenorphine | Butrans,147
+Modafinil | Provigil,145
+Hydroxyzine | Vistaril,144
+Diclofenac | Voltaren Gel,144
+Carisoprodol | Soma,143
+Alesse | Ethinyl estradiol / levonorgestrel,142
+Avelox | Moxifloxacin,141
+Bystolic | Nebivolol,139
+Metoclopramide | Reglan,139
+Adapalene | Differin,138
+Armour Thyroid | Thyroid desiccated,137
+Desogestrel / ethinyl estradiol | Reclipsen,136
+Movantik | Naloxegol,135
+Celebrex | Celecoxib,132
+Montelukast | Singulair,131
+Ethinyl estradiol / norethindrone | Generess Fe,130
+Infliximab | Remicade,130
+Acetaminophen / hydrocodone | Lortab,130
+Euflexxa | Sodium hyaluronate,130
+Beyaz | Drospirenone / ethinyl estradiol / levomefolate calcium,129
+Drospirenone / ethinyl estradiol | Ocella,127
+Miconazole | Monistat 3-Day Combination Pack,127
+Eluxadoline | Viberzi,124
+Acetaminophen / butalbital / caffeine | Fioricet,122
+Fetzima | Levomilnacipran,122
+Acamprosate | Campral,122
+Estarylla | Ethinyl estradiol / norgestimate,121
+Cryselle | Ethinyl estradiol / norgestrel,120
+Acetaminophen / hydrocodone | Vicodin,120
+Blisovi 24 Fe | Ethinyl estradiol / norethindrone,119
+Levothyroxine | Synthroid,119
+Ethinyl estradiol / levonorgestrel | Sronyx,118
+Eletriptan | Relpax,115
+Diclofenac | Voltaren,113
+Dexilant | Dexlansoprazole,111
+Citric acid / magnesium oxide / sodium picosulfate | Prepopik,111
+MiraLax | Polyethylene glycol 3350,110
+Aubra | Ethinyl estradiol / levonorgestrel,110
+Meloxicam | Mobic,109
+Guanfacine | Intuniv,109
+Leuprolide | Lupron Depot,108
+Ethinyl estradiol / levonorgestrel | LoSeasonique,108
+Ethinyl estradiol / levonorgestrel | Jolessa,106
+Delsym | Dextromethorphan,104
+Esomeprazole | Nexium,103
+Azithromycin | Zithromax,103
+Brexpiprazole | Rexulti,103
+Hyaluronan | Orthovisc,103
+Mirabegron | Myrbetriq,102
+Chlordiazepoxide | Librium,102
+Cetirizine | Zyrtec,102
+Carbamazepine | Tegretol,102
+Budesonide / formoterol | Symbicort,102
+Miconazole | Monistat 7-Day Combination Pack,101
+Magnesium hydroxide | Phillips' Milk of Magnesia,101
+Stelara | Ustekinumab,101
+Doxepin | Silenor,101
+Methylphenidate | Ritalin,100
+Rivaroxaban | Xarelto,100
+Levitra | Vardenafil,99
+Copaxone | Glatiramer,99
+Efinaconazole | Jublia,99
+Solifenacin | VESIcare,97
+Bupropion | Wellbutrin SR,97
+Medroxyprogesterone | Provera,95
+Acetaminophen / codeine | Tylenol with Codeine #3,94
+Claravis | Isotretinoin,94
+Maxalt | Rizatriptan,93
+Atripla | Efavirenz / emtricitabine / tenofovir,91
+Requip | Ropinirole,90
+Atarax | Hydroxyzine,90
+Axiron | Testosterone,88
+Mirapex | Pramipexole,88
+Miconazole | Monistat 7,88
+Nora-Be | Norethindrone,88
+Testim | Testosterone,87
+Minocycline | Solodyn,87
+Aleve | Naproxen,86
+Camrese | Ethinyl estradiol / levonorgestrel,85
+Lamisil | Terbinafine,85
+Hydroxychloroquine | Plaquenil,84
+Naproxen / sumatriptan | Treximet,84
+Jolivette | Norethindrone,84
+Naltrexone | Vivitrol,84
+Benicar | Olmesartan,84
+Opana | Oxymorphone,83
+Chlorpheniramine / hydrocodone | Tussionex Pennkinetic,83
+Brimonidine | Mirvaso,83
+Norethindrone | Ortho Micronor,82
+Lacosamide | Vimpat,82
+Tizanidine | Zanaflex,82
+Buprenorphine | Subutex,82
+Lifitegrast | Xiidra,82
+Omalizumab | Xolair,81
+Bismuth subcitrate potassium / metronidazole / tetracycline | Pylera,81
+Ethinyl estradiol / levonorgestrel | Portia,81
+Diflucan | Fluconazole,81
+Hylan g-f 20 | Synvisc-One,80
+Desogestrel / ethinyl estradiol | Kariva,80
+Diclegis | Doxylamine / pyridoxine,80
+Guaifenesin | Mucinex,80
+Phenergan | Promethazine,80
+Advair Diskus | Fluticasone / salmeterol,79
+MS Contin | Morphine,79
+AndroGel | Testosterone,79
+Crestor | Rosuvastatin,79
+Bupropion | Zyban,79
+Rapaflo | Silodosin,78
+Ethinyl estradiol / norethindrone | Microgestin Fe 1.5 / 30,77
+Opana ER | Oxymorphone,77
+Fluvoxamine | Luvox,77
+Cobicistat / elvitegravir / emtricitabine / tenofovir | Stribild,77
+Metaxalone | Skelaxin,76
+Cariprazine | Vraylar,76
+Natalizumab | Tysabri,74
+Lialda | Mesalamine,74
+Ivermectin | Soolantra,73
+Invega | Paliperidone,73
+Ethinyl estradiol / norgestimate | Tri-Lo-Sprintec,73
+Flonase | Fluticasone,73
+Aftera | Levonorgestrel,73
+Ulipristal | ella,71
+Sodium oxybate | Xyrem,71
+Dexedrine | Dextroamphetamine,71
+Duragesic | Fentanyl,70
+Orlistat | Xenical,70
+Dabigatran | Pradaxa,70
+Alli | Orlistat,70
+Drospirenone / ethinyl estradiol | Zarah,70
+Deplin | L-methylfolate,69
+Abacavir / dolutegravir / lamivudine | Triumeq,69
+Byetta | Exenatide,69
+Bentyl | Dicyclomine,68
+Scopolamine | Transderm-Scop,68
+Fingolimod | Gilenya,68
+Azelastine / fluticasone | Dymista,67
+Ethinyl estradiol / norethindrone | Taytulla,65
+Fentanyl | Fentanyl Transdermal System,65
+Depakote ER | Divalproex sodium,65
+Denosumab | Prolia,65
+Clindamycin / tretinoin | Ziana,65
+Biaxin | Clarithromycin,65
+Blisovi Fe 1 / 20 | Ethinyl estradiol / norethindrone,64
+Amlodipine | Norvasc,64
+Benzaclin | Benzoyl peroxide / clindamycin,64
+Breo Ellipta | Fluticasone / vilanterol,62
+Ceftriaxone | Rocephin,62
+Daytrana | Methylphenidate,62
+Ambien CR | Zolpidem,61
+Dexmethylphenidate | Focalin XR,61
+Lyza | Norethindrone,61
+Benzonatate | Tessalon Perles,61
+Elmiron | Pentosan polysulfate sodium,60
+Zolmitriptan | Zomig,60
+Inderal | Propranolol,60
+Restoril | Temazepam,60
+Allegra | Fexofenadine,60
+Maxalt-MLT | Rizatriptan,60
+Spiriva | Tiotropium,60
+Januvia | Sitagliptin,60
+Drospirenone / ethinyl estradiol / levomefolate calcium | Safyral,59
+Doryx | Doxycycline,59
+Ethinyl estradiol / norethindrone | Microgestin 1 / 20,58
+Golimumab | Simponi,58
+Oxcarbazepine | Trileptal,58
+Aspirin / butalbital / caffeine | Fiorinal,58
+Epclusa | Sofosbuvir / velpatasvir,58
+Diclofenac | Flector Patch,57
+Demerol | Meperidine,57
+Hydrocodone | Hysingla ER,57
+Oxybutynin | Oxytrol,55
+Acanya | Benzoyl peroxide / clindamycin,55
+Diovan | Valsartan,55
+Nucynta ER | Tapentadol,55
+Oxycodone | Roxicodone,55
+Cobicistat / elvitegravir / emtricitabine / tenofovir alafenamide | Genvoya,55
+Dapagliflozin | Farxiga,55
+Drospirenone / ethinyl estradiol | Loryna,54
+Dexmethylphenidate | Focalin,54
+"Afrezza | Insulin inhalation, rapid acting",54
+Forteo | Teriparatide,54
+Ramelteon | Rozerem,53
+Compazine | Prochlorperazine,53
+Buprenorphine / naloxone | Zubsolv,53
+Leuprolide | Lupron,53
+Amlodipine / olmesartan | Azor,53
+Pantoprazole | Protonix,52
+Lansoprazole | Prevacid,52
+Ampyra | Dalfampridine,52
+Eflornithine | Vaniqa,52
+Mesalamine | Pentasa,52
+Empagliflozin | Jardiance,51
+Anafranil | Clomipramine,51
+Lidocaine | Lidoderm,50
+Dilantin | Phenytoin,50
+Ethinyl estradiol / norgestimate | Ortho Cyclen,50
+Estrace Vaginal Cream | Estradiol,50
+Cozaar | Losartan,50
+Diethylpropion | Tenuate,50
+Antabuse | Disulfiram,50
+Complera | Emtricitabine / rilpivirine / tenofovir,50
+Belbuca | Buprenorphine,49
+Asacol | Mesalamine,49
+Levothyroxine | Tirosint,49
+Cephalexin | Keflex,49
+Alprazolam | Xanax XR,49
+Fastin | Phentermine,48
+Azelaic acid | Finacea,48
+Fluocinolone / hydroquinone / tretinoin | Tri-Luma,48
+Pazopanib | Votrient,47
+Parnate | Tranylcypromine,47
+Atorvastatin | Lipitor,47
+Hydroxyprogesterone | Makena,47
+Anastrozole | Arimidex,47
+Retin-A | Tretinoin,46
+Catapres | Clonidine,46
+Azathioprine | Imuran,46
+Dexbrompheniramine / pseudoephedrine | Drixoral Cold and Allergy,46
+Apixaban | Eliquis,45
+Ethinyl estradiol / levonorgestrel | Quasense,45
+Lysteda | Tranexamic acid,45
+Clomid | Clomiphene,45
+Methocarbamol | Robaxin,45
+Amoxicillin / clarithromycin / lansoprazole | Prevpac,45
+Fluoxetine / olanzapine | Symbyax,45
+Bunavail | Buprenorphine / naloxone,44
+Levonorgestrel | Next Choice,44
+Ethinyl estradiol / norethindrone | Junel Fe 1.5 / 30,43
+Metoprolol | Toprol-XL,43
+Sonata | Zaleplon,43
+Aciphex | Rabeprazole,43
+Kadian | Morphine,43
+Evolocumab | Repatha,42
+Ethinyl estradiol / ethynodiol | Zovia,42
+Rifaximin | Xifaxan,42
+Nicoderm CQ | Nicotine,42
+Plecanatide | Trulance,42
+Dienogest / estradiol | Natazia,42
+Femara | Letrozole,42
+Sumatriptan | Sumavel DosePro,41
+Zonegran | Zonisamide,41
+Livalo | Pitavastatin,41
+Cosentyx | Secukinumab,41
+Nasacort | Triamcinolone,41
+Conjugated estrogens | Premarin,41
+Amrix | Cyclobenzaprine,41
+Cyclosporine | Restasis,40
+Errin | Norethindrone,40
+Afrin | Oxymetazoline,40
+Acetazolamide | Diamox,40
+Cefdinir | Omnicef,40
+Sofosbuvir | Sovaldi,39
+Embeda | Morphine / naltrexone,39
+Insulin degludec | Tresiba,39
+Acetaminophen / oxycodone | Endocet,39
+Azithromycin | Azithromycin Dose Pack,39
+Benadryl | Diphenhydramine,39
+Amlodipine / valsartan | Exforge,39
+Mometasone | Nasonex,39
+Hydrocodone / ibuprofen | Vicoprofen,39
+Albuterol | ProAir RespiClick,38
+Nature-Throid | Thyroid desiccated,38
+Ethinyl estradiol / levonorgestrel | Falmina,38
+Chlordiazepoxide / clidinium | Librax,38
+Doxycycline | Oracea,38
+Butorphanol | Stadol,38
+Hydrocodone | Zohydro ER,38
+Daliresp | Roflumilast,37
+Reclast | Zoledronic acid,37
+Dofetilide | Tikosyn,37
+Neupro | Rotigotine,37
+Fesoterodine | Toviaz,37
+Elocon | Mometasone,37
+Nardil | Phenelzine,37
+Colesevelam | Welchol,36
+Ethinyl estradiol / norethindrone | Necon 1 / 35,36
+Atralin | Tretinoin,36
+Ondansetron | Zofran ODT,36
+Frova | Frovatriptan,36
+Ranexa | Ranolazine,36
+Avanafil | Stendra,36
+Dulera | Formoterol / mometasone,36
+Bonine | Meclizine,35
+Ivermectin | Sklice,35
+Carvedilol | Coreg,35
+Clopidogrel | Plavix,35
+Ezetimibe | Zetia,35
+Glucophage | Metformin,35
+Camila | Norethindrone,35
+Metadate CD | Methylphenidate,35
+Beclomethasone | Qvar,34
+Doxylamine | Unisom SleepTabs,34
+Hylan g-f 20 | Synvisc,34
+Imiquimod | Zyclara,34
+Aldara | Imiquimod,34
+Desogestrel / ethinyl estradiol | Viorele,34
+Arthrotec | Diclofenac / misoprostol,34
+Betamethasone / calcipotriene | Taclonex,34
+Janumet | Metformin / sitagliptin,34
+Desyrel | Trazodone,34
+Denavir | Penciclovir,33
+Ethinyl estradiol / norethindrone | Gildess Fe 1.5 / 30,33
+Tofacitinib | Xeljanz,33
+Dimenhydrinate | Dramamine,33
+Ethinyl estradiol / levonorgestrel | Seasonale,33
+Methylnaltrexone | Relistor,33
+Febuxostat | Uloric,32
+Paroxetine | Paxil CR,32
+Ceftin | Cefuroxime,32
+Methadone | Methadose,32
+Exalgo | Hydromorphone,32
+Estradiol | Yuvafem,32
+Goserelin | Zoladex,32
+Efudex | Fluorouracil,32
+Claritin-D | Loratadine / pseudoephedrine,31
+Erlotinib | Tarceva,31
+Ciprodex | Ciprofloxacin / dexamethasone,31
+Avinza | Morphine,31
+Doxycycline | Monodox,30
+Invega Sustenna | Paliperidone,30
+Tramadol | Ultram ER,30
+Omeprazole | Prilosec,30
+Elidel | Pimecrolimus,30
+Midazolam | Versed,30
+Cataflam | Diclofenac,30
+GoLYTELY | Polyethylene glycol 3350 with electrolytes,29
+Dimethyl fumarate | Tecfidera,29
+Bontril Slow Release | Phendimetrazine,29
+Actos | Pioglitazone,29
+Furosemide | Lasix,29
+Bisacodyl | Dulcolax Laxative,29
+Ixekizumab | Taltz,29
+Chlorpromazine | Thorazine,29
+Brisdelle | Paroxetine,29
+Avonex | Interferon beta-1a,29
+Clobetasol | Clobex,28
+Gleevec | Imatinib,28
+Elbasvir / grazoprevir | Zepatier,28
+Methadone | Methadone Diskets,28
+Homatropine / hydrocodone | Hycodan,28
+Diclofenac | Zipsor,28
+Cheratussin AC | Codeine / guaifenesin,28
+Crisaborole | Eucrisa,28
+Levothyroxine | Levoxyl,28
+Desogestrel / ethinyl estradiol | Velivet,28
+Atropine / diphenoxylate | Lomotil,27
+Aubagio | Teriflunomide,27
+Estradiol | Estring,27
+Avapro | Irbesartan,27
+Naprosyn | Naproxen,27
+Methocarbamol | Robaxin-750,27
+Nortriptyline | Pamelor,27
+Homatropine / hydrocodone | Hydromet,27
+Linagliptin | Tradjenta,27
+CellCept | Mycophenolate mofetil,26
+Ethinyl estradiol / norethindrone | Tarina Fe 1 / 20,26
+Nabumetone | Relafen,26
+Amnesteem | Isotretinoin,26
+Haldol | Haloperidol,26
+Dexlansoprazole | Kapidex,26
+Neulasta | Pegfilgrastim,26
+Almotriptan | Axert,25
+Alprostadil | Edex,25
+Fleet Enema | Sodium biphosphate / sodium phosphate,25
+Micardis | Telmisartan,25
+Pramoxine | Proctofoam,25
+Cambia | Diclofenac,25
+Ranitidine | Zantac 150,25
+Ethinyl estradiol / norgestimate | Previfem,25
+Desogen | Desogestrel / ethinyl estradiol,25
+Alirocumab | Praluent,25
+Senna | Senokot,25
+MetroGel-Vaginal | Metronidazole,24
+Avodart | Dutasteride,24
+Aliskiren | Tekturna,24
+Emsam | Selegiline,24
+Niacin | Niaspan,24
+Abatacept | Orencia,24
+Acetaminophen / tramadol | Ultracet,24
+Clindamycin / tretinoin | Veltin,24
+Protopic | Tacrolimus,24
+Benicar HCT | Hydrochlorothiazide / olmesartan,24
+Indocin | Indomethacin,24
+Acetaminophen / oxycodone | Roxicet,23
+Levonorgestrel | My Way,23
+Nalbuphine | Nubain,23
+Ashlyna | Ethinyl estradiol / levonorgestrel,23
+Linezolid | Zyvox,23
+Atovaquone / proguanil | Malarone,23
+Ranitidine | Zantac,23
+Fortesta | Testosterone,23
+Insulin glargine | Lantus,23
+Bisacodyl | Correctol,23
+Nicotine | Nicotrol Inhaler,23
+Benadryl Allergy | Diphenhydramine,23
+Carafate | Sucralfate,23
+Estradiol | Vivelle-Dot,23
+Colchicine | Colcrys,22
+Staxyn | Vardenafil,22
+Estradiol | Vagifem,22
+Sodium hyaluronate | Supartz,22
+Phenazopyridine | Pyridium,22
+Gardasil | Human papillomavirus vaccine,22
+Certolizumab | Cimzia,22
+Esomeprazole / naproxen | Vimovo,22
+Boniva | Ibandronate,22
+Ethinyl estradiol / norgestimate | Tri-Linyah,22
+Budeprion XL | Bupropion,22
+Tegaserod | Zelnorm,22
+Carbamazepine | Tegretol XR,22
+Advil | Ibuprofen,22
+Omeprazole / sodium bicarbonate | Zegerid,22
+Kerydin | Tavaborole,22
+Alprostadil | Muse,22
+Rituxan | Rituximab,21
+Atropine / hyoscyamine / phenobarbital / scopolamine | Donnatal,21
+Advil Cold and Sinus | Ibuprofen / pseudoephedrine,21
+Dronabinol | Marinol,21
+Chlorzoxazone | Lorzone,21
+Dupilumab | Dupixent,21
+Fanapt | Iloperidone,21
+Adzenys XR-ODT | Amphetamine,21
+Amphetamine | Evekeo,21
+Emetrol | Phosphorated carbohydrate solution,21
+Desoxyn | Methamphetamine,21
+Macrodantin | Nitrofurantoin,20
+Ethinyl estradiol / norethindrone | Nortrel 1 / 35,20
+Arava | Leflunomide,20
+Atenolol | Tenormin,20
+Amerge | Naratriptan,20
+Entyvio | Vedolizumab,20
+Androderm | Testosterone,20
+Prograf | Tacrolimus,20
+Diphenhydramine | Sominex,20
+Interferon beta-1a | Rebif,20
+Angeliq | Drospirenone / estradiol,20
+Climara | Estradiol,20
+Alcaftadine | Lastacaft,20
+Fycompa | Perampanel,20
+Imitrex Statdose | Sumatriptan,19
+Alosetron | Lotronex,19
+Icosapent | Vascepa,19
+Darifenacin | Enablex,19
+Dolophine | Methadone,19
+Gabapentin enacarbil | Horizant,19
+SMZ-TMP DS | Sulfamethoxazole / trimethoprim,19
+Septra DS | Sulfamethoxazole / trimethoprim,19
+Amlodipine / benazepril | Lotrel,19
+Fluticasone | Veramyst,19
+Brilinta | Ticagrelor,19
+Diprivan | Propofol,19
+Aricept | Donepezil,19
+Sanctura | Trospium,19
+Halcion | Triazolam,19
+Adapalene / benzoyl peroxide | Epiduo Forte,19
+Phenazopyridine | Uricalm,18
+Diovan HCT | Hydrochlorothiazide / valsartan,18
+Ibrance | Palbociclib,18
+Dutasteride / tamsulosin | Jalyn,18
+Carbidopa / levodopa | Sinemet,18
+Kenalog-40 | Triamcinolone,18
+Ethinyl estradiol / norethindrone | Loestrin 21 1 / 20,18
+Fluoxetine | Sarafem,18
+Dihydroergotamine | Migranal,18
+Avastin | Bevacizumab,18
+Belimumab | Benlysta,18
+Dronedarone | Multaq,18
+Cytomel | Liothyronine,18
+Anoro Ellipta | Umeclidinium / vilanterol,18
+Ditropan | Oxybutynin,18
+Progesterone | Prometrium,18
+Alfuzosin | Uroxatral,18
+Amoxicillin | Amoxil,18
+Carac | Fluorouracil,18
+Apriso | Mesalamine,18
+Olopatadine | Patanol,18
+Budesonide | Entocort EC,18
+Insulin detemir | Levemir,17
+Sunitinib | Sutent,17
+Baclofen | Lioresal,17
+Clonidine | Kapvay,17
+Zoledronic acid | Zometa,17
+Ethinyl estradiol / levonorgestrel | Lessina,17
+Ethinyl estradiol / levonorgestrel | Levlen,17
+Minoxidil | Rogaine,17
+Olanzapine | Zyprexa Zydis,17
+Acetaminophen / aspirin / caffeine | Excedrin,17
+Tindamax | Tinidazole,17
+Commit | Nicotine,17
+Claritin | Loratadine,17
+Astepro | Azelastine,17
+Actemra | Tocilizumab,17
+Acyclovir | Zovirax Cream,17
+Estradiol | Femring,17
+MetroGel | Metronidazole,16
+Bactroban | Mupirocin,16
+Acidophilus | Lactobacillus acidophilus,16
+Detrol | Tolterodine,16
+Diclofenac | Pennsaid,16
+Benzoyl peroxide / clindamycin | Onexton,16
+Fenofibric acid | Trilipix,16
+Simvastatin | Zocor,16
+Doxy 100 | Doxycycline,16
+Ezetimibe / simvastatin | Vytorin,16
+Acetaminophen / diphenhydramine | Tylenol PM,16
+Carbamazepine | Epitol,16
+Acetaminophen / butalbital / caffeine / codeine | Fioricet with Codeine,16
+Hiprex | Methenamine,16
+Estradiol | Estradiol Patch,16
+Propafenone | Rythmol SR,16
+Nilotinib | Tasigna,16
+Climara Pro | Estradiol / levonorgestrel,16
+Clonazepam | Klonopin Wafer,16
+Metamucil | Psyllium,16
+Lithium | Lithobid,16
+Capecitabine | Xeloda,16
+Cartia XT | Diltiazem,15
+Amphetamine / dextroamphetamine | Mydayis,15
+Aldactone | Spironolactone,15
+Orap | Pimozide,15
+Pneumococcal 13-valent vaccine | Prevnar 13,15
+Amaryl | Glimepiride,15
+Desogestrel / ethinyl estradiol | Ortho-Cept,15
+Hydrochlorothiazide / losartan | Hyzaar,15
+Mestinon | Pyridostigmine,15
+Detrol LA | Tolterodine,15
+Estradiol | Evamist,15
+Miconazole | Monistat 1-Day or Night Combination Pack,15
+Albuterol | ProAir HFA,15
+Acetaminophen / hydrocodone | Vicodin ES,15
+Insulin glargine | Lantus Solostar,15
+Hytrin | Terazosin,15
+Insulin glargine | Toujeo,15
+Ethinyl estradiol / norgestimate | TriNessa Lo,15
+Azurette | Desogestrel / ethinyl estradiol,15
+Bepotastine | Bepreve,15
+Mefenamic acid | Ponstel,15
+Creon | Pancrelipase,15
+Amlodipine / hydrochlorothiazide / olmesartan | Tribenzor,15
+Methylin | Methylphenidate,15
+Olopatadine | Pataday,15
+Oxycodone | Xtampza ER,15
+Phenylephrine | Vicks Sinex Nasal Spray (old formulation),15
+Actonel | Risedronate,14
+Emollients | EpiCeram,14
+Azilsartan medoxomil | Edarbi,14
+Aggrenox | Aspirin / dipyridamole,14
+Norflex | Orphenadrine,14
+Exelon | Rivastigmine,14
+Nivolumab | Opdivo,14
+Minocin | Minocycline,14
+Actiq | Fentanyl,14
+Ethinyl estradiol / levonorgestrel | Lybrel,14
+Allegra-D 24 Hour | Fexofenadine / pseudoephedrine,14
+Kombiglyze XR | Metformin / saxagliptin,14
+Bisoprolol / hydrochlorothiazide | Ziac,14
+Magnesium hydroxide | Milk of Magnesia,14
+Naprelan | Naproxen,14
+Imodium | Loperamide,14
+Entresto | Sacubitril / valsartan,14
+Coumadin | Warfarin,14
+Methylphenidate | Quillivant XR,14
+Keppra XR | Levetiracetam,14
+Duexis | Famotidine / ibuprofen,14
+Acetaminophen / hydrocodone | Lorcet 10 / 650,13
+Cafergot | Caffeine / ergotamine,13
+Kenalog-10 | Triamcinolone,13
+Alendronate | Fosamax,13
+Acyclovir | Zovirax,13
+Albuterol | Ventolin,13
+Leuprolide | Lupron Depot-PED,13
+Acetaminophen / oxycodone | Tylox,13
+Naloxone / pentazocine | Talwin Nx,13
+Albuterol / ipratropium | Combivent,13
+Ethinyl estradiol / levonorgestrel | Vienva,13
+Septra | Sulfamethoxazole / trimethoprim,13
+Norethindrone | Sharobel,13
+Onglyza | Saxagliptin,13
+Chlorpheniramine / hydrocodone / pseudoephedrine | Zutripro,13
+Alvesco | Ciclesonide,13
+Cleocin | Clindamycin,13
+Emtricitabine / tenofovir | Truvada,13
+Moxifloxacin | Vigamox,13
+Conjugated estrogens / medroxyprogesterone | Prempro,13
+Medrol Dosepak | Methylprednisolone,13
+Effient | Prasugrel,13
+Dasatinib | Sprycel,13
+Diclofenac | Zorvolex,13
+Aromasin | Exemestane,13
+Nefazodone | Serzone,13
+Tazarotene | Tazorac,13
+Decadron | Dexamethasone,13
+Famciclovir | Famvir,13
+Afinitor | Everolimus,12
+Diphenhydramine | Simply Sleep,12
+Zolmitriptan | Zomig-ZMT,12
+Methyl salicylate | Salonpas Pain Patch,12
+Aprepitant | Emend,12
+Dextromethorphan / quinidine | Nuedexta,12
+Flecainide | Tambocor,12
+Isentress | Raltegravir,12
+Memantine | Namenda,12
+Guaifenesin / pseudoephedrine | Mucinex D Maximum Strength,12
+GaviLyte-G | Polyethylene glycol 3350 with electrolytes,12
+Fenofibrate | TriCor,12
+Oxazepam | Serax,12
+Fentanyl | Subsys,12
+Fentanyl | Fentora,12
+Desogestrel / ethinyl estradiol | Mircette,12
+Omeprazole | Prilosec OTC,12
+Calcipotriene | Dovonex,12
+Hizentra | Immune globulin subcutaneous,12
+Acetaminophen | Tylenol,12
+Olodaterol / tiotropium | Stiolto Respimat,12
+Benzonatate | Tessalon,12
+Imipramine | Tofranil,12
+Carbamazepine | Carbatrol,12
+Acetaminophen / butalbital / caffeine | Esgic-Plus,12
+Nicorette | Nicotine,12
+Astelin | Azelastine,12
+Minipress | Prazosin,12
+Etodolac | Lodine,12
+Bromfed DM | Brompheniramine / dextromethorphan / pseudoephedrine,12
+Alprazolam | Niravam,12
+Ibuprofen | Motrin,12
+Hydrocodone / ibuprofen | Reprexain,12
+Abiraterone | Zytiga,12
+Aspirin / butalbital / caffeine / codeine | Fiorinal with Codeine,12
+Methylin ER | Methylphenidate,11
+Dalmane | Flurazepam,11
+Azo-Standard | Phenazopyridine,11
+Bismuth subsalicylate | Pepto-Bismol,11
+Finasteride | Propecia,11
+Oxymetazoline | Rhofade,11
+Olopatadine | Patanase,11
+Cyclafem 1 / 35 | Ethinyl estradiol / norethindrone,11
+Ethinyl estradiol / norethindrone | Ortho-Novum 7 / 7 / 7,11
+Carbidopa / levodopa | Rytary,11
+Chlor-Trimeton | Chlorpheniramine,11
+Brimonidine / timolol | Combigan,11
+Ryzolt | Tramadol,11
+Albuterol | Ventolin HFA,11
+Amethia | Ethinyl estradiol / levonorgestrel,11
+Ethinyl estradiol / levonorgestrel | Trivora,11
+Azilsartan medoxomil / chlorthalidone | Edarbyclor,11
+Ethinyl estradiol / norgestimate | Tri-Estarylla,11
+Asmanex Twisthaler | Mometasone,11
+Hydrochlorothiazide / telmisartan | Micardis HCT,11
+Ketorolac | Sprix,11
+Aflibercept | Eylea,11
+Delsym 12 Hour Cough Relief | Dextromethorphan,11
+Dolutegravir | Tivicay,11
+Aclidinium | Tudorza Pressair,11
+Ocular lubricant | Systane,11
+Hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium biphosphate | Uribel,11
+Naphazoline | Privine,11
+Kenalog | Triamcinolone,11
+Cefprozil | Cefzil,11
+Ethinyl estradiol / norgestrel | Lo / Ovral,11
+Feldene | Piroxicam,11
+Ibrutinib | Imbruvica,11
+Cyanocobalamin | Vitamin B12,11
+Aspirin / butalbital / caffeine | Butalbital Compound,11
+Levalbuterol | Xopenex,11
+Itraconazole | Sporanox,11
+Imodium A-D | Loperamide,11
+Albiglutide | Tanzeum,11
+Lopressor | Metoprolol,11
+Tramadol | Ultram ODT,10
+Budesonide | Uceris,10
+Cardizem | Diltiazem,10
+Tioconazole | Vagistat-1,10
+Clobetasol | Olux,10
+Empagliflozin / linagliptin | Glyxambi,10
+Ethinyl estradiol / norethindrone | Larin Fe 1 / 20,10
+Ethinyl estradiol / norethindrone | Femcon Fe,10
+Amphetamine | Dyanavel XR,10
+Depo-Medrol | Methylprednisolone,10
+"Multivitamin, prenatal | Prenatal Plus",10
+Balsalazide | Colazal,10
+Azacitidine | Vidaza,10
+Sulfasalazine | Sulfazine,10
+NP Thyroid | Thyroid desiccated,10
+Enoxaparin | Lovenox,10
+Bromocriptine | Parlodel,10
+Inderal LA | Propranolol,10
+Hyoscyamine | Levsin,10
+Methylphenidate | Ritalin LA,10
+Clarifoam EF | Sulfacetamide sodium / sulfur,10
+Aspirin / carisoprodol | Soma Compound,10
+Keytruda | Pembrolizumab,10
+Nostrilla | Oxymetazoline,10
+Chloral hydrate | Somnote,10
+Advil Liqui-Gels | Ibuprofen,10
+Ketorolac | Toradol IV / IM,10
+Tetrahydrozoline / zinc sulfate | Visine Totality Multi-Symptom Relief,10
+Analpram-HC | Hydrocortisone / pramoxine,10
+Pegasys | Peginterferon alfa-2a,10
+Metoprolol | Metoprolol Tartrate,9
+Ambrisentan | Letairis,9
+Aptiom | Eslicarbazepine,9
+Altabax | Retapamulin,9
+Actifed | Pseudoephedrine / triprolidine,9
+Aluminum chloride hexahydrate | Xerac AC,9
+Megace | Megestrol,9
+Ethinyl estradiol / norethindrone | Mibelas 24 Fe,9
+Ethinyl estradiol / norethindrone | Loestrin Fe 1 / 20,9
+Ethinyl estradiol / norethindrone | Ortho-Novum 1 / 35,9
+Naphazoline / pheniramine | Opcon-A,9
+Clorazepate | Tranxene,9
+Lisinopril | Prinivil,9
+Lisinopril | Zestril,9
+EnteraGam | Immune globulin oral,9
+Altace | Ramipril,9
+Epinephrine | Primatene Mist,9
+Albuterol / ipratropium | Combivent Respimat,9
+Glipizide | Glucotrol,9
+Treprostinil | Tyvaso,9
+Ospemifene | Osphena,9
+Lotemax | Loteprednol,9
+Lexiscan | Regadenoson,9
+Ciclesonide | Omnaris,9
+Acetaminophen / butalbital / caffeine | Esgic,9
+Caffeine | NoDoz,9
+Isotretinoin | Zenatane,9
+Daclatasvir | Daklinza,9
+Aplenzin | Bupropion,9
+Diphenhydramine | Unisom SleepGels,9
+"FluMist | Influenza virus vaccine, live, trivalent",9
+Imdur | Isosorbide mononitrate,8
+Asacol HD | Mesalamine,8
+Cetuximab | Erbitux,8
+Cabergoline | Dostinex,8
+Cevimeline | Evoxac,8
+Latanoprost | Xalatan,8
+Mysoline | Primidone,8
+Edluar | Zolpidem,8
+Ionamin | Phentermine,8
+"CitraNatal 90 DHA | Multivitamin, prenatal",8
+Testopel | Testosterone,8
+Ethinyl estradiol / norethindrone | Junel 1 / 20,8
+Cyred | Desogestrel / ethinyl estradiol,8
+Tenofovir | Viread,8
+Chloraseptic Sore Throat Spray | Phenol,8
+Fluocinonide | Lidex,8
+Dasabuvir / ombitasvir / paritaprevir / ritonavir | Viekira Pak,8
+Catapres-TTS | Clonidine,8
+Niacin / simvastatin | Simcor,8
+Dilaudid-HP | Hydromorphone,8
+Ethinyl estradiol / levonorgestrel | Marlissa,8
+Altavera | Ethinyl estradiol / levonorgestrel,8
+Flovent | Fluticasone,8
+Canasa | Mesalamine,8
+Fluvoxamine | Luvox CR,8
+Clozapine | Clozaril,8
+Antivert | Meclizine,8
+Acetaminophen / hydrocodone | Vicodin HP,8
+Bextra | Valdecoxib,8
+Insulin aspart | Novolog,8
+Penicillin VK | Penicillin v potassium,8
+CombiPatch | Estradiol / norethindrone,8
+Bazedoxifene / conjugated estrogens | Duavee,8
+Ethinyl estradiol / norgestrel | Lo / Ovral-28,8
+Lucentis | Ranibizumab,8
+Nexavar | Sorafenib,8
+Ethinyl estradiol / norgestimate | Mono-Linyah,8
+Bioflavonoids | Limbrel,8
+Methylprednisolone | Solu-Medrol,8
+Calan SR | Verapamil,8
+Gas-X | Simethicone,8
+Revatio | Sildenafil,8
+FreshKote | Ocular lubricant,8
+Nasacort Allergy 24HR | Triamcinolone,8
+Sanctura XR | Trospium,8
+Lorazepam | Lorazepam Intensol,8
+Jentadueto | Linagliptin / metformin,8
+Dextroamphetamine | Zenzedi,8
+Biafine | Emollients,8
+Biaxin XL | Clarithromycin,8
+Depo-Provera Contraceptive | Medroxyprogesterone,7
+Mestranol / norethindrone | Necon 1 / 50,7
+Cefixime | Suprax,7
+Benzphetamine | Didrex,7
+Gefitinib | Iressa,7
+Temodar | Temozolomide,7
+Ketoconazole | Xolegel,7
+Alyacen 1 / 35 | Ethinyl estradiol / norethindrone,7
+Ethinyl estradiol / norethindrone | Ovcon 35,7
+Acyclovir | Sitavig,7
+Avonex Pen | Interferon beta-1a,7
+Midodrine | ProAmatine,7
+Lenalidomide | Revlimid,7
+GaviLyte-N | Polyethylene glycol 3350 with electrolytes,7
+DDAVP | Desmopressin,7
+Cylert | Pemoline,7
+Cinacalcet | Sensipar,7
+Eligard | Leuprolide,7
+Acetaminophen / codeine | Tylenol with Codeine #4,7
+Clindamycin | Clindesse,7
+Acetaminophen / caffeine / dihydrocodeine | Panlor SS,7
+Indocin SR | Indomethacin,7
+Esterified estrogens / methyltestosterone | Estratest H.S.,7
+Doxycycline | Vibramycin,7
+Artane | Trihexyphenidyl,7
+Difluprednate | Durezol,7
+Drospirenone / ethinyl estradiol | Nikki,7
+D.H.E. 45 | Dihydroergotamine,7
+Lacrisert | Ocular lubricant,7
+Eribulin | Halaven,7
+Botox Cosmetic | OnabotulinumtoxinA,7
+Lariam | Mefloquine,7
+Naloxone | Narcan Injection,7
+Mesalamine | Salofalk,7
+Cordran Tape | Flurandrenolide,7
+Coal tar | Psoriasin,7
+Budeprion SR | Bupropion,7
+Nitroglycerin | Rectiv,7
+Acitretin | Soriatane,7
+Naltrexone | Revia,7
+Acetaminophen / butalbital / caffeine | Dolgic Plus,7
+Pravachol | Pravastatin,7
+Bimatoprost | Lumigan,7
+Foradil Aerolizer | Formoterol,7
+Estrace | Estradiol,7
+Dextromethorphan / promethazine | Promethazine DM,7
+Deltasone | Prednisone,7
+Darvon | Propoxyphene,7
+Docetaxel | Taxotere,7
+Asthmanefrin | Racepinephrine,7
+Risperdal Consta | Risperidone,7
+Mirtazapine | Remeron SolTab,7
+Atrovent | Ipratropium,7
+Diethylpropion | Tenuate Dospan,7
+Caffeine | Vivarin,7
+Depakene | Valproic acid,7
+Olopatadine | Pazeo,7
+Allegra-D 12 Hour | Fexofenadine / pseudoephedrine,7
+Hyoscyamine | Levsin SL,7
+Cardizem CD | Diltiazem,6
+Bicalutamide | Casodex,6
+Perphenazine | Trilafon,6
+Albuterol | Proventil,6
+Gabapentin | Gralise,6
+OsmoPrep | Sodium biphosphate / sodium phosphate,6
+Glucophage XR | Metformin,6
+Intermezzo | Zolpidem,6
+Zolpidem | Zolpimist,6
+Caffeine / ergotamine | Migergot,6
+Megace ES | Megestrol,6
+CamreseLo | Ethinyl estradiol / levonorgestrel,6
+Diphenhydramine | Nytol,6
+Ethinyl estradiol / norethindrone | Nortrel 7 / 7 / 7,6
+Balziva | Ethinyl estradiol / norethindrone,6
+Aptensio XR | Methylphenidate,6
+Amlodipine / telmisartan | Twynsta,6
+Klor-Con | Potassium chloride,6
+NeutraSal | Saliva substitutes,6
+Benzamycin | Benzoyl peroxide / erythromycin,6
+Dexamethasone / tobramycin | TobraDex,6
+Incivek | Telaprevir,6
+Lactaid | Lactase,6
+Golimumab | Simponi Aria,6
+Fosfomycin | Monurol,6
+Desogestrel / ethinyl estradiol | Enskyce,6
+Jakafi | Ruxolitinib,6
+Cyclizine | Marezine,6
+Fentanyl | Sublimaze,6
+Albuterol | Proventil HFA,6
+Felbamate | Felbatol,6
+Famotidine | Pepcid,6
+Desoximetasone | Topicort,6
+Aspirin / caffeine / orphenadrine | Norgesic,6
+Pentazocine | Talwin,6
+Alprostadil | Caverject Impulse,6
+Anaprox | Naproxen,6
+Humalog KwikPen | Insulin lispro,6
+Ethinyl estradiol / norethindrone | femhrt,6
+Beclomethasone | QNASL,6
+Benztropine | Cogentin,6
+Ethinyl estradiol / ethynodiol | Zovia 1 / 35,6
+Stelazine | Trifluoperazine,6
+Mesalamine | Rowasa,6
+Risperdal M-Tab | Risperidone,6
+Azelaic acid | Azelex,6
+Halobetasol | Ultravate,6
+Pseudoephedrine | Sudafed Congestion,6
+Clobazam | Onfi,6
+Opium | Paregoric,6
+Oleptro | Trazodone,6
+Octreotide | Sandostatin,6
+Acyclovir | Zovirax Ointment,6
+Avandia | Rosiglitazone,6
+Condylox | Podofilox,6
+Gelnique | Oxybutynin,6
+Cyclessa | Desogestrel / ethinyl estradiol,6
+Carvedilol | Coreg CR,6
+Flagyl ER | Metronidazole,6
+Dextromethorphan / guaifenesin | Mucinex DM,6
+Habitrol | Nicotine,6
+Diazepam | Diazepam Intensol,6
+Ethinyl estradiol / norgestrel | Ogestrel-28,6
+Methergine | Methylergonovine,6
+Dyazide | Hydrochlorothiazide / triamterene,6
+Alprazolam | Alprazolam Intensol,6
+Lamisil AT | Terbinafine,6
+Acthar | Corticotropin,6
+Allegra Allergy | Fexofenadine,6
+Acetaminophen / chlorpheniramine | Coricidin HBP Cold & Flu,6
+Azilect | Rasagiline,6
+Humatrope | Somatropin,6
+Paclitaxel | Taxol,6
+MetroCream | Metronidazole,5
+ClearLax | Polyethylene glycol 3350,5
+Lovaza | Omega-3 polyunsaturated fatty acids,5
+Acetaminophen / dextromethorphan / doxylamine / pseudoephedrine | Vicks Nyquil D Cold and Flu Nighttime Relief,5
+Claritin-D 24 Hour | Loratadine / pseudoephedrine,5
+Cefpodoxime | Vantin,5
+Activella | Estradiol / norethindrone,5
+Hydrocodone / pseudoephedrine | Rezira,5
+Florinef | Fludrocortisone,5
+Epoetin alfa | Procrit,5
+Loteprednol / tobramycin | Zylet,5
+Sotalol | Sotalol Hydrochloride AF,5
+Levothroid | Levothyroxine,5
+Faslodex | Fulvestrant,5
+Renvela | Sevelamer,5
+Ethinyl estradiol / norethindrone | Junel 1.5 / 30,5
+Ethinyl estradiol / norethindrone | Necon 7 / 7 / 7,5
+DesOwen | Desonide,5
+Cervidil | Dinoprostone,5
+Requip XL | Ropinirole,5
+Invega Trinza | Paliperidone,5
+"Duet DHA | Multivitamin, prenatal",5
+Atacand | Candesartan,5
+Hyoscyamine | Symax Duotab,5
+Chlorpheniramine / phenylephrine | Rynatan,5
+Cyclophosphamide | Cytoxan,5
+Minoxidil | Rogaine Women's,5
+Acetazolamide | Diamox Sequels,5
+Ethosuximide | Zarontin,5
+Acetaminophen / caffeine / dihydrocodeine | Trezix,5
+Arixtra | Fondaparinux,5
+Humalog | Insulin lispro,5
+Flovent HFA | Fluticasone,5
+Acetaminophen / caffeine / isometheptene mucate | Prodrin,5
+Dibucaine | Nupercainal,5
+Oxycodone | Roxicodone Intensol,5
+Emla | Lidocaine / prilocaine,5
+Advair HFA | Fluticasone / salmeterol,5
+Estradiol | Minivelle,5
+Urea | X-Viate,5
+Efavirenz | Sustiva,5
+Mepolizumab | Nucala,5
+Adcirca | Tadalafil,5
+Hydrocortisone | Locoid Lipocream,5
+Chlorpheniramine / hydrocodone | TussiCaps,5
+Guanfacine | Tenex,5
+Selexipag | Uptravi,5
+Insulin glargine | Toujeo Solostar,5
+Prandin | Repaglinide,5
+Silvadene | Silver sulfadiazine,5
+Nifedipine | Procardia,5
+Avalide | Hydrochlorothiazide / irbesartan,5
+Depo-Testosterone | Testosterone,5
+Factive | Gemifloxacin,5
+CoQ10 | Ubiquinone,5
+Florastor | Saccharomyces boulardii lyo,5
+Anaprox-DS | Naproxen,5
+Drospirenone / ethinyl estradiol | Vestura,5
+Clarinex | Desloratadine,5
+Natroba | Spinosad,5
+Desogestrel / ethinyl estradiol | Pimtrea,5
+Acetaminophen / diphenhydramine | Excedrin PM,5
+Dificid | Fidaxomicin,5
+Granisetron | Sancuso,5
+Carbidopa / entacapone / levodopa | Stalevo,5
+Medrol | Methylprednisolone,5
+Abilify Maintena | Aripiprazole,5
+Hydrea | Hydroxyurea,5
+Eskalith | Lithium,5
+Spiriva Respimat | Tiotropium,5
+Heather | Norethindrone,5
+Ocular lubricant | Systane Ultra,5
+Acetaminophen / aspirin / caffeine | Goody's Extra-Strength Headache Powders,5
+Doxepin | Sinequan,5
+Egrifta | Tesamorelin,5
+Banzel | Rufinamide,5
+Aygestin | Norethindrone,5
+Gatifloxacin | Zymar,5
+Budesonide | Pulmicort Flexhaler,5
+Conjugated estrogens | Premarin Vaginal,5
+Benzoyl peroxide | PanOxyl,5
+Ayr Saline Nasal | Sodium chloride,5
+Clocortolone | Cloderm,5
+EContra EZ | Levonorgestrel,5
+Cardura | Doxazosin,5
+Betaseron | Interferon beta-1b,5
+Aspirin / carisoprodol / codeine | Soma Compound with Codeine,5
+Desipramine | Norpramin,5
+Delzicol | Mesalamine,5
+ActoPlus Met | Metformin / pioglitazone,5
+Tofacitinib | Xeljanz XR,4
+Sumatriptan | Zecuity,4
+Imitrex Nasal | Sumatriptan,4
+Acetaminophen / propoxyphene | Darvocet A500,4
+Ethinyl estradiol / norethindrone | Junel Fe 24,4
+Capsaicin | Capzasin-HP,4
+Gris-PEG | Griseofulvin,4
+Comtan | Entacapone,4
+Conjugated estrogens | Enjuvia,4
+Clobetasol | Temovate,4
+Immune globulin subcutaneous | Vivaglobin,4
+Desmopressin | Stimate,4
+Amiodarone | Cordarone,4
+Acetaminophen / pseudoephedrine | Ornex,4
+Gemcitabine | Gemzar,4
+Krystexxa | Pegloticase,4
+Acetaminophen / butalbital | Bupap,4
+Acetaminophen / chlorpheniramine / phenylephrine | Alka-Seltzer Plus Cold,4
+Mebaral | Mephobarbital,4
+Adoxa | Doxycycline,4
+Lidocaine | Lidocaine Viscous,4
+Lidocaine | RectiCare,4
+Qualaquin | Quinine,4
+Thyroid desiccated | WP Thyroid,4
+Cutivate | Fluticasone,4
+Aveed | Testosterone,4
+Addyi | Flibanserin,4
+Bicillin L-A | Penicillin g benzathine,4
+Phenazopyridine | Uristat,4
+Abraxane | Paclitaxel protein-bound,4
+Acetaminophen / oxycodone | Xartemis XR,4
+Bisacodyl / polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride | HalfLytely and Bisacodyl,4
+Calmoseptine | Menthol / zinc oxide,4
+Acetaminophen / codeine | Tylenol with Codeine,4
+Chlorpheniramine / dextromethorphan | Coricidin HBP Cough & Cold,4
+Fluoxetine | Prozac Weekly,4
+Bontril PDM | Phendimetrazine,4
+Levalbuterol | Xopenex HFA,4
+Bronkaid | Ephedrine / guaifenesin,4
+Clinoril | Sulindac,4
+Thyroid desiccated | Westhroid,4
+Amethia Lo | Ethinyl estradiol / levonorgestrel,4
+Gabapentin | Gabarone,4
+Miconazole / zinc oxide | Vusion,4
+Pantoprazole | Protonix IV,4
+Dramamine II | Meclizine,4
+Calcium carbonate | Tums Regular Strength,4
+Iron sucrose | Venofer,4
+Cenestin | Conjugated estrogens,4
+Morphine | Oramorph SR,4
+Ethinyl estradiol / norgestimate | Tri-Lo-Estarylla,4
+Hydrocortisone | Proctosol-HC,4
+Alprostadil | Caverject,4
+Cosopt | Dorzolamide / timolol,4
+Acetaminophen | Tylenol 8 Hour,4
+InnoPran XL | Propranolol,4
+Calcitriol | Vectical,4
+Basaglar | Insulin glargine,4
+Ibuprofen | Motrin IB,4
+AbobotulinumtoxinA | Dysport,4
+Hydrocortisone / pramoxine | Pramosone,4
+Ketoprofen | Orudis KT,4
+Belviq XR | Lorcaserin,4
+"Exubera | Insulin inhalation, rapid acting",4
+Budesonide | Pulmicort Turbuhaler,4
+Provenge | Sipuleucel-T,4
+Clotrimazole | Mycelex Troche,4
+Dextromethorphan / guaifenesin / phenylephrine | Mucinex Fast-Max Severe Congestion & Cough,4
+Ethinyl estradiol / norgestimate | Tri-Lo-Marzia,4
+Tafluprost | Zioptan,4
+Aspirin | Bayer Aspirin,4
+Corgard | Nadolol,4
+Levonorgestrel | Take Action,4
+Daypro | Oxaprozin,4
+Doxylamine | Sleep Aid,4
+Nitroglycerin | Nitrostat,4
+Pseudoephedrine | Sudafed 24-Hour,4
+Degarelix | Firmagon,4
+Cyclobenzaprine | Fexmid,4
+Nexafed Nasal Decongestant | Pseudoephedrine,4
+Incruse Ellipta | Umeclidinium,4
+Budesonide | Rhinocort Aqua,4
+Carbamazepine | Equetro,4
+Alemtuzumab | Lemtrada,4
+Calan | Verapamil,4
+Evista | Raloxifene,4
+Aranesp | Darbepoetin alfa,4
+Dexamethasone / neomycin / polymyxin b | Neo-Poly-Dex,4
+Dapagliflozin / metformin | Xigduo XR,4
+Anakinra | Kineret,4
+Lomaira | Phentermine,4
+Hydrochlorothiazide / triamterene | Maxzide,4
+Herceptin | Trastuzumab,4
+Aliskiren / hydrochlorothiazide | Tekturna HCT,4
+Absorica | Isotretinoin,4
+Tarka | Trandolapril / verapamil,4
+C1 esterase inhibitor (human) | Cinryze,4
+Firazyr | Icatibant,4
+Hydrochlorothiazide / lisinopril | Zestoretic,4
+Aspirin / oxycodone | Percodan,4
+Pin-X | Pyrantel,4
+BenzEFoam | Benzoyl peroxide,4
+Arformoterol | Brovana,4
+Claritin-D 12 Hour | Loratadine / pseudoephedrine,4
+Buproban | Bupropion,4
+Diclofenac | Solaraze,4
+Diclofenac | Voltaren-XR,4
+Aspirin / caffeine / orphenadrine | Norgesic Forte,4
+Riboflavin | Vitamin B2,4
+Nifedical XL | Nifedipine,4
+Betamethasone / calcipotriene | Taclonex Scalp,4
+Humulin R U-500 (Concentrated) | Insulin regular,4
+Cholestyramine | Questran,4
+OxyIR | Oxycodone,4
+Vemurafenib | Zelboraf,4
+EpiPen | Epinephrine,4
+Fluphenazine | Prolixin,4
+Amlodipine / hydrochlorothiazide / valsartan | Exforge HCT,4
+Elestrin | Estradiol,4
+Navane | Thiothixene,4
+Levo-Dromoran | Levorphanol,3
+Fluorouracil | Tolak,3
+Metronidazole | Vandazole,3
+Gabitril | Tiagabine,3
+Isocarboxazid | Marplan,3
+Atelvia | Risedronate,3
+Capsaicin | Zostrix,3
+Ivermectin | Stromectol,3
+Azo Urinary Pain Relief | Phenazopyridine,3
+Fleet Phospho Soda | Sodium biphosphate / sodium phosphate,3
+Baclofen | Gablofen,3
+Gemfibrozil | Lopid,3
+Drospirenone / ethinyl estradiol / levomefolate calcium | Rajani,3
+PEG-3350 with Electolytes | Polyethylene glycol 3350 with electrolytes,3
+Brodalumab | Siliq,3
+Aristocort | Triamcinolone,3
+Cardura XL | Doxazosin,3
+Chlorambucil | Leukeran,3
+Urso | Ursodiol,3
+Betamethasone / calcipotriene | Enstilar,3
+Blisovi Fe 1.5 / 30 | Ethinyl estradiol / norethindrone,3
+Ethinyl estradiol / norethindrone | Gildess 1 / 20,3
+Ethinyl estradiol / norethindrone | Microgestin 1.5 / 30,3
+Boudreaux Butt Paste | Zinc oxide,3
+Florinef Acetate | Fludrocortisone,3
+GenTeal | Ocular lubricant,3
+Maxaron Forte | Multivitamin with iron,3
+Tigan | Trimethobenzamide,3
+Adriamycin | Doxorubicin,3
+Baclofen | Lioresal Intrathecal,3
+Pramoxine | Sarna Sensitive,3
+Propafenone | Rythmol,3
+Lidocaine | Solarcaine Burn Relief,3
+Ergocalciferol | Vitamin D2,3
+Chlorzoxazone | Parafon Forte DSC,3
+Retin A Micro | Tretinoin,3
+GaviLyte-C | Polyethylene glycol 3350 with electrolytes,3
+NuLYTELY | Polyethylene glycol 3350 with electrolytes,3
+Desonide | Verdeso,3
+Collagenase clostridium histolyticum | Xiaflex,3
+Lamictal ODT | Lamotrigine,3
+Carbamide peroxide | Debrox,3
+Cedax | Ceftibuten,3
+Paroxetine | Pexeva,3
+AmLactin | Ammonium lactate,3
+Heme iron polypeptide | Proferrin-ES,3
+Levonorgestrel | Opcicon One-Step,3
+Qudexy XR | Topiramate,3
+Methscopolamine | Pamine,3
+Methscopolamine | Pamine Forte,3
+Olysio | Simeprevir,3
+Cetirizine / pseudoephedrine | Zyrtec-D,3
+Olodaterol | Striverdi Respimat,3
+Divigel | Estradiol,3
+Ciclopirox | Penlac Nail Lacquer,3
+Meperidine | Meperitab,3
+Cleocin HCl | Clindamycin,3
+Axid AR | Nizatidine,3
+Cortef | Hydrocortisone,3
+Chlorhexidine | Peridex,3
+Pramlintide | Symlin,3
+Cobicistat / darunavir | Prezcobix,3
+Docusate / senna | Senokot S,3
+Phenytek | Phenytoin,3
+Meprobamate | Miltown,3
+Ketotifen | Zaditor,3
+Cromolyn | Intal Inhaler,3
+Clindamax | Clindamycin,3
+Eltrombopag | Promacta,3
+Pentothal | Thiopental,3
+Chlorpheniramine / phenylephrine | R-Tanna,3
+Brimonidine / brinzolamide | Simbrinza,3
+Metolazone | Zaroxolyn,3
+Acticlate | Doxycycline,3
+Droperidol | Inapsine,3
+Cefditoren | Spectracef,3
+Crizotinib | Xalkori,3
+Benzocaine | Lanacane,3
+Cholestyramine | Questran Light,3
+Dextroamphetamine | Dextrostat,3
+Pancrelipase | Zenpep,3
+Insulin isophane / insulin regular | Novolin 70 / 30,3
+Levothyroxine | Unithroid,3
+Benazepril | Lotensin,3
+Insulin aspart / insulin aspart protamine | NovoLog Mix 70 / 30,3
+Lovastatin | Mevacor,3
+Prialt | Ziconotide,3
+Disopyramide | Norpace CR,3
+Acetaminophen / dichloralphenazone / isometheptene mucate | Epidrin,3
+Diflunisal | Dolobid,3
+Ingenol | Picato,3
+Cortizone-10 | Hydrocortisone,3
+Duramorph | Morphine,3
+Doral | Quazepam,3
+Buprenex | Buprenorphine,3
+Bupivacaine liposome | Exparel,3
+Insulin aspart | NovoLog FlexPen,3
+Mestinon Timespan | Pyridostigmine,3
+Citrate of Magnesia | Magnesium citrate,3
+Secobarbital | Seconal,3
+Secobarbital | Seconal Sodium,3
+Hypotears | Ocular lubricant,3
+Ilevro | Nepafenac,3
+Afrin Original | Oxymetazoline,3
+Cholestyramine | Prevalite,3
+Memantine | Namenda XR,3
+Pentoxifylline | Trental,3
+Nitroglycerin | Nitrolingual Pumpspray,3
+Apokyn | Apomorphine,3
+Ganciclovir | Zirgan,3
+Alrex | Loteprednol,3
+Hyaluronan | Monovisc,3
+Enfuvirtide | Fuzeon,3
+Bimatoprost | Latisse,3
+Econazole | Spectazole,3
+Children's Motrin | Ibuprofen,3
+Nifedipine | Procardia XL,3
+Dexamethasone | Dexamethasone Intensol,3
+Nitro-Bid | Nitroglycerin,3
+Omeprazole / sodium bicarbonate | Zegerid OTC,3
+Theophylline | Uniphyl,3
+Ketoconazole | Nizoral,3
+Ansaid | Flurbiprofen,3
+Abilify Discmelt | Aripiprazole,3
+Diphenhydramine | ZzzQuil,3
+Darunavir | Prezista,3
+Combivir | Lamivudine / zidovudine,3
+Cilostazol | Pletal,3
+Hydrocortisone / pramoxine | Proctofoam HC,3
+Jencycla | Norethindrone,3
+Maxair Autohaler | Pirbuterol,3
+Artemether / lumefantrine | Coartem,3
+Bisacodyl | Fleet Bisacodyl,3
+Ocular lubricant | Systane Balance,3
+Methylphenidate | Ritalin-SR,3
+Nicotine | Nicotrol NS,3
+Atropine / difenoxin | Motofen,3
+Azasite | Azithromycin,3
+Delatestryl | Testosterone,3
+Cyclosporine | Neoral,3
+Natpara | Parathyroid hormone,3
+Acetylcysteine | Mucomyst,3
+Alphagan P | Brimonidine,3
+Natesto | Testosterone,3
+Abacavir / lamivudine | Epzicom,3
+Glatiramer | Glatopa,3
+Cholecalciferol | Vitamin D3,3
+Ethinyl estradiol / norgestrel | Low-Ogestrel-21,3
+Budesonide | Rhinocort,3
+Nasacort AQ | Triamcinolone,3
+Iron polysaccharide | Niferex,3
+Bensal HP | Benzoic acid / salicylic acid,3
+Accolate | Zafirlukast,3
+Trelstar | Triptorelin,3
+Malathion | Ovide,3
+Oxycodone | Oxyfast,3
+Elestat | Epinastine,3
+Acetaminophen / caffeine | Excedrin Tension Headache,3
+Amitriptyline / chlordiazepoxide | Limbitrol DS,3
+Hyoscyamine / methenamine / methylene blue / sodium biphosphate | Uta,3
+Ferrous sulfate | Slow Fe,3
+Terazol | Terconazole,3
+Oxaydo | Oxycodone,3
+Children's Claritin Allergy | Loratadine,3
+Cromolyn | Intal,3
+Brompheniramine / dextromethorphan / phenylephrine | Dimetapp Children's Cold & Cough,3
+Relenza | Zanamivir,3
+Corticotropin | H.P. Acthar Gel,3
+Amoxicillin / clavulanate | Augmentin XR,3
+Gamunex | Immune globulin intravenous,3
+Mycophenolic acid | Myfortic,3
+Somatropin | Tev-Tropin,3
+Enzalutamide | Xtandi,3
+Ascomp with Codeine | Aspirin / butalbital / caffeine / codeine,3
+Botulinum toxin type b | Myobloc,3
+GlipiZIDE XL | Glipizide,3
+Empagliflozin / metformin | Synjardy,3
+Medroxyprogesterone | depo-subQ provera 104,2
+Diphenhydramine / hydrocortisone | HC-Derma-Pax,2
+Metronidazole | Rozex,2
+Metronidazole | Nuvessa,2
+Onzetra Xsail | Sumatriptan,2
+Bacitracin / neomycin / polymyxin b | Triple Antibiotic,2
+PEG3350 | Polyethylene glycol 3350,2
+Enulose | Lactulose,2
+Maraviroc | Selzentry,2
+Cardizem LA | Diltiazem,2
+Acrivastine / pseudoephedrine | Semprex-D,2
+Azo-Cranberry | Cranberry,2
+Estradiol | Vivelle,2
+Acetaminophen / pentazocine | Talacen,2
+Arnuity Ellipta | Fluticasone,2
+Dexamethasone | Ozurdex,2
+Travatan | Travoprost,2
+Estropipate | Ogen,2
+Ethinyl estradiol / norethindrone | Zenchent,2
+Nafarelin | Synarel,2
+Nilstat | Nystatin,2
+Atropine / diphenoxylate | Lonox,2
+Blephamide | Prednisolone / sulfacetamide sodium,2
+"Fluzone | Influenza virus vaccine, inactivated",2
+Capsaicin | Capzasin-P,2
+Capsaicin | Capzasin,2
+Nimodipine | Nimotop,2
+Denosumab | Xgeva,2
+Mycolog II | Nystatin / triamcinolone,2
+Acebutolol | Sectral,2
+Piperacillin / tazobactam | Zosyn,2
+Epoetin alfa | Epogen,2
+Aveeno | Emollients,2
+Norfloxacin | Noroxin,2
+Hyoscyamine | Hyosyne,2
+Acetaminophen | Vitapap,2
+Mirapex ER | Pramipexole,2
+Colace | Docusate,2
+Pilocarpine | Salagen,2
+Orapred | Prednisolone,2
+Bumetanide | Bumex,2
+Brethine | Terbutaline,2
+Carboplatin | Paraplatin,2
+Declomycin | Demeclocycline,2
+Desogestrel / ethinyl estradiol | Juleber,2
+Selenium sulfide | Selsun Blue,2
+Dorzolamide | Trusopt,2
+Ethinyl estradiol / norethindrone | Lomedia 24 Fe,2
+Ethinyl estradiol / norethindrone | Gildess 24 Fe,2
+Ethinyl estradiol / norethindrone | Gildess 1.5 / 30,2
+Dasetta 7 / 7 / 7 | Ethinyl estradiol / norethindrone,2
+Regorafenib | Stivarga,2
+Tretin-X | Tretinoin,2
+Mandelamine | Methenamine,2
+Arcalyst | Rilonacept,2
+Rosula | Sulfacetamide sodium / sulfur,2
+Enalapril | Vasotec,2
+Bifidobacterium infantis / lactobacillus acidophilus | Phillips Colon Health,2
+"Multivitamin, prenatal | Natelle One",2
+"Multivitamin, prenatal | Vitafol Ultra",2
+"Multivitamin, prenatal | Provida DHA",2
+"CitraNatal Assure | Multivitamin, prenatal",2
+"Multivitamin, prenatal | PreNexa",2
+Zostavax | Zoster vaccine live,2
+Colchicine / probenecid | Probenecid and Colchicine,2
+HyoMax SL | Hyoscyamine,2
+Lidocaine | Xylocaine Jelly,2
+Luminal | Phenobarbital,2
+Cesamet | Nabilone,2
+Minoxidil | Rogaine Men's Extra Strength,2
+Aldactazide | Hydrochlorothiazide / spironolactone,2
+Amethyst | Ethinyl estradiol / levonorgestrel,2
+Atrovent Nasal | Ipratropium,2
+Benzocaine | Orajel,2
+Colyte | Polyethylene glycol 3350 with electrolytes,2
+Coenzyme Q10 | Ubiquinone,2
+Allopurinol | Aloprim,2
+Amitriptyline / perphenazine | Triavil,2
+Finasteride | Proscar,2
+Cyklokapron | Tranexamic acid,2
+Alcortin A | Aloe vera / hydrocortisone / iodoquinol,2
+Sucroferric oxyhydroxide | Velphoro,2
+Buckleys Mixture | Dextromethorphan,2
+Fenofibrate | Lipofen,2
+Albuterol | Vospire ER,2
+Flavoxate | Urispas,2
+Ludiomil | Maprotiline,2
+Ammonium lactate | Lac-Hydrin,2
+Azasan | Azathioprine,2
+Moexipril | Univasc,2
+Benzoyl peroxide / sulfur | NuOx,2
+Boceprevir | Victrelis,2
+Alupent | Metaproterenol,2
+Mexiletine | Mexitil,2
+Ampicillin / sulbactam | Unasyn,2
+Alpha 1-proteinase inhibitor | Zemaira,2
+Acetaminophen / hydrocodone | Anexsia,2
+Ciclopirox | Loprox,2
+Bromfenac | Prolensa,2
+Butoconazole | Gynazole-1,2
+Axid | Nizatidine,2
+Hydrocortisone | Hydrocortone,2
+Chlorpheniramine / dextromethorphan / phenylephrine | Sildec-PE DM,2
+Isotretinoin | Myorisan,2
+Chlorhexidine | Periogard,2
+Rho (d) immune globulin | WinRho SDF,2
+Esomeprazole | Nexium 24HR,2
+Amiodarone | Pacerone,2
+Acetaminophen / oxycodone | Magnacet,2
+Barium sulfate | Readi-Cat 2,2
+Acetaminophen / oxycodone | Primlev,2
+Beclomethasone | Beconase AQ,2
+Bosentan | Tracleer,2
+Bacitracin / polymyxin b | Polysporin First Aid Antibiotic Ointment,2
+Albuterol / ipratropium | DuoNeb,2
+Phendiet | Phendimetrazine,2
+Betamethasone | Luxiq,2
+Azulfidine | Sulfasalazine,2
+Docusate / senna | Senna Plus,2
+Cleocin Ovules | Clindamycin,2
+Allantoin / camphor / phenol | Blistex,2
+Amoxicillin / clavulanate | Augmentin ES-600,2
+Opium | Opium Deodorized,2
+Ethinyl estradiol / levonorgestrel | Introvale,2
+Feraheme | Ferumoxytol,2
+Estraderm | Estradiol,2
+Barium sulfate | Readi-Cat,2
+Carbidopa / levodopa | Sinemet CR,2
+Alogliptin | Nesina,2
+Infumorph | Morphine,2
+Generlac | Lactulose,2
+Acetaminophen / pseudoephedrine | Sine-Off Maximum Strength,2
+Acetaminophen / aspirin | Excedrin Back & Body,2
+Fluocinolone | Synalar,2
+Niacin | Slo-Niacin,2
+Diastat | Diazepam,2
+Dramamine Less Drowsy | Meclizine,2
+Phentercot | Phentermine,2
+Biotene Mouthwash | Saliva substitutes,2
+Saliva substitutes | SalivaMAX,2
+Aquoral | Saliva substitutes,2
+Carbinoxamine | Palgic,2
+Erythrocin | Erythromycin,2
+Nystatin | Nystop,2
+Avandamet | Metformin / rosiglitazone,2
+B & O Supprettes | Belladonna / opium,2
+Clorazepate | Tranxene SD,2
+Danazol | Danocrine,2
+Amantadine | Symmetrel,2
+Norditropin | Somatropin,2
+Omacor | Omega-3 polyunsaturated fatty acids,2
+Altoprev | Lovastatin,2
+Nevirapine | Viramune,2
+Advil Cold and Sinus Liqui-Gels | Ibuprofen / pseudoephedrine,2
+Carmol 20 | Urea,2
+Histrelin | Supprelin LA,2
+Eovist | Gadoxetate disodium,2
+Terazol 7 | Terconazole,2
+Anucort-HC | Hydrocortisone,2
+Emtricitabine / rilpivirine / tenofovir alafenamide | Odefsey,2
+Conestat alfa | Ruconest,2
+Bexarotene | Targretin,2
+Follicle stimulating hormone | Gonal-f,2
+Cholestyramine | Cholestyramine Light,2
+Chlorpheniramine / methscopolamine / pseudoephedrine | VisRx Dose Pack,2
+Fleet Glycerin Suppositories Adult | Glycerin,2
+Gammagard | Immune globulin intravenous and subcutaneous,2
+Compoz Nighttime Sleep Aid | Diphenhydramine,2
+Amitriptyline / chlordiazepoxide | Limbitrol,2
+Aluminum hydroxide / magnesium hydroxide / simethicone | Gelusil,2
+Chorionic gonadotropin (hcg) | Pregnyl,2
+Fosrenol | Lanthanum carbonate,2
+Lesinurad | Zurampic,2
+Ketoprofen | Orudis,2
+Interferon alfa-2b | Intron A,2
+Filgrastim | Neupogen,2
+Esterified estrogens | Menest,2
+Elimite | Permethrin,2
+Alamast | Pemirolast,2
+Dextromethorphan | Robitussin CoughGels Long-Acting,2
+Iclusig | Ponatinib,2
+Afrin 4 Hour Extra Moisturizing | Phenylephrine,2
+Besifloxacin | Besivance,2
+Amlodipine / atorvastatin | Caduet,2
+Alavert D-12 Hour Allergy and Sinus | Loratadine / pseudoephedrine,2
+Rebetol | Ribavirin,2
+Interferon beta-1a | Rebif Rebidose,2
+Camphor / menthol | Tiger Balm,2
+Ocular lubricant | Tears Again,2
+Oxcarbazepine | Oxtellar XR,2
+Conjugated estrogens / medroxyprogesterone | Premphase,2
+Busulfan | Myleran,2
+Moxeza | Moxifloxacin,2
+Ocular lubricant | TheraTears,2
+Disopyramide | Norpace,2
+Bortezomib | Velcade,2
+Famotidine | Pepcid AC Chewable Tablets,2
+Calcitriol | Rocaltrol,2
+Elinest | Ethinyl estradiol / norgestrel,2
+Acetaminophen / diphenhydramine | Midol PM,2
+Theo-24 | Theophylline,2
+Nolvadex | Tamoxifen,2
+Caziant | Desogestrel / ethinyl estradiol,2
+Granisetron | Kytril,2
+Kemadrin | Procyclidine,2
+Humalog Mix 75 / 25 | Insulin lispro / insulin lispro protamine,2
+Prednisone | Sterapred DS,2
+Desyrel Dividose | Trazodone,2
+Hydroxyamphetamine / tropicamide | Paremyd,2
+Formoterol | Perforomist,2
+Oxymetazoline | Vicks Sinex 12-Hour Decongestant Nasal Spray,2
+Cimetidine | Tagamet,2
+Felodipine | Plendil,2
+Cytotec | Misoprostol,2
+Acetaminophen / diphenhydramine / phenylephrine | Sudafed PE Severe Cold,2
+Auranofin | Ridaura,2
+Verapamil | Verelan,2
+Verapamil | Verelan PM,2
+RadiaPlexRx | Sodium hyaluronate,2
+Antihemophilic factor / von willebrand factor | Humate-P,2
+Macitentan | Opsumit,2
+Coal tar | Cutar,2
+Dextromethorphan / guaifenesin | Robitussin Cough + Chest Congestion DM,2
+Aventyl Hydrochloride | Nortriptyline,2
+Codeine / guaifenesin | Iophen-C NR,2
+Aricept ODT | Donepezil,2
+Peginterferon beta-1a | Plegridy,2
+Anti-Diarrheal | Loperamide,2
+Budesonide | Pulmicort Respules,2
+Dermatop | Prednicarbate,2
+Selegiline | Zelapar,2
+Cromolyn | Gastrocrom,2
+Kaletra | Lopinavir / ritonavir,2
+Lamictal XR | Lamotrigine,2
+Halcinonide | Halog,2
+Nutropin | Somatropin,2
+A / B Otic | Antipyrine / benzocaine,2
+Panitumumab | Vectibix,2
+Chlorpheniramine / pseudoephedrine | Deconamine,2
+Prednisone | Rayos,2
+Deoxycholic acid | Kybella,2
+Naftifine | Naftin,2
+Oasis Tears | Ocular lubricant,2
+Ketoconazole | Nizoral Topical,2
+Gadavist | Gadobutrol,2
+Deblitane | Norethindrone,2
+Sulfamethoxazole / trimethoprim | Sulfatrim,2
+Bacitracin / neomycin / polymyxin b | Neosporin,2
+Flagyl IV | Metronidazole,2
+Guaifenesin | Mucinex Maximum Strength,2
+Etravirine | Intelence,2
+Buspirone | Vanspar,2
+Coal tar | MG217 Medicated Tar,2
+Fabior | Tazarotene,2
+Epoprostenol | Flolan,2
+Ketoconazole | Nizoral A-D,2
+Fluoroplex | Fluorouracil,2
+Acetaminophen / propoxyphene | Darvocet-N 50,2
+Crotamiton | Eurax,2
+Eskalith-CR | Lithium,2
+Oxiconazole | Oxistat,2
+Brivaracetam | Briviact,2
+Doans Pills Extra Strength | Magnesium salicylate,2
+Kionex | Sodium polystyrene sulfonate,2
+Auryxia | Ferric citrate,2
+Ephedrine / guaifenesin | Primatene,2
+Dextromethorphan / guaifenesin / pseudoephedrine | Maxifed DM,2
+Hydroxyzine | Hyzine,2
+Acetaminophen / caffeine / magnesium salicylate | KneeRelief,2
+Anacin | Aspirin / caffeine,2
+Ditropan XL | Oxybutynin,2
+Codimal DM | Dextromethorphan / phenylephrine / pyrilamine,2
+Humulin N | Insulin isophane,2
+Acetaminophen / propoxyphene | Balacet,2
+Chlorcyclizine / phenylephrine | Dallergy,2
+Senna | Senna Lax,2
+Phenylephrine | Prefrin,1
+Demadex | Torsemide,1
+Fenoprofen | Nalfon,1
+Metronidazole | Noritate,1
+Alsuma | Sumatriptan,1
+Hydrocodone / ibuprofen | Ibudone,1
+Clarinex-D 12 Hour | Desloratadine / pseudoephedrine,1
+Azopt | Brinzolamide,1
+Nembutal Sodium | Pentobarbital,1
+Chloramphenicol | Chloromycetin,1
+Edecrin | Ethacrynic acid,1
+Calci-Chew | Calcium carbonate,1
+Dilt-XR | Diltiazem,1
+Diltiazem | Tiazac,1
+Benzoyl peroxide / hydrocortisone | Vanoxide-HC,1
+Dynacin | Minocycline,1
+Topiramate | Trokendi XR,1
+Innohep | Tinzaparin,1
+Adalat CC | Nifedipine,1
+Alavert | Loratadine,1
+Acetylcysteine | Mucomyst-10,1
+Glyset | Miglitol,1
+Clobetasol | Olux-E,1
+Terazol 3 | Terconazole,1
+Atazanavir | Reyataz,1
+Cisplatin | Platinol,1
+Belladonna | Belladonna Tincture,1
+Fletchers Castoria | Senna,1
+Fluoride | Pro-Den Rx,1
+Mercaptopurine | Purinethol,1
+Methitest | Methyltestosterone,1
+Piperonyl butoxide / pyrethrins | RID,1
+Norvir | Ritonavir,1
+Temsirolimus | Torisel,1
+Acetaminophen / aspirin / caffeine | Goody's Extra-Strength Headache Powders | Goody's Headache Powders,1
+Acetaminophen / aspirin / caffeine / salicylamide | Levacet,1
+Capsaicin | Qutenza,1
+Capsaicin | Capsin,1
+Capsaicin | Trixaicin HP,1
+Capsaicin | Zostrix Diabetic Foot Pain,1
+Fludara | Fludarabine,1
+Ciclodan | Ciclopirox,1
+Hyaluronidase | Hylenex,1
+Hexachlorophene | pHisoHex,1
+Acuvail | Ketorolac,1
+Acular LS | Ketorolac,1
+Acetaminophen / pamabrom / pyrilamine | Premsyn PMS,1
+Neostigmine | Prostigmin Bromide,1
+Metoclopramide | Metozolv ODT,1
+Afrin Sinus | Oxymetazoline,1
+Benzocaine | Cepacol Dual Relief Sore Throat,1
+Iohexol | Omnipaque 350,1
+Protriptyline | Vivactil,1
+All Day Allergy | Cetirizine,1
+Naropin Polyamp | Ropivacaine,1
+Clobetasol | Embeline,1
+Desogestrel / ethinyl estradiol | Emoquette,1
+Accupril | Quinapril,1
+Topiragen | Topiramate,1
+Lymphoseek | Tilmanocept,1
+Betapace | Sotalol,1
+Betapace AF | Sotalol,1
+Aerobid | Flunisolide,1
+Rilutek | Riluzole,1
+Copegus | Ribavirin,1
+Vancocin | Vancomycin,1
+Timolol | Timoptic,1
+Desonate | Desonide,1
+Chondroitin / glucosamine | Osteo Bi-Flex,1
+Hi-Vegi-Lip | Pancreatin,1
+Mephyton | Phytonadione,1
+Adalimumab | Enbrel | Etanercept | Humira,1
+Menopur | Menotropins,1
+MCT | Medium chain triglycerides,1
+Methotrexate | Otrexup,1
+Aquavite-E | Vitamin e,1
+DermaZinc Shampoo | Pyrithione zinc,1
+Anusol-HC Suppositories | Hydrocortisone,1
+Mellaril | Thioridazine,1
+Acetaminophen / phenyltoloxamine | Lagesic,1
+Azmacort | Triamcinolone,1
+Aristospan | Triamcinolone,1
+Saizen | Somatropin,1
+Urso Forte | Ursodiol,1
+FiberCon | Polycarbophil,1
+Hydroquinone | Melpaque HP,1
+Atenolol / chlorthalidone | Tenoretic 50,1
+Aluminum hydroxide / magnesium hydroxide / simethicone | Mylanta,1
+Ethinyl estradiol / norethindrone | Pirmella 1 / 35,1
+Ethinyl estradiol / norethindrone | Loestrin Fe 1.5 / 30,1
+Dasetta 1 / 35 | Ethinyl estradiol / norethindrone,1
+Ethinyl estradiol / norethindrone | Larin Fe 1.5 / 30,1
+Ethinyl estradiol / norethindrone | Loestrin 21 1.5 / 30,1
+Cyclafem 7 / 7 / 7 | Ethinyl estradiol / norethindrone,1
+Ethinyl estradiol / norethindrone | Larin 24 Fe,1
+Ethinyl estradiol / norethindrone | Philith,1
+Triple Paste | Zinc oxide,1
+Dextroamphetamine | ProCentra,1
+Rolapitant | Varubi,1
+Naphazoline / pheniramine | Visine-A,1
+Bendroflumethiazide / nadolol | Corzide 80 / 5,1
+Phentermine | Zantryl,1
+Salicylic acid / sulfur | Sebulex,1
+Fostex Medicated | Salicylic acid / sulfur,1
+Pernox | Salicylic acid / sulfur,1
+Albendazole | Albenza,1
+Benzoyl peroxide | PanOxyl 10% Acne Foaming Wash,1
+Avar LS Cleanser | Sulfacetamide sodium / sulfur,1
+Cymbalta | Duloxetine | Lyrica | Pregabalin,1
+Co-trimoxazole | Sulfamethoxazole / trimethoprim,1
+Benzocaine | Solarcaine First Aid Medicated Spray,1
+Hyoscyamine / methenamine / methylene blue / phenyl salicylate | Urised,1
+Antihemophilic factor | Nuwiq,1
+"Multivitamin, prenatal | Vitafol-OB+DHA",1
+Alka-Seltzer Plus Cold Formula Sparkling Original Effervescent Tablets | Aspirin / chlorpheniramine / phenylephrine,1
+EnLyte | Multivitamin with iron,1
+Ferralet 90 | Multivitamin with iron,1
+Integra | Multivitamin with iron,1
+Integra F | Multivitamin with iron,1
+Diazoxide | Proglycem,1
+"Multivitamin, prenatal | OB Complete Gold",1
+"Multivitamin, prenatal | Prenatabs FA",1
+"Multivitamin, prenatal | PR Natal 400",1
+"Multivitamin, prenatal | Neevo DHA",1
+"Multivitamin, prenatal | Tandem DHA",1
+"Concept DHA | Multivitamin, prenatal",1
+Fulvicin U / F | Griseofulvin,1
+Istodax | Romidepsin,1
+Extina | Ketoconazole,1
+Adempas | Riociguat,1
+Capsaicin / menthol / methyl salicylate | Medrox,1
+DDAVP Rhinal Tube | Desmopressin,1
+Cerefolin NAC | Multivitamin,1
+Pramoxine | Prax,1
+Miconazole | Zeasorb-AF,1
+"Biotin | Hair, Skin & Nails",1
+Alefacept | Amevive,1
+Midodrine | Orvaten,1
+BiDil | Hydralazine / isosorbide dinitrate,1
+LMX 4 | Lidocaine,1
+LMX 5 | Lidocaine,1
+Lidocaine | Medi-Quik Spray,1
+Chlorpheniramine / phenylephrine | Ed A-Hist,1
+Fansidar | Pyrimethamine / sulfadoxine,1
+Immune globulin intravenous | Privigen,1
+Avita | Tretinoin,1
+HyoMax | Hyoscyamine,1
+Acetaminophen / diphenhydramine | Headache Relief PM,1
+Cuvitru | Immune globulin subcutaneous,1
+Mylanta Gas | Simethicone,1
+Polyethylene glycol 3350 with electrolytes | TriLyte,1
+Lactaid Ultra | Lactase,1
+Aspirin / meprobamate | Micrainin,1
+Acetaminophen / phenyltoloxamine | Myophen,1
+Briellyn | Ethinyl estradiol / norethindrone,1
+Diphenidol | Vontrol,1
+Glecaprevir / pibrentasvir | Mavyret,1
+DynaCirc CR | Isradipine,1
+Antara | Fenofibrate,1
+Ibuprofen | Motrin Infant Drops,1
+Insulin glulisine | Insulin isophane / insulin regular | Insulin regular | Octreotide | ReliOn / Novolin 70 / 30 | Sandostatin | Sandostatin LAR Depot,1
+Bosulif | Bosutinib,1
+Dimenhydrinate | Travel-Eze,1
+Alahist LQ | Diphenhydramine / phenylephrine,1
+Hydroquinone | Melquin HP,1
+Benzoyl peroxide | Oxy-10,1
+Capmist DM | Dextromethorphan / guaifenesin / pseudoephedrine,1
+Anturol | Oxybutynin,1
+Chlorpheniramine | Wal-finate,1
+Calcitonin | Miacalcin,1
+M-Zole 3 | Miconazole,1
+Micon 7 | Miconazole,1
+Miconazole | Zeasorb-AF Drying Gel,1
+Ethotoin | Peganone,1
+Doribax | Doripenem,1
+Capex | Fluocinolone,1
+Clinpro 5000 | Fluoride,1
+Alpha 1-proteinase inhibitor | Prolastin-C,1
+Acnex | Salicylic acid,1
+Tretinoin | Vesanoid,1
+Leader Nicotine Polacrilex | Nicotine,1
+Rifadin | Rifampin,1
+Calcium acetate | PhosLo,1
+Diflorasone | Psorcon E,1
+Diflorasone | Psorcon,1
+Amiloride | Midamor,1
+Ciclopirox | Pedipirox-4,1
+Ciclopirox | Penlac,1
+Abstral | Fentanyl,1
+Fentanyl | Lazanda,1
+Chondroitin / glucosamine | Cosamin DS,1
+Chondroitin / glucosamine | Schiff Move Free,1
+Pomalidomide | Pomalyst,1
+Ethinyl estradiol / levonorgestrel | Lillow,1
+Bisacodyl | Feen-A-Mint,1
+Benadryl Allergy Sinus | Diphenhydramine / pseudoephedrine,1
+Azelastine | Optivar,1
+Cortenema | Hydrocortisone,1
+Ala-Quin | Clioquinol / hydrocortisone,1
+Chlorpheniramine / dextromethorphan / pseudoephedrine | Maxichlor PSE DM,1
+Ecallantide | Kalbitor,1
+Midostaurin | Rydapt,1
+Rosac | Sulfacetamide sodium / sulfur,1
+Adipost | Phendimetrazine,1
+Esomeprazole | Nexium IV,1
+Pramlintide | SymlinPen 60,1
+Epivir | Lamivudine,1
+Epivir-HBV | Lamivudine,1
+"FluMist Quadrivalent | Influenza virus vaccine, live, trivalent",1
+Methacholine | Provocholine,1
+Iron polysaccharide | ProFe,1
+Homatropine / hydrocodone | Tussigon,1
+Desoximetasone | Topicort LP,1
+Hydromorphone | Palladone,1
+Mekinist | Trametinib,1
+Pyridoxine | Vitamin B6,1
+Carfilzomib | Kyprolis,1
+Omega-3 polyunsaturated fatty acids | TheraTears Nutrition,1
+Dabrafenib | Tafinlar,1
+Fluoride | Prevident 5000 Plus,1
+Calcium carbonate | Tums Smoothies,1
+Collagenase | Collagenase Santyl,1
+Ery-Tab | Erythromycin,1
+Clindagel | Clindamycin,1
+Acetaminophen / hydrocodone | Maxidone,1
+Acetaminophen / hydrocodone | Lorcet,1
+BenzEFoam Ultra | Benzoyl peroxide,1
+Corn Huskers Lotion | Emollients,1
+Docusate | Dulcolax Stool Softener,1
+Docusate | Enemeez Mini,1
+Lansoprazole | Prevacid OTC,1
+Cisapride | Propulsid,1
+Nplate | Romiplostim,1
+Lansoprazole | Prevacid SoluTab,1
+Ethinyl estradiol / levonorgestrel | Larissia,1
+Gabapentin | Tramadol,1
+Cyclogyl | Cyclopentolate,1
+Glucose | Insta-Glucose,1
+Benemid | Probenecid,1
+Acetaminophen / caffeine / dihydrocodeine | Panlor DC,1
+Estazolam | Prosom,1
+Aldesleukin | Proleukin,1
+Isotretinoin | Sotret,1
+Barium sulfate | Volumen,1
+Barium sulfate | Smoothie Readi-Cat 2,1
+Camptosar | Irinotecan,1
+Valcyte | Valganciclovir,1
+Loratadine / pseudoephedrine | Loratadine-D 24 Hour,1
+Prascion RA | Sulfacetamide sodium / sulfur,1
+Aristocort A | Triamcinolone,1
+Doc-Q-Lax | Docusate / senna,1
+BeneFix | Coagulation factor ix,1
+Fluocinolone | Retisert,1
+Esterified estrogens / methyltestosterone | Estratest,1
+Eletone | Emollients,1
+Menactra | Meningococcal conjugate vaccine,1
+Dyrenium | Triamterene,1
+Derma-Smoothe / FS (Scalp) | Fluocinolone,1
+Fluocinolone | Synalar Ointment,1
+Altretamine | Hexalen,1
+Cetaphil Lotion | Emollients,1
+Crinone | Progesterone,1
+Calcitonin | Fortical,1
+Saliva substitutes | Salivart,1
+Aspirin / caffeine / salicylamide | BC Fast Pain Relief,1
+Aspirin | Bayer Children's Aspirin,1
+Ethinyl estradiol / ethynodiol | Zovia 1 / 50,1
+Acetaminophen / hydrocodone | Halcion | Lortab | Triazolam,1
+Acetaminophen / hydrocodone | Xodol,1
+AirDuo Respiclick | Fluticasone / salmeterol,1
+B3-500-Gr | Niacin,1
+Afrin NoDrip Sinus | Oxymetazoline,1
+Calcitonin | Miacalcin Nasal,1
+Salicylic acid / urea | Salvax Duo,1
+Depakote Sprinkles | Divalproex sodium,1
+Hetlioz | Tasimelteon,1
+Cerezyme | Imiglucerase,1
+Moban | Molindone,1
+Chorionic gonadotropin (hcg) | Ovidrel,1
+MVI Adult | Multivitamin,1
+Nutraplus | Urea,1
+Rea Lo 40 | Urea,1
+Kerafoam | Urea,1
+Alimta | Pemetrexed,1
+Tobramycin | Tobrex,1
+Fosinopril | Monopril,1
+Ex-Lax Maximum Relief Formula | Senna,1
+Imotil | Loperamide,1
+Ativan | Lorazepam | Sertraline | Zoloft,1
+Hydrochlorothiazide | Microzide,1
+Eplerenone | Inspra,1
+Cosopt PF | Dorzolamide / timolol,1
+Cinqair | Reslizumab,1
+Ertaczo | Sertaconazole,1
+Acetaminophen / phenylephrine | Excedrin Sinus Headache,1
+Gadopentetate dimeglumine | Magnevist,1
+Benzoyl peroxide / salicylic acid | Inova 4 / 1,1
+Naloxone / oxycodone | Targiniq ER,1
+Vancocin HCl | Vancomycin,1
+Bismuth subgallate | Devrom,1
+Hydrocortisone | Westcort,1
+Levonorgestrel | Plan B | Plan B One-Step,1
+Dextromethorphan / guaifenesin | Mucinex DM Maximum Strength,1
+Ovace Plus | Sulfacetamide sodium,1
+Grifulvin V | Griseofulvin,1
+Plexion Cleanser | Sulfacetamide sodium / sulfur,1
+Iron polysaccharide | Poly Iron,1
+Galantamine | Razadyne ER,1
+Lincocin | Lincomycin,1
+Midol Extended Relief | Naproxen,1
+Gamunex-C | Immune globulin intravenous and subcutaneous,1
+Pramoxine / zinc oxide | Tronolane Anesthetic for Hemorrhoids,1
+Choline salicylate / magnesium salicylate | Trilisate,1
+Butabarbital | Butisol Sodium,1
+ConZip | Tramadol,1
+Ethinyl estradiol / norethindrone | Wera,1
+Ethinyl estradiol / norethindrone | Norinyl 1+35,1
+Avar | Sulfacetamide sodium / sulfur,1
+Levophed | Norepinephrine,1
+Furadantin | Nitrofurantoin,1
+Estradiol / norethindrone | Mimvey,1
+Acetaminophen / dexbrompheniramine / pseudoephedrine | Drixoral Cold / Flu,1
+Acetaminophen | Tylenol Arthritis Pain,1
+Betamethasone | Diprolene AF,1
+Remodulin | Treprostinil,1
+Aller-Ease | Fexofenadine,1
+Angiomax | Bivalirudin,1
+Afatinib | Gilotrif,1
+Amoxicillin | Moxatag,1
+Travatan Z | Travoprost,1
+Alocril | Nedocromil,1
+Ketoprofen | Oruvail,1
+Folotyn | Pralatrexate,1
+Edoxaban | Savaysa,1
+Duofilm | Salicylic acid,1
+Salicylic acid | Wart Remover,1
+Duoplant | Salicylic acid,1
+Labetalol | Normodyne,1
+Advil PM | Diphenhydramine / ibuprofen,1
+Phenylephrine | Sudafed PE Congestion,1
+Hemin | Panhematin,1
+Aftera | Levonorgestrel | Plan B One-Step,1
+Apidra | Insulin glulisine,1
+Phentermine | Suprenza,1
+Digoxin | Lanoxicaps,1
+Niraparib | Zejula,1
+Haldol Decanoate | Haloperidol,1
+Acetic acid / hydrocortisone | Vosol HC,1
+Moderiba | Ribavirin,1
+Ribasphere | Ribavirin,1
+Metadate ER | Methylphenidate,1
+Disalcid | Salsalate,1
+Benzocaine | Skeeter Stik,1
+Bendamustine | Treanda,1
+Ocular lubricant | Refresh Liquigel,1
+Atropine / hyoscyamine / phenobarbital / scopolamine | Phenohytro,1
+Acetaminophen / butalbital | Phrenilin,1
+Mitoxantrone | Novantrone,1
+Docusate / senna | Peri-Colace,1
+Mepivacaine | Polocaine,1
+Hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium biphosphate | Phosphasal,1
+Fluocinolone | Iluvien,1
+Lidocaine / prilocaine | Oraqix,1
+CaloMist | Cyanocobalamin,1
+Amoxapine | Asendin,1
+Cymbalta | Duloxetine | Latuda | Lurasidone,1
+Flanax Pain Reliever | Naproxen,1
+Benzocaine | Topical Anesthetic Dental Gel,1
+Estradiol | Femtrace,1
+Flonase Sensimist | Fluticasone,1
+Flonase Allergy Relief | Fluticasone,1
+Constulose | Lactulose,1
+Cabozantinib | Cometriq,1
+Hyalgan | Sodium hyaluronate,1
+Glumetza | Metformin,1
+Evzio | Naloxone,1
+Biltricide | Praziquantel,1
+Allergy DN PE | Chlorpheniramine / methscopolamine / phenylephrine,1
+Mavik | Trandolapril,1
+Quibron-T | Theophylline,1
+Nitro-Dur | Nitroglycerin,1
+Methimazole | Tapazole,1
+Oxymetazoline | Zicam Extreme Congestion Relief,1
+Compro | Prochlorperazine,1
+Maxair | Pirbuterol,1
+Jantoven | Warfarin,1
+Dornase alfa | Pulmozyme,1
+Carbidopa / entacapone / levodopa | Stalevo 200,1
+Carbidopa / entacapone / levodopa | Stalevo 150,1
+BP Wash | Benzoyl peroxide,1
+Docusate / senna | Senna S,1
+Eldepryl | Selegiline,1
+Acetaminophen / pseudoephedrine | Alka-Seltzer Cold and Sinus,1
+Actonel with Calcium | Calcium carbonate / risedronate,1
+Bisacodyl | Doxidan Tablet,1
+Vincasar PFS | Vincristine,1
+Amitriptyline | Vanatrip,1
+Mucinex Sinus-Max Full Force | Oxymetazoline,1
+Oxymetazoline | Todays Health Nasal  Relief Extra Moisturizing,1
+Berinert | C1 esterase inhibitor (human),1
+Ergomar | Ergotamine,1
+Isoptin SR | Verapamil,1
+Lapatinib | Tykerb,1
+Phentermine | Phentride,1
+Fortamet | Metformin,1
+Hylira | Sodium hyaluronate,1
+DDAVP Nasal | Desmopressin,1
+Diurex Water Capsules | Pamabrom,1
+Ipratropium | Ipratropium Inhalation Solution,1
+Aloxi | Palonosetron,1
+Allopurinol | Zyloprim,1
+Renagel | Sevelamer,1
+Hemax | Multivitamin with minerals,1
+Timolol | Timoptic Ocudose,1
+Istalol | Timolol,1
+Methotrexate | Rheumatrex Dose Pack,1
+Diazepam | Zetran,1
+Diastat AcuDial | Diazepam,1
+Isoxsuprine | Vasodilan,1
+Trelstar LA | Triptorelin,1
+Benzoyl peroxide | Desquam-X Wash,1
+Bupivacaine | Sensorcaine-MPF,1
+Brompheniramine / dextromethorphan / phenylephrine | BroveX PEB DM,1
+Brompheniramine / codeine / phenylephrine | M-End PE,1
+Citric acid / potassium citrate | Cytra-K,1
+Cortisporin Otic | Hydrocortisone / neomycin / polymyxin b,1
+Abacavir / lamivudine / zidovudine | Trizivir,1
+Aluminum hydroxide / magnesium hydroxide / simethicone | Di-Gel,1
+Nepafenac | Nevanac,1
+Halfan | Halofantrine,1
+Advate | Antihemophilic factor,1
+Striant | Testosterone,1
+Nyamyc | Nystatin,1
+Nystatin | Pedi-Dri,1
+Alphanine SD | Coagulation factor ix,1
+Ery Pads | Erythromycin,1
+Acetohydroxamic acid | Lithostat,1
+Doculax | Docusate / senna,1
+Dexamethasone / neomycin / polymyxin b | Maxitrol,1
+Bioflavonoids / zinc glycinate | Limbrel 500,1
+Pseudoephedrine | Sudafed 12-Hour,1
+Calcifediol | Rayaldee,1
+Acetaminophen / chlorpheniramine / dextromethorphan / pseudoephedrine | Tylenol Cold,1
+Acetaminophen / dextromethorphan / phenylephrine | Vicks Dayquil Cold & Flu Relief,1
+Halcinonide | Halog-E,1
+Acetaminophen | Feverall,1
+Prednicot | Prednisone,1
+E.E.S.-400 | Erythromycin,1
+Betamethasone | Celestone,1
+Fallback Solo | Levonorgestrel,1
+Absorbine Jr. | Methyl salicylate,1
+Hecoria | Tacrolimus,1
+IBU | Ibuprofen,1
+Canasa Pac | Mesalamine,1
+Acetaminophen / dextromethorphan / guaifenesin / pseudoephedrine | Robitussin Cold Cough and Flu,1
+Blistex Lip Balm | Emollients,1
+Olanzapine | Zyprexa Intramuscular,1
+Bethanechol | Urecholine,1
+Pima | Potassium iodide,1
+Prednisone | Sterapred,1
+HyoMax SR | Hyoscyamine,1
+Glucovance | Glyburide / metformin,1
+Insulin isophane | Novolin N,1
+Ocular lubricant | Refresh PM,1
+Codeine / guaifenesin | Virtussin A / C,1
+Clear Eyes Contact Lens Multi-Action Relief | Ocular lubricant,1
+Benzocaine | Retre-Gel,1
+Cubicin | Daptomycin,1
+Ex-Lax Regular Strength Pills | Senna,1
+Benzyl alcohol | Ulesfia,1
+Ferrous fumarate / iron polysaccharide | Tandem,1
+Cholecalciferol | D3,1
+Neo-Synephrine Nasal | Phenylephrine,1
+Bupropion | Forfivo XL,1
+Phentermine | T-Diet,1
+Calcium / vitamin d | Caltrate 600+D,1
+Diosmiplex | Vasculera,1
+Liquid Co-Q10 | Ubiquinone,1
+Atrovent HFA | Ipratropium,1
+Norethindrone | Norlyda,1
+Triprolidine | Zymine,1
+Advicor | Lovastatin / niacin,1
+Cladribine | Leustatin,1
+Bupivacaine | Marcaine,1
+Balsam peru / castor oil / trypsin | Granulex,1
+Balsam peru / castor oil / trypsin | Xenaderm,1
+Bisoprolol | Zebeta,1
+Nisoldipine | Sular,1
+Flunisolide | Nasarel,1
+Citric acid / simethicone / sodium bicarbonate | E-Z-Gas II,1
+Pyrantel | Reese's Pinworm Medicine,1
+Diphenhydramine | Vicks QlearQuil Nighttime Allergy Relief,1
+Daraprim | Pyrimethamine,1
+Ivacaftor | Kalydeco,1
+Alogliptin / metformin | Kazano,1
+Hydrochlorothiazide / lisinopril | Prinzide,1
+Corlanor | Ivabradine,1
+Aldomet | Methyldopa,1
+Atovaquone | Mepron,1
+Acetaminophen / caffeine | Excedrin Quick Tab,1
+Diphenhydramine | Unisom SleepMelts,1
+Diphenhydramine | Q-Dryl,1
+Dermal filler | Juvederm Voluma XC,1
+Advil Migraine | Ibuprofen,1
+Conivaptan | Vaprisol,1
+Betamethasone | Diprosone,1
+Levo-T | Levothyroxine,1
+Ferrlecit | Sodium ferric gluconate complex,1
+Children's Dimetapp Decongestant Infant | Pseudoephedrine,1
+A + D Cracked Skin Relief | Benzalkonium chloride / lidocaine,1
+Chlophedianol / guaifenesin / pseudoephedrine | Vanatab DX,1
+Senexon | Senna,1
+Tetrahydrozoline | Visine Original,1
+Brompheniramine / dextromethorphan / pseudoephedrine | Q-Tapp DM,1
+Fluvoxamine | Quetiapine,1
+Ketalar | Ketamine,1
+Benzocaine | Trocaine,1
+Acetaminophen / phenylephrine | Sudafed PE Pressure + Pain,1
+Pancreaze | Pancrelipase,1
+Oxytocin | Pitocin,1
+Acetaminophen / diphenhydramine / phenylephrine | Mucinex Fast-Max Night Time Cold & Flu,1
+Acetaminophen / diphenhydramine / phenylephrine | Tylenol Allergy Multi-Symptom Nighttime,1
+Oxycodone | Oxydose,1
+Coal tar | Scytera,1
+Polymyxin b / trimethoprim | Polytrim,1
+Bag Balm | Emollients,1
+IncobotulinumtoxinA | Xeomin,1
+FML Forte Liquifilm | Fluorometholone,1
+L-Carnitine | Levocarnitine,1
+Stavzor | Valproic acid,1
+Dextromethorphan | Vicks Formula 44,1
+Dazidox | Oxycodone,1
+Ascorbic acid | Vitamin C,1
+Cholecalciferol / folic acid | Ortho D,1
+Serostim | Somatropin,1
+Drixoral Decongestant Non-Drowsy | Pseudoephedrine,1
+Konsyl | Psyllium,1
+Betadine Aerosol Spray | Povidone iodine,1
+Lorabid | Loracarbef,1
+Cetirizine / pseudoephedrine | Zyrtec-D 12 Hour,1
+Dexamethasone | Dexasone,1
+Dexamethasone | Dexpak Taperpak,1
+Omnitrope | Somatropin,1
+Humatin | Paromomycin,1
+Macugen | Pegaptanib,1
+Hydrochlorothiazide / moexipril | Uniretic,1
+Tolectin DS | Tolmetin,1
+Ketoconazole | Nizoral Shampoo,1
+Floxin | Ofloxacin,1
+Immune globulin intravenous | Octagam,1
+Feosol Original | Ferrous sulfate,1
+Cyclosporine | Gengraf,1
+Estradiol | Estrasorb,1
+Acetaminophen / aspirin / caffeine | Vanquish,1
+Amikacin | Amikin,1
+Sulfacetamide sodium / sulfur | Sumadan,1
+Camphor / menthol | Fast Freeze,1
+Aleve-D Sinus & Cold | Naproxen / pseudoephedrine,1
+Cheratussin DAC | Codeine / guaifenesin / pseudoephedrine,1
+Allegra ODT | Fexofenadine,1
+Diltiazem | Taztia XT,1
+Fluoride | Fluoridex,1
+Aerobid-M | Flunisolide,1
+Epsom Salt | Magnesium sulfate,1
+Dexamethasone | Maxidex,1
+Hair Regrowth Treatment for Women | Minoxidil,1
+Lotrimin AF Athlete's Foot Powder | Miconazole,1
+Dalteparin | Fragmin,1
+Methenamine / sodium acid phosphate | Uroqid-Acid No2,1
+Benzphetamine | Regimex,1
+Nor-QD | Norethindrone,1
+Dantrium | Dantrolene,1
+Fluvastatin | Lescol,1

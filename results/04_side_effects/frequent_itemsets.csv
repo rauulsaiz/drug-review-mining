@@ -1,0 +1,422 @@
+condition_name,k,itemset,count,support
+Birth Control,1,cramps,5029,0.25763319672131146
+Birth Control,1,mood_swings,4717,0.24164959016393442
+Birth Control,1,acne_breakout,4134,0.2117827868852459
+Birth Control,1,weight_gain,4010,0.20543032786885246
+Birth Control,1,spotting,3456,0.17704918032786884
+Birth Control,1,depressed_mood,3088,0.1581967213114754
+Birth Control,1,headache,2432,0.12459016393442623
+Birth Control,1,nausea,2095,0.10732581967213115
+Birth Control,1,no_period,1668,0.08545081967213115
+Birth Control,1,anxiety,1513,0.07751024590163934
+Birth Control,1,fatigue,1288,0.06598360655737705
+Birth Control,1,low_libido,1178,0.060348360655737704
+Birth Control,1,prolonged_bleeding,1135,0.05814549180327869
+Birth Control,1,bloating,1038,0.05317622950819672
+Birth Control,1,weight_loss,1001,0.051280737704918034
+Birth Control,1,heavy_bleeding,991,0.05076844262295082
+Birth Control,1,irritability,895,0.04585040983606557
+Birth Control,1,dizziness,587,0.03007172131147541
+Birth Control,1,vomiting,545,0.027920081967213115
+Birth Control,1,irregular_periods,528,0.027049180327868853
+Birth Control,1,breast_tenderness,523,0.026793032786885246
+Birth Control,1,increased_appetite,426,0.021823770491803278
+Birth Control,1,stomach_pain,328,0.01680327868852459
+Birth Control,1,skin_irritation,303,0.015522540983606557
+Birth Control,1,hair_loss,297,0.01521516393442623
+Birth Control,1,yeast_infection,296,0.015163934426229509
+Birth Control,1,decreased_appetite,199,0.01019467213114754
+Birth Control,1,sweating,194,0.009938524590163934
+Birth Control,1,blood_clots,193,0.009887295081967213
+Birth Control,1,insomnia,173,0.008862704918032788
+Birth Control,1,vivid_dreams,168,0.00860655737704918
+Birth Control,1,suicidal_thoughts,152,0.00778688524590164
+Birth Control,1,rash,143,0.0073258196721311475
+Birth Control,1,emotional_numbness,137,0.00701844262295082
+Birth Control,1,dry_skin,128,0.006557377049180328
+Birth Control,1,vaginal_dryness,122,0.00625
+Birth Control,1,brain_fog,115,0.00589139344262295
+Birth Control,1,allergic_reaction,108,0.005532786885245901
+Birth Control,2,depressed_mood + mood_swings,1422,0.0728483606557377
+Birth Control,2,weight_gain + mood_swings,1355,0.06941598360655737
+Birth Control,2,mood_swings + acne_breakout,1259,0.06449795081967213
+Birth Control,2,spotting + cramps,1226,0.06280737704918032
+Birth Control,2,weight_gain + acne_breakout,1145,0.0586577868852459
+Birth Control,2,mood_swings + cramps,1012,0.05184426229508197
+Birth Control,2,cramps + acne_breakout,975,0.04994877049180328
+Birth Control,2,weight_gain + depressed_mood,838,0.04293032786885246
+Birth Control,2,anxiety + depressed_mood,814,0.04170081967213115
+Birth Control,2,weight_gain + cramps,777,0.03980532786885246
+Birth Control,2,depressed_mood + acne_breakout,761,0.03898565573770492
+Birth Control,2,mood_swings + spotting,748,0.03831967213114754
+Birth Control,2,headache + mood_swings,736,0.03770491803278689
+Birth Control,2,spotting + acne_breakout,706,0.03616803278688525
+Birth Control,2,headache + cramps,635,0.03253073770491803
+Birth Control,2,weight_gain + spotting,633,0.03242827868852459
+Birth Control,2,weight_gain + headache,624,0.031967213114754096
+Birth Control,2,nausea + headache,609,0.03119877049180328
+Birth Control,2,depressed_mood + cramps,580,0.02971311475409836
+Birth Control,2,nausea + mood_swings,571,0.02925204918032787
+Birth Control,2,nausea + cramps,569,0.029149590163934425
+Birth Control,2,headache + acne_breakout,556,0.02848360655737705
+Birth Control,2,anxiety + mood_swings,536,0.02745901639344262
+Birth Control,2,fatigue + mood_swings,484,0.024795081967213115
+Birth Control,2,headache + depressed_mood,479,0.02453893442622951
+Birth Control,2,nausea + acne_breakout,479,0.02453893442622951
+Birth Control,2,weight_gain + no_period,449,0.023002049180327867
+Birth Control,2,mood_swings + irritability,443,0.02269467213114754
+Birth Control,2,mood_swings + low_libido,443,0.02269467213114754
+Birth Control,2,mood_swings + no_period,416,0.021311475409836064
+Birth Control,2,depressed_mood + spotting,412,0.02110655737704918
+Birth Control,2,headache + spotting,407,0.020850409836065575
+Birth Control,2,heavy_bleeding + cramps,405,0.02074795081967213
+Birth Control,2,depressed_mood + irritability,400,0.020491803278688523
+Birth Control,2,fatigue + depressed_mood,393,0.020133196721311475
+Birth Control,2,spotting + no_period,383,0.01962090163934426
+Birth Control,2,weight_gain + low_libido,377,0.019313524590163934
+Birth Control,2,bloating + cramps,372,0.019057377049180327
+Birth Control,2,weight_gain + fatigue,369,0.018903688524590165
+Birth Control,2,nausea + depressed_mood,366,0.01875
+Birth Control,2,weight_gain + nausea,365,0.01869877049180328
+Birth Control,2,weight_gain + anxiety,361,0.018493852459016392
+Birth Control,2,no_period + cramps,353,0.018084016393442624
+Birth Control,2,weight_gain + bloating,353,0.018084016393442624
+Birth Control,2,no_period + acne_breakout,334,0.017110655737704917
+Birth Control,2,depressed_mood + low_libido,325,0.016649590163934427
+Birth Control,2,headache + fatigue,324,0.016598360655737703
+Birth Control,2,bloating + mood_swings,323,0.016547131147540983
+Birth Control,2,weight_gain + weight_loss,323,0.016547131147540983
+Birth Control,2,anxiety + acne_breakout,315,0.016137295081967214
+Birth Control,2,nausea + spotting,310,0.015881147540983607
+Birth Control,2,anxiety + cramps,294,0.015061475409836066
+Birth Control,2,fatigue + acne_breakout,292,0.014959016393442623
+Birth Control,2,weight_loss + mood_swings,288,0.014754098360655738
+Birth Control,2,fatigue + cramps,286,0.014651639344262295
+Birth Control,2,bloating + acne_breakout,281,0.014395491803278688
+Birth Control,2,low_libido + acne_breakout,280,0.014344262295081968
+Birth Control,2,prolonged_bleeding + cramps,276,0.014139344262295081
+Birth Control,2,nausea + anxiety,270,0.013831967213114754
+Birth Control,2,headache + anxiety,269,0.013780737704918033
+Birth Control,2,mood_swings + prolonged_bleeding,261,0.013370901639344263
+Birth Control,2,nausea + vomiting,252,0.012909836065573771
+Birth Control,2,nausea + fatigue,242,0.012397540983606558
+Birth Control,2,weight_loss + acne_breakout,242,0.012397540983606558
+Birth Control,2,nausea + dizziness,237,0.01214139344262295
+Birth Control,2,spotting + heavy_bleeding,232,0.011885245901639344
+Birth Control,2,dizziness + cramps,229,0.01173155737704918
+Birth Control,2,mood_swings + heavy_bleeding,221,0.01132172131147541
+Birth Control,2,depressed_mood + no_period,220,0.011270491803278689
+Birth Control,2,spotting + prolonged_bleeding,219,0.011219262295081966
+Birth Control,2,weight_gain + prolonged_bleeding,219,0.011219262295081966
+Birth Control,2,bloating + spotting,217,0.011116803278688525
+Birth Control,2,heavy_bleeding + acne_breakout,210,0.010758196721311475
+Birth Control,2,irritability + acne_breakout,202,0.010348360655737705
+Birth Control,2,weight_gain + heavy_bleeding,202,0.010348360655737705
+Birth Control,2,low_libido + cramps,201,0.010297131147540984
+Birth Control,2,weight_gain + irritability,200,0.010245901639344262
+Birth Control,2,fatigue + anxiety,199,0.01019467213114754
+Birth Control,2,anxiety + spotting,198,0.01014344262295082
+Birth Control,2,vomiting + cramps,198,0.01014344262295082
+Birth Control,2,headache + dizziness,194,0.009938524590163934
+Birth Control,2,nausea + bloating,192,0.009836065573770493
+Birth Control,2,bloating + headache,189,0.009682377049180327
+Birth Control,2,headache + low_libido,189,0.009682377049180327
+Birth Control,2,weight_loss + cramps,186,0.009528688524590163
+Birth Control,2,irritability + cramps,183,0.009375
+Birth Control,2,prolonged_bleeding + acne_breakout,182,0.009323770491803279
+Birth Control,2,weight_gain + increased_appetite,179,0.009170081967213115
+Birth Control,2,weight_loss + depressed_mood,179,0.009170081967213115
+Birth Control,2,weight_loss + spotting,177,0.009067622950819672
+Birth Control,2,fatigue + spotting,175,0.008965163934426229
+Birth Control,2,bloating + depressed_mood,173,0.008862704918032788
+Birth Control,2,headache + no_period,172,0.008811475409836065
+Birth Control,2,depressed_mood + prolonged_bleeding,169,0.008657786885245902
+Birth Control,2,low_libido + spotting,169,0.008657786885245902
+Birth Control,2,cramps + breast_tenderness,167,0.008555327868852458
+Birth Control,2,increased_appetite + mood_swings,167,0.008555327868852458
+Birth Control,2,anxiety + irritability,160,0.00819672131147541
+Birth Control,2,fatigue + low_libido,160,0.00819672131147541
+Birth Control,2,headache + irritability,157,0.008043032786885247
+Birth Control,2,mood_swings + irregular_periods,150,0.007684426229508197
+Birth Control,2,depressed_mood + heavy_bleeding,143,0.0073258196721311475
+Birth Control,2,mood_swings + breast_tenderness,143,0.0073258196721311475
+Birth Control,2,bloating + fatigue,141,0.007223360655737705
+Birth Control,2,breast_tenderness + acne_breakout,141,0.007223360655737705
+Birth Control,2,irritability + spotting,136,0.0069672131147540985
+Birth Control,2,irregular_periods + cramps,134,0.006864754098360655
+Birth Control,2,increased_appetite + acne_breakout,133,0.006813524590163935
+Birth Control,2,fatigue + irritability,131,0.006711065573770492
+Birth Control,2,nausea + low_libido,124,0.0063524590163934426
+Birth Control,2,headache + heavy_bleeding,120,0.006147540983606557
+Birth Control,2,anxiety + low_libido,119,0.006096311475409836
+Birth Control,2,depressed_mood + suicidal_thoughts,119,0.006096311475409836
+Birth Control,2,dizziness + mood_swings,119,0.006096311475409836
+Birth Control,2,headache + prolonged_bleeding,119,0.006096311475409836
+Birth Control,2,nausea + breast_tenderness,119,0.006096311475409836
+Birth Control,2,weight_loss + nausea,116,0.005942622950819672
+Birth Control,2,vomiting + mood_swings,114,0.00584016393442623
+Birth Control,2,weight_gain + hair_loss,114,0.00584016393442623
+Birth Control,2,stomach_pain + headache,113,0.005788934426229508
+Birth Control,2,weight_loss + no_period,111,0.005686475409836066
+Birth Control,2,no_period + prolonged_bleeding,110,0.0056352459016393444
+Birth Control,2,nausea + heavy_bleeding,109,0.005584016393442623
+Birth Control,2,weight_gain + irregular_periods,108,0.005532786885245901
+Birth Control,2,nausea + irritability,107,0.005481557377049181
+Birth Control,2,weight_loss + headache,107,0.005481557377049181
+Birth Control,2,mood_swings + hair_loss,106,0.005430327868852459
+Birth Control,2,bloating + anxiety,105,0.005379098360655738
+Birth Control,2,vomiting + headache,105,0.005379098360655738
+Birth Control,2,headache + breast_tenderness,104,0.005327868852459016
+Birth Control,2,dizziness + depressed_mood,103,0.005276639344262295
+Birth Control,2,anxiety + no_period,102,0.005225409836065574
+Birth Control,2,irregular_periods + acne_breakout,102,0.005225409836065574
+Birth Control,2,irritability + low_libido,102,0.005225409836065574
+Birth Control,2,weight_gain + breast_tenderness,102,0.005225409836065574
+Birth Control,2,dizziness + spotting,99,0.00507172131147541
+Birth Control,2,vomiting + acne_breakout,98,0.0050204918032786885
+Birth Control,3,weight_gain + mood_swings + acne_breakout,412,0.02110655737704918
+Birth Control,3,weight_gain + depressed_mood + mood_swings,390,0.019979508196721313
+Birth Control,3,depressed_mood + mood_swings + acne_breakout,362,0.018545081967213113
+Birth Control,3,mood_swings + cramps + acne_breakout,317,0.016239754098360655
+Birth Control,3,anxiety + depressed_mood + mood_swings,312,0.015983606557377048
+Birth Control,3,depressed_mood + mood_swings + cramps,273,0.013985655737704918
+Birth Control,3,weight_gain + mood_swings + cramps,259,0.01326844262295082
+Birth Control,3,weight_gain + cramps + acne_breakout,250,0.012807377049180328
+Birth Control,3,weight_gain + depressed_mood + acne_breakout,244,0.0125
+Birth Control,3,weight_gain + headache + mood_swings,242,0.012397540983606558
+Birth Control,3,headache + depressed_mood + mood_swings,231,0.011834016393442623
+Birth Control,3,mood_swings + spotting + acne_breakout,215,0.011014344262295082
+Birth Control,3,depressed_mood + mood_swings + irritability,212,0.010860655737704918
+Birth Control,3,weight_gain + anxiety + depressed_mood,210,0.010758196721311475
+Birth Control,3,spotting + cramps + acne_breakout,206,0.01055327868852459
+Birth Control,3,mood_swings + spotting + cramps,204,0.010450819672131148
+Birth Control,3,weight_gain + mood_swings + spotting,198,0.01014344262295082
+Birth Control,3,fatigue + depressed_mood + mood_swings,190,0.00973360655737705
+Birth Control,3,weight_gain + headache + acne_breakout,189,0.009682377049180327
+Birth Control,3,depressed_mood + mood_swings + spotting,181,0.009272540983606557
+Birth Control,3,headache + mood_swings + acne_breakout,180,0.009221311475409836
+Birth Control,3,headache + mood_swings + cramps,179,0.009170081967213115
+Birth Control,3,weight_gain + spotting + acne_breakout,179,0.009170081967213115
+Birth Control,3,anxiety + depressed_mood + acne_breakout,176,0.009016393442622951
+Birth Control,3,nausea + headache + mood_swings,166,0.008504098360655738
+Birth Control,3,depressed_mood + cramps + acne_breakout,165,0.008452868852459017
+Birth Control,3,weight_gain + spotting + cramps,161,0.008247950819672131
+Birth Control,3,nausea + mood_swings + cramps,159,0.008145491803278688
+Birth Control,3,weight_gain + mood_swings + low_libido,157,0.008043032786885247
+Birth Control,3,depressed_mood + mood_swings + low_libido,156,0.007991803278688524
+Birth Control,3,weight_gain + headache + cramps,156,0.007991803278688524
+Birth Control,3,nausea + headache + cramps,155,0.007940573770491803
+Birth Control,3,nausea + depressed_mood + mood_swings,154,0.007889344262295083
+Birth Control,3,nausea + mood_swings + acne_breakout,154,0.007889344262295083
+Birth Control,3,weight_gain + mood_swings + no_period,152,0.00778688524590164
+Birth Control,3,weight_gain + fatigue + mood_swings,151,0.007735655737704918
+Birth Control,3,weight_gain + anxiety + mood_swings,149,0.007633196721311475
+Birth Control,3,weight_gain + depressed_mood + cramps,146,0.007479508196721311
+Birth Control,3,headache + anxiety + depressed_mood,143,0.0073258196721311475
+Birth Control,3,nausea + headache + acne_breakout,143,0.0073258196721311475
+Birth Control,3,anxiety + depressed_mood + cramps,142,0.007274590163934426
+Birth Control,3,headache + cramps + acne_breakout,137,0.00701844262295082
+Birth Control,3,weight_gain + headache + depressed_mood,136,0.0069672131147540985
+Birth Control,3,nausea + anxiety + depressed_mood,132,0.006762295081967213
+Birth Control,3,anxiety + mood_swings + acne_breakout,130,0.00665983606557377
+Birth Control,3,nausea + cramps + acne_breakout,130,0.00665983606557377
+Birth Control,3,nausea + headache + depressed_mood,129,0.006608606557377049
+Birth Control,3,headache + spotting + cramps,127,0.006506147540983606
+Birth Control,3,headache + fatigue + mood_swings,124,0.0063524590163934426
+Birth Control,3,weight_gain + nausea + headache,124,0.0063524590163934426
+Birth Control,3,weight_gain + nausea + mood_swings,123,0.006301229508196721
+Birth Control,3,depressed_mood + spotting + cramps,121,0.006198770491803279
+Birth Control,3,headache + depressed_mood + acne_breakout,121,0.006198770491803279
+Birth Control,3,headache + mood_swings + spotting,118,0.006045081967213115
+Birth Control,3,weight_gain + fatigue + depressed_mood,118,0.006045081967213115
+Birth Control,3,nausea + spotting + cramps,117,0.0059938524590163935
+Birth Control,3,weight_gain + low_libido + acne_breakout,117,0.0059938524590163935
+Birth Control,3,depressed_mood + spotting + acne_breakout,115,0.00589139344262295
+Birth Control,3,headache + depressed_mood + cramps,114,0.00584016393442623
+Birth Control,3,mood_swings + irritability + acne_breakout,114,0.00584016393442623
+Birth Control,3,weight_gain + bloating + mood_swings,114,0.00584016393442623
+Birth Control,3,weight_gain + weight_loss + mood_swings,113,0.005788934426229508
+Birth Control,3,depressed_mood + mood_swings + no_period,112,0.005737704918032787
+Birth Control,3,fatigue + mood_swings + acne_breakout,112,0.005737704918032787
+Birth Control,3,bloating + cramps + acne_breakout,111,0.005686475409836066
+Birth Control,3,weight_gain + no_period + acne_breakout,111,0.005686475409836066
+Birth Control,3,fatigue + anxiety + depressed_mood,110,0.0056352459016393444
+Birth Control,3,weight_gain + bloating + cramps,110,0.0056352459016393444
+Birth Control,3,weight_gain + nausea + acne_breakout,110,0.0056352459016393444
+Birth Control,3,spotting + no_period + cramps,109,0.005584016393442623
+Birth Control,3,weight_gain + anxiety + acne_breakout,108,0.005532786885245901
+Birth Control,3,bloating + mood_swings + cramps,107,0.005481557377049181
+Birth Control,3,anxiety + mood_swings + cramps,105,0.005379098360655738
+Birth Control,3,weight_gain + depressed_mood + low_libido,105,0.005379098360655738
+Birth Control,3,weight_gain + headache + spotting,105,0.005379098360655738
+Birth Control,3,weight_gain + depressed_mood + spotting,104,0.005327868852459016
+Birth Control,3,mood_swings + low_libido + acne_breakout,103,0.005276639344262295
+Birth Control,3,bloating + mood_swings + acne_breakout,102,0.005225409836065574
+Birth Control,3,bloating + spotting + cramps,102,0.005225409836065574
+Birth Control,3,headache + fatigue + depressed_mood,101,0.005174180327868852
+Birth Control,3,mood_swings + no_period + acne_breakout,100,0.005122950819672131
+Birth Control,3,spotting + heavy_bleeding + cramps,100,0.005122950819672131
+Birth Control,3,weight_gain + bloating + acne_breakout,100,0.005122950819672131
+Birth Control,3,weight_gain + nausea + cramps,100,0.005122950819672131
+Birth Control,3,anxiety + depressed_mood + irritability,99,0.00507172131147541
+Birth Control,3,nausea + headache + fatigue,99,0.00507172131147541
+Depression,1,fatigue,749,0.10535940357293572
+Depression,1,nausea,694,0.09762273174848783
+Depression,1,insomnia,644,0.09058939372626248
+Depression,1,weight_gain,590,0.08299338866225911
+Depression,1,headache,571,0.08032072021381348
+Depression,1,irritability,536,0.07539738359825573
+Depression,1,suicidal_thoughts,524,0.07370938247292165
+Depression,1,dizziness,365,0.05134336756224504
+Depression,1,withdrawal,352,0.04951469967646645
+Depression,1,drowsiness,315,0.044310029540019696
+Depression,1,weight_loss,294,0.041356027570685044
+Depression,1,anxiety,289,0.04065269376846251
+Depression,1,mood_swings,280,0.03938669292446195
+Depression,1,sweating,275,0.038683359122239414
+Depression,1,emotional_numbness,273,0.0384020256013504
+Depression,1,vivid_dreams,261,0.036714024476016315
+Depression,1,dry_mouth,209,0.029399352932901954
+Depression,1,diarrhea,191,0.02686735124490083
+Depression,1,decreased_appetite,188,0.02644535096356731
+Depression,1,tremor,166,0.023350682233788157
+Depression,1,low_libido,154,0.02166268110845407
+Depression,1,vomiting,150,0.021100014066676043
+Depression,1,brain_fog,114,0.016036010690673792
+Depression,1,constipation,111,0.015614010409340273
+Depression,1,skin_irritation,111,0.015614010409340273
+Depression,1,increased_appetite,107,0.015051343367562245
+Depression,1,stomach_pain,98,0.013785342523561683
+Depression,1,bloating,76,0.010690673793782529
+Depression,1,dependence,75,0.010550007033338022
+Depression,1,muscle_joint_pain,71,0.009987339991559995
+Depression,1,palpitations,66,0.00928400618933746
+Depression,1,blurred_vision,53,0.007455338303558869
+Depression,1,rash,41,0.005767337178224786
+Depression,2,nausea + headache,155,0.02180334786889858
+Depression,2,nausea + dizziness,136,0.019130679420452948
+Depression,2,nausea + fatigue,99,0.01392600928400619
+Depression,2,headache + fatigue,98,0.013785342523561683
+Depression,2,nausea + insomnia,88,0.012378674919116612
+Depression,2,fatigue + irritability,86,0.0120973413982276
+Depression,2,weight_gain + fatigue,84,0.011816007877338585
+Depression,2,fatigue + insomnia,82,0.011534674356449571
+Depression,2,headache + dizziness,80,0.011253340835560557
+Depression,2,headache + insomnia,79,0.01111267407511605
+Depression,2,nausea + vomiting,72,0.0101280067520045
+Depression,2,mood_swings + irritability,67,0.009424672949781967
+Depression,2,headache + irritability,66,0.00928400618933746
+Depression,2,dizziness + fatigue,64,0.009002672668448446
+Depression,2,nausea + diarrhea,63,0.008862005908003939
+Depression,2,fatigue + drowsiness,61,0.008580672387114924
+Depression,2,insomnia + irritability,57,0.008018005345336896
+Depression,2,nausea + irritability,56,0.007877338584892389
+Depression,2,nausea + withdrawal,56,0.007877338584892389
+Depression,2,fatigue + emotional_numbness,55,0.007736671824447883
+Depression,2,headache + sweating,55,0.007736671824447883
+Depression,2,fatigue + suicidal_thoughts,54,0.007596005064003376
+Depression,2,weight_gain + insomnia,54,0.007596005064003376
+Depression,2,nausea + sweating,53,0.007455338303558869
+Depression,2,weight_gain + weight_loss,52,0.007314671543114362
+Depression,2,dizziness + withdrawal,51,0.0071740047826698555
+Depression,2,insomnia + suicidal_thoughts,51,0.0071740047826698555
+Depression,2,dizziness + insomnia,47,0.006611337740891827
+Depression,2,irritability + suicidal_thoughts,45,0.006330004220002813
+Depression,2,headache + vivid_dreams,44,0.006189337459558306
+Depression,2,decreased_appetite + nausea,43,0.0060486706991138
+Depression,2,headache + suicidal_thoughts,42,0.005908003938669293
+Depression,2,insomnia + sweating,42,0.005908003938669293
+Depression,2,nausea + suicidal_thoughts,42,0.005908003938669293
+Depression,2,weight_loss + insomnia,42,0.005908003938669293
+Depression,2,drowsiness + insomnia,41,0.005767337178224786
+Depression,2,weight_gain + irritability,40,0.0056266704177802785
+Depression,2,fatigue + vivid_dreams,39,0.0054860036573357715
+Depression,2,headache + withdrawal,39,0.0054860036573357715
+Depression,2,insomnia + anxiety,38,0.005345336896891264
+Depression,2,weight_gain + suicidal_thoughts,38,0.005345336896891264
+Depression,2,dizziness + sweating,37,0.005204670136446757
+Depression,2,irritability + withdrawal,37,0.005204670136446757
+Depression,2,weight_loss + headache,37,0.005204670136446757
+Depression,2,decreased_appetite + insomnia,36,0.00506400337600225
+Depression,2,fatigue + sweating,36,0.00506400337600225
+Depression,2,fatigue + withdrawal,36,0.00506400337600225
+Depression,2,nausea + anxiety,36,0.00506400337600225
+Depression,2,nausea + vivid_dreams,36,0.00506400337600225
+Depression,2,weight_gain + nausea,36,0.00506400337600225
+Pain,1,headache,513,0.0989010989010989
+Pain,1,nausea,279,0.05378831694621168
+Pain,1,drowsiness,235,0.0453055716213611
+Pain,1,skin_irritation,187,0.036051667630615
+Pain,1,dizziness,172,0.03315982263350684
+Pain,1,constipation,166,0.03200308463466358
+Pain,1,depressed_mood,164,0.03161750530171583
+Pain,1,dependence,163,0.03142471563524195
+Pain,1,withdrawal,157,0.03026797763639869
+Pain,1,fatigue,148,0.028532870638133798
+Pain,1,anxiety,120,0.02313475997686524
+Pain,1,insomnia,118,0.022749180643917486
+Pain,1,vomiting,105,0.020242914979757085
+Pain,1,stomach_pain,89,0.017158280316175053
+Pain,1,dry_mouth,74,0.014266435319066899
+Pain,1,sweating,74,0.014266435319066899
+Pain,1,allergic_reaction,57,0.01098901098901099
+Pain,1,weight_gain,56,0.010796221322537112
+Pain,1,irritability,52,0.010025062656641603
+Pain,1,cramps,49,0.009446693657219974
+Pain,1,emotional_numbness,44,0.008482745324850587
+Pain,1,rash,40,0.00771158665895508
+Pain,1,vivid_dreams,38,0.007326007326007326
+Pain,1,brain_fog,34,0.006554848660111818
+Pain,1,suicidal_thoughts,32,0.006169269327164064
+Pain,1,diarrhea,29,0.005590900327742433
+Pain,1,blurred_vision,26,0.005012531328320802
+Pain,2,nausea + headache,64,0.012338538654328128
+Pain,2,nausea + dizziness,48,0.009253903990746095
+Pain,2,nausea + vomiting,43,0.00828995565837671
+Pain,2,headache + dizziness,32,0.006169269327164064
+Pain,2,headache + drowsiness,29,0.005590900327742433
+Pain,2,anxiety + depressed_mood,26,0.005012531328320802
+Pain,2,vomiting + headache,26,0.005012531328320802
+Acne,1,dry_skin,571,0.12552209276764123
+Acne,1,skin_irritation,458,0.1006814684546054
+Acne,1,acne_worsening,340,0.07474170147285118
+Acne,1,depressed_mood,261,0.05737524730710046
+Acne,1,dry_lips,217,0.04770279182237854
+Acne,1,nausea,178,0.03912947900637503
+Acne,1,mood_swings,149,0.03275445152780831
+Acne,1,initial_breakout,142,0.03121565179160255
+Acne,1,headache,141,0.03099582325785887
+Acne,1,weight_gain,105,0.023081996043086393
+Acne,1,fatigue,103,0.022642338975599034
+Acne,1,skin_discoloration,90,0.019784568036931193
+Acne,1,rash,83,0.018245768300725433
+Acne,1,cramps,77,0.016926797098263356
+Acne,1,anxiety,75,0.016487140030775994
+Acne,1,dizziness,71,0.015607825895801276
+Acne,1,sun_sensitivity,66,0.014508683227082875
+Acne,1,vomiting,64,0.014069026159595516
+Acne,1,muscle_joint_pain,60,0.013189712024620796
+Acne,1,allergic_reaction,59,0.012969883490877116
+Acne,1,irritability,57,0.012530226423389756
+Acne,1,spotting,52,0.011431083754671357
+Acne,1,weight_loss,49,0.010771598153440316
+Acne,1,stomach_pain,46,0.010112112552209276
+Acne,1,bloating,30,0.006594856012310398
+Acne,1,hair_loss,24,0.005275884809848318
+Acne,1,vivid_dreams,24,0.005275884809848318
+Acne,1,breast_tenderness,23,0.005056056276104638
+Acne,2,dry_skin + skin_irritation,154,0.03385359419652671
+Acne,2,dry_skin + dry_lips,75,0.016487140030775994
+Acne,2,depressed_mood + mood_swings,46,0.010112112552209276
+Acne,2,nausea + headache,41,0.009012969883490877
+Acne,2,anxiety + depressed_mood,38,0.008353484282259837
+Acne,2,acne_worsening + skin_irritation,36,0.007913827214772478
+Acne,2,acne_worsening + dry_skin,35,0.007693998681028797
+Acne,2,depressed_mood + dry_skin,29,0.006375027478566718
+Acne,2,nausea + vomiting,28,0.006155198944823038
+Acne,2,depressed_mood + dry_lips,26,0.005715541877335678
+Acne,2,dry_skin + muscle_joint_pain,26,0.005715541877335678
+Acne,2,dry_lips + muscle_joint_pain,25,0.005495713343591998
+Acne,2,skin_irritation + rash,24,0.005275884809848318
+Acne,2,skin_irritation + sun_sensitivity,24,0.005275884809848318
+Acne,2,dry_skin + sun_sensitivity,23,0.005056056276104638

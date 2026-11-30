@@ -1,0 +1,13 @@
+# raw data and large intermediate files (see README.md)
+data/raw/
+data/embeddings/
+results/01_cleaning_lsh/*.parquet
+results/05_embeddings/*.npy
+results/05_embeddings/*.parquet
+
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.DS_Store
